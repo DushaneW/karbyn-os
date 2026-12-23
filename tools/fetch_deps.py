@@ -7,12 +7,16 @@ Usage:
 
 import hashlib
 import sys
+import time
 import urllib.request
 from pathlib import Path
 
 DEPS = Path(__file__).resolve().parent.parent / "build/deps"
 SIGNAL = "https://build-artifacts.signal.org/libraries/maven/org/signal"
 CENTRAL = "https://repo1.maven.org/maven2"
+# Central refuses addresses that many people share. The checksums make any copy as good.
+MIRROR = "https://maven-central.storage-download.googleapis.com/maven2"
+ATTEMPTS = 6
 
 FILES = {
     f"{SIGNAL}/libsignal-client/0.110.0/libsignal-client-0.110.0.jar":
@@ -31,13 +35,27 @@ def digest(path):
         return hashlib.file_digest(file, "sha256").hexdigest()
 
 
+def download(url, target):
+    for attempt in range(ATTEMPTS):
+        source = url.replace(CENTRAL, MIRROR) if attempt % 2 else url
+        request = urllib.request.Request(source, headers={"User-Agent": "Karbyn"})
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response, target.open("wb") as out:
+                while block := response.read(1 << 20):
+                    out.write(block)
+            return
+        except OSError as error:
+            if attempt == ATTEMPTS - 1:
+                sys.exit(f"{url}: {error}")
+            print(f"{error}, trying again", flush=True)
+            time.sleep(2 ** attempt)
+
+
 def fetch(url, expected):
     path = DEPS / url.rsplit("/", 1)[1]
     if not path.exists():
         partial = path.with_suffix(".part")
-        with urllib.request.urlopen(url) as response, partial.open("wb") as out:
-            while block := response.read(1 << 20):
-                out.write(block)
+        download(url, partial)
         partial.replace(path)
     actual = digest(path)
     if actual != expected:
