@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Захищені SMS</string>
+    <string name="empty">Тут ще нікого немає. Зустріньтеся й відскануйте коди одне одного.</string>
+    <string name="add_person">Додати людину</string>
+    <string name="own_number">Ваш номер телефону</string>
+    <string name="own_number_hint">На цей номер телефон співрозмовника надсилатиме повідомлення.</string>
+    <string name="invalid_number">Це не номер телефону</string>
+    <string name="pair_intro">Одна людина показує код, інша його сканує. Потім навпаки.</string>
+    <string name="show_code">Показати код</string>
+    <string name="scan_code">Сканувати код</string>
+    <string name="show_invite">Дайте співрозмовнику відсканувати цей код. Потім відскануйте код на його телефоні.</string>
+    <string name="scan_their_code">Сканувати код співрозмовника</string>
+    <string name="scan_other">Відскануйте код на іншому телефоні.</string>
+    <string name="show_answer">Дайте співрозмовнику відсканувати цей код.</string>
+    <string name="done">Готово</string>
+    <string name="person_name">Ім\'я</string>
+    <string name="who_is_this">Хто це?</string>
+    <string name="invalid_code">Цей код не працює. Почніть спочатку.</string>
+    <string name="camera_error">Камера недоступна</string>
+    <string name="permission_camera">Дозвольте доступ до камери, щоб сканувати коди</string>
+    <string name="permission_sms">Дозвольте доступ до SMS, щоб надсилати й отримувати повідомлення</string>
+    <string name="message">Повідомлення</string>
+    <string name="send">Надіслати</string>
+    <string name="more">Інші параметри</string>
+    <string name="sms_count">Щонайбільше %1$d SMS</string>
+    <string name="too_long">Повідомлення задовге</string>
+    <string name="waiting">Очікування SMS із підтвердженням від %1$s</string>
+    <string name="sending">Надсилання…</string>
+    <string name="failed">Не надіслано. Торкніться, щоб повторити.</string>
+    <string name="unreadable">Не вдалося розшифрувати повідомлення</string>
+    <string name="new_message">Нове повідомлення</string>
+    <string name="confirm_again">Надіслати підтвердження ще раз</string>
+    <string name="delete_person">Видалити людину</string>
+    <string name="delete_question">Видалити %1$s і всі повідомлення? Цю дію не можна скасувати.</string>
+    <string name="call">Зателефонувати</string>
+    <string name="call_sent">Вихідний дзвінок</string>
+    <string name="call_received">Вхідний дзвінок</string>
+    <string name="call_setup">Спершу додайте сервер у застосунку «Дзвінки»</string>
+    <string name="password_hint">Шифрує історію повідомлень і дзвінків. Забутий пароль неможливо відновити.</string>
+    <string name="delete_history">Без пароля історію ніхто не прочитає. Видалити всі повідомлення й почати заново? Люди залишаться. Це неможливо скасувати.</string>
+    <string name="code_parts">Код складається з %1$d частин і змінюється сам. Тримайте інший телефон перед ним нерухомо.</string>
+</resources>

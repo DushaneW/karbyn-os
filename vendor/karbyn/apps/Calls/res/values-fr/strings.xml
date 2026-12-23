@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">Serveurs relais</string>
+    <string name="relays_text">Chaque appel passe par l\'un de ces serveurs, choisi au hasard. Le serveur ne peut pas écouter, mais il voit les adresses IP des deux côtés. Une adresse par ligne.</string>
+    <string name="relay_invalid">Ce n\'est pas une adresse de serveur : %1$s</string>
+    <string name="save">Enregistrer</string>
+    <string name="saved">Enregistré</string>
+    <string name="voice">Voix</string>
+    <string name="voice_text">Modifie le son de votre voix. Cela ne cache pas votre identité à quelqu\'un qui analyse un enregistrement.</string>
+    <string name="voice_normal">Normale</string>
+    <string name="voice_low">Grave</string>
+    <string name="voice_high">Aiguë</string>
+    <string name="voice_robot">Robot</string>
+    <string name="mute">Muet</string>
+    <string name="speaker">Haut-parleur</string>
+    <string name="hang_up">Raccrocher</string>
+    <string name="answer">Répondre</string>
+    <string name="decline">Refuser</string>
+    <string name="on">Activé</string>
+    <string name="off">Désactivé</string>
+    <string name="incoming">Appel entrant</string>
+    <string name="missed">Appel manqué</string>
+    <string name="connecting">Connexion…</string>
+    <string name="ringing">Ça sonne…</string>
+    <string name="ended">Appel terminé</string>
+    <string name="no_answer">Pas de réponse</string>
+    <string name="declined">Appel refusé</string>
+    <string name="failed">Impossible de se connecter au serveur</string>
+    <string name="over">L\'appel est déjà terminé</string>
+    <string name="no_microphone">Le micro n\'est pas disponible</string>
+    <string name="permission_microphone">Autorisez l\'accès au micro pour passer des appels</string>
+    <string name="app_name">Appels sécurisés</string>
+    <string name="tap_to_call">Chiffrés de bout en bout. Touchez une personne pour appeler.</string>
+    <string name="add_relay">Ajouter un serveur relais</string>
+    <string name="nobody">Vous pouvez appeler les personnes associées dans Karbyn SMS.</string>
+    <string name="open_messages">Ouvrir Karbyn SMS</string>
+    <string name="voice_changer">Modificateur de voix</string>
+    <string name="try_voice">Essayer</string>
+    <string name="stop">Arrêter</string>
+    <string name="speak_now">Dites quelque chose…</string>
+    <string name="how_you_sound">Voici comment on vous entendra</string>
+    <string name="no_invite">Karbyn SMS n\'a pas pu envoyer l\'invitation. Ouvrez-le et autorisez l\'accès aux SMS.</string>
+    <string name="people_locked">Karbyn SMS est protégé par un mot de passe. Ouvrez-le et appelez depuis la conversation.</string>
+</resources>

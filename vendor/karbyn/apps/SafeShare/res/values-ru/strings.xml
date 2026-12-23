@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">Удаляет местоположение, модель телефона, дату и другие скрытые данные из фото, видео и файлов PDF перед отправкой. Оригиналы не меняются.</string>
+    <string name="choose">Выбрать файлы</string>
+    <string name="cleaning">Очистка…</string>
+    <string name="removed">Удалено</string>
+    <string name="left_out">Пропущено</string>
+    <string name="location">Местоположение: %1$s</string>
+    <string name="device">Телефон или камера: %1$s</string>
+    <string name="date">Дата: %1$s</string>
+    <string name="author">Автор: %1$s</string>
+    <string name="other">Другие скрытые данные: %1$s</string>
+    <string name="name">Имя файла: %1$s</string>
+    <string name="pages">Скрытый текст и комментарии: страницы теперь стали картинками</string>
+    <string name="unsupported">Файлы этого типа нельзя очистить</string>
+    <string name="damaged">Файл повреждён или защищён</string>
+    <string name="visible">То, что видно и слышно, остаётся: лица, надписи, голоса.</string>
+    <string name="share">Поделиться</string>
+</resources>

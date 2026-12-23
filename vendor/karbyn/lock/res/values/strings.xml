@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">Set app password</string>
+    <string name="change_password">Change password</string>
+    <string name="remove_password">Remove password</string>
+    <string name="password_set">Password set. The app locks when you leave it.</string>
+    <string name="wrong_password">Wrong password</string>
+    <string name="wait">Too many attempts. Wait %1$s</string>
+    <string name="open">Open</string>
+    <string name="forgotten">Forgot password</string>
+    <string name="password">Password</string>
+    <string name="repeat_password">Repeat password</string>
+    <string name="enter_password">Enter password</string>
+    <string name="password_too_short">Minimum length: %1$d</string>
+    <string name="passwords_differ">Passwords do not match</string>
+    <string name="checking">Checking password…</string>
+    <string name="next">Next</string>
+    <string name="delete">Delete</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_ice">#f2f6f0</color>
+    <color name="accent_sky">#6fd3ff</color>
+    <color name="accent_lilac">#c3a6ff</color>
+    <color name="accent_coral">#ff8a70</color>
+    <color name="accent_amber">#ffc44d</color>
+</resources>

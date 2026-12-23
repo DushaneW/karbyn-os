@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Location starts switched off. -->
+    <integer name="def_location_mode">0</integer>
+    <bool name="def_lock_screen_show_qr_code_scanner">false</bool>
+</resources>

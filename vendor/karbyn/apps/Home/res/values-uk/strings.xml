@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Головний екран Karbyn</string>
+    <string name="search">Пошук застосунків</string>
+    <string name="nothing_found">Нічого не знайдено</string>
+    <string name="add_home">Додати на головний екран</string>
+    <string name="remove_home">Прибрати з головного екрана</string>
+    <string name="add_dock">Додати в док</string>
+    <string name="remove_dock">Прибрати з дока</string>
+    <string name="no_room">Немає місця</string>
+    <string name="app_info">Про застосунок</string>
+    <string name="uninstall">Видалити</string>
+    <string name="look">Вигляд</string>
+    <string name="names">Назви застосунків</string>
+    <string name="original_icons">Оригінальні значки</string>
+    <string name="karbyn_wallpaper">Шпалери Karbyn</string>
+    <string name="choose_wallpaper">Вибрати шпалери</string>
+    <string name="color_number">Колір %1$d</string>
+    <string name="notification_dots">Крапки сповіщень</string>
+    <string name="new_notification">Нове сповіщення</string>
+    <string name="remove">Прибрати</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">保管庫</string>
+    <string name="intro">ファイルをパスワードで保護します。パスワードがないと開けません。</string>
+    <string name="encrypt_file">ファイルを暗号化</string>
+    <string name="decrypt_file">ファイルを復号</string>
+    <string name="details">AES-256。インターネットには接続しません。</string>
+    <string name="new_password">パスワードを設定</string>
+    <string name="new_password_hint">忘れたパスワードは復元できません。</string>
+    <string name="enter_password">パスワードを入力</string>
+    <string name="password">パスワード</string>
+    <string name="repeat_password">パスワードを再入力</string>
+    <string name="next">次へ</string>
+    <string name="password_too_short">最小文字数: %1$d</string>
+    <string name="passwords_differ">パスワードが一致しません</string>
+    <string name="checking_password">パスワードを確認しています…</string>
+    <string name="encrypting">暗号化しています…</string>
+    <string name="decrypting">復号しています…</string>
+    <string name="encrypted">暗号化したコピーを保存しました。元のファイルは削除されていません。</string>
+    <string name="decrypted">%1$s として保存しました</string>
+    <string name="error_not_a_vault">このファイルは保管庫で暗号化されたものではありません</string>
+    <string name="error_unsupported">このファイルには新しいバージョンの保管庫が必要です</string>
+    <string name="error_wrong_password">パスワードが違うか、ファイルが破損しています</string>
+    <string name="error_damaged">ファイルが破損しているか、不完全です</string>
+    <string name="error_io">ファイルを読み取れないか、保存できません</string>
+    <string name="error_memory">メモリが不足しています</string>
+    <string name="error_interrupted">中断されました。もう一度お試しください。</string>
+    <string name="error_same_file">別のファイル名を選択してください</string>
+</resources>

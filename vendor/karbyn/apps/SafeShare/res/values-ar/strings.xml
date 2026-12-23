@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">يزيل الموقع وطراز الهاتف والتاريخ وغيرها من البيانات المخفية من الصور ومقاطع الفيديو وملفات PDF قبل إرسالها. تبقى الملفات الأصلية كما هي.</string>
+    <string name="choose">اختيار الملفات</string>
+    <string name="cleaning">جارٍ التنظيف…</string>
+    <string name="removed">تمت الإزالة</string>
+    <string name="left_out">تم التخطي</string>
+    <string name="location">الموقع: %1$s</string>
+    <string name="device">الهاتف أو الكاميرا: %1$s</string>
+    <string name="date">التاريخ: %1$s</string>
+    <string name="author">المؤلف: %1$s</string>
+    <string name="other">بيانات مخفية أخرى: %1$s</string>
+    <string name="name">اسم الملف: %1$s</string>
+    <string name="pages">النص المخفي والتعليقات: أصبحت الصفحات صورًا</string>
+    <string name="unsupported">لا يمكن تنظيف هذا النوع من الملفات</string>
+    <string name="damaged">الملف تالف أو محمي</string>
+    <string name="visible">يبقى ما يُرى ويُسمع: الوجوه واللافتات والأصوات.</string>
+    <string name="share">مشاركة</string>
+</resources>

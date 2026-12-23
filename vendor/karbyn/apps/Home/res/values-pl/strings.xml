@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ekran główny Karbyn</string>
+    <string name="search">Szukaj aplikacji</string>
+    <string name="nothing_found">Nic nie znaleziono</string>
+    <string name="add_home">Dodaj do ekranu głównego</string>
+    <string name="remove_home">Usuń z ekranu głównego</string>
+    <string name="add_dock">Dodaj do doku</string>
+    <string name="remove_dock">Usuń z doku</string>
+    <string name="no_room">Brak miejsca</string>
+    <string name="app_info">O aplikacji</string>
+    <string name="uninstall">Odinstaluj</string>
+    <string name="look">Wygląd</string>
+    <string name="names">Nazwy aplikacji</string>
+    <string name="original_icons">Oryginalne ikony</string>
+    <string name="karbyn_wallpaper">Tapeta Karbyn</string>
+    <string name="choose_wallpaper">Wybierz tapetę</string>
+    <string name="color_number">Kolor %1$d</string>
+    <string name="notification_dots">Kropki powiadomień</string>
+    <string name="new_notification">Nowe powiadomienie</string>
+    <string name="remove">Usuń</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cassaforte</string>
+    <string name="intro">Proteggi un file con una password. Senza password non si può aprire.</string>
+    <string name="encrypt_file">Cripta un file</string>
+    <string name="decrypt_file">Decripta un file</string>
+    <string name="details">AES-256. Nessun accesso a Internet.</string>
+    <string name="new_password">Imposta password</string>
+    <string name="new_password_hint">Una password dimenticata non può essere recuperata.</string>
+    <string name="enter_password">Inserisci la password</string>
+    <string name="password">Password</string>
+    <string name="repeat_password">Ripeti password</string>
+    <string name="next">Avanti</string>
+    <string name="password_too_short">Lunghezza minima: %1$d</string>
+    <string name="passwords_differ">Le password non corrispondono</string>
+    <string name="checking_password">Verifica della password…</string>
+    <string name="encrypting">Crittografia in corso…</string>
+    <string name="decrypting">Decrittografia in corso…</string>
+    <string name="encrypted">Copia criptata salvata. Il file originale non è stato eliminato.</string>
+    <string name="decrypted">Salvato come %1$s</string>
+    <string name="error_not_a_vault">Questo file non è stato criptato con Cassaforte</string>
+    <string name="error_unsupported">Questo file richiede una versione più recente di Cassaforte</string>
+    <string name="error_wrong_password">Password errata o file danneggiato</string>
+    <string name="error_damaged">Il file è danneggiato o incompleto</string>
+    <string name="error_io">Impossibile leggere o salvare il file</string>
+    <string name="error_memory">Memoria insufficiente</string>
+    <string name="error_interrupted">Operazione interrotta. Riprova.</string>
+    <string name="error_same_file">Scegli un altro nome per il file</string>
+</resources>

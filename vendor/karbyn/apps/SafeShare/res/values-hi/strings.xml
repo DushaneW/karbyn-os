@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">भेजने से पहले फ़ोटो, वीडियो और PDF फ़ाइलों से जगह, फ़ोन मॉडल, तारीख और दूसरा छिपा डेटा हटाता है। मूल फ़ाइलें वैसी ही रहती हैं।</string>
+    <string name="choose">फ़ाइलें चुनें</string>
+    <string name="cleaning">साफ़ किया जा रहा है…</string>
+    <string name="removed">हटाया गया</string>
+    <string name="left_out">छोड़ दिया गया</string>
+    <string name="location">जगह: %1$s</string>
+    <string name="device">फ़ोन या कैमरा: %1$s</string>
+    <string name="date">तारीख: %1$s</string>
+    <string name="author">लेखक: %1$s</string>
+    <string name="other">दूसरा छिपा डेटा: %1$s</string>
+    <string name="name">फ़ाइल का नाम: %1$s</string>
+    <string name="pages">छिपा टेक्स्ट और टिप्पणियाँ: पेज अब तस्वीरें हैं</string>
+    <string name="unsupported">इस तरह की फ़ाइल साफ़ नहीं की जा सकती</string>
+    <string name="damaged">फ़ाइल खराब या सुरक्षित है</string>
+    <string name="visible">जो दिखता और सुनाई देता है वह रहता है: चेहरे, बोर्ड, आवाज़ें।</string>
+    <string name="share">शेयर करें</string>
+</resources>

@@ -1,0 +1,25 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynFirewall",
+    srcs: ["src/**/*.java"],
+    static_libs: [
+        "KarbynIcons",
+        "KarbynUi",
+    ],
+    product_specific: true,
+    certificate: "platform",
+    sdk_version: "current",
+    min_sdk_version: "33",
+    required: ["preinstalled-packages-karbyn-firewall.xml"],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-firewall.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-firewall.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}

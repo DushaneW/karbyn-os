@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notizen</string>
+    <string name="more">Weitere Optionen</string>
+    <string name="new_note">Neue Notiz</string>
+    <string name="empty">Noch keine Notizen. Texte und Fotos, die du hier hinzufügst, werden verschlüsselt.</string>
+    <string name="write">Schreib etwas…</string>
+    <string name="add_photo">Foto hinzufügen</string>
+    <string name="take_photo">Foto aufnehmen</string>
+    <string name="delete_note">Notiz löschen</string>
+    <string name="delete_question">Diese Notiz und ihre Fotos löschen? Das kann nicht rückgängig gemacht werden.</string>
+    <string name="delete_photo_question">Dieses Foto löschen? Das kann nicht rückgängig gemacht werden.</string>
+    <string name="save_copy">Auf dem Telefon speichern</string>
+    <string name="saved">Gespeichert, nicht mehr verschlüsselt</string>
+    <string name="failed">Das hat nicht geklappt</string>
+    <string name="original_stays">Das Original ist noch in deinen Fotos. Lösche es dort, wenn es niemand sehen soll.</string>
+    <string name="photo">Foto</string>
+    <string name="password_hint">Verschlüsselt alle Notizen und Fotos. Ein vergessenes Passwort kann nicht wiederhergestellt werden.</string>
+    <string name="erase_question">Ohne das Passwort kann niemand die Notizen lesen. Alle Notizen und Fotos löschen und neu anfangen? Das kann nicht rückgängig gemacht werden.</string>
+</resources>

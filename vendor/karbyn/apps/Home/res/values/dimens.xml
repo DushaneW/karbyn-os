@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_padding">9dp</dimen>
+    <dimen name="color_cell">48dp</dimen>
+    <dimen name="color_dot">32dp</dimen>
+    <dimen name="digit_gap">10dp</dimen>
+    <dimen name="dock_icon">31dp</dimen>
+    <dimen name="empty_row">104dp</dimen>
+    <dimen name="label_gap">7dp</dimen>
+    <dimen name="line_gap">8dp</dimen>
+    <dimen name="tile">62dp</dimen>
+</resources>

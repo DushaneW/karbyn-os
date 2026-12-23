@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">シールド</string>
+    <string name="emergency">緊急再起動</string>
+    <string name="hold">長押しして再起動</string>
+    <string name="emergency_text">暗号鍵がメモリから消去されます。その後は、パスワードでのみスマートフォンを開けます。</string>
+    <string name="unavailable">Karbyn OS でのみ動作します</string>
+    <string name="power_off">再起動ではなく電源を切る</string>
+    <string name="tripwires">ロック中の自動再起動</string>
+    <string name="cable">ケーブルが接続されたとき</string>
+    <string name="cable_text">30 秒以内にロックを解除してください。</string>
+    <string name="sim">SIM カードが取り外されたとき</string>
+    <string name="cable_connected">ケーブルが接続されました</string>
+    <string name="unlock_now">%1$d 秒以内にロックを解除しないと再起動します</string>
+    <string name="state">保護の状態</string>
+    <string name="strong_lock">強力なパスワード</string>
+    <string name="encryption">ストレージの暗号化</string>
+    <string name="developer_off">開発者向けオプションはオフ</string>
+    <string name="good">問題ありません</string>
+    <string name="repair">修正</string>
+    <string name="power_button">電源ボタンを 5 回押す</string>
+    <string name="power_button_text">すばやく続けて押します。ロック中でも機能します。SOS 緊急通報の代わりになります。</string>
+    <string name="wrong_password">パスワードを 5 回間違えたとき</string>
+    <string name="wrong_password_reason">シールドがパスワードの間違いを検知できるようになります。パスワードを見たり変更したりすることはできません。</string>
+    <string name="gesture_on">電源ボタンの操作を許可</string>
+    <string name="verified">システムは未改変、ブートローダーはロック済み</string>
+    <string name="patched">セキュリティ更新は最新</string>
+    <string name="emulator">エミュレータ：ブートローダー、更新、USB デバッグは実機でのみ確認できます。</string>
+    <string name="bootloader_unlocked">ブートローダーはパソコンでのみロックでき、その際に端末は消去されます。自分で解除していない場合、この端末を信用しないでください。</string>
+</resources>

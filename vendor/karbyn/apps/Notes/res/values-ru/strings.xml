@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Заметки</string>
+    <string name="more">Другие параметры</string>
+    <string name="new_note">Новая заметка</string>
+    <string name="empty">Заметок пока нет. Тексты и фото, добавленные сюда, шифруются.</string>
+    <string name="write">Напишите что-нибудь…</string>
+    <string name="add_photo">Добавить фото</string>
+    <string name="take_photo">Сделать фото</string>
+    <string name="delete_note">Удалить заметку</string>
+    <string name="delete_question">Удалить эту заметку и её фото? Это нельзя отменить.</string>
+    <string name="delete_photo_question">Удалить это фото? Это нельзя отменить.</string>
+    <string name="save_copy">Сохранить на телефон</string>
+    <string name="saved">Сохранено, уже без шифрования</string>
+    <string name="failed">Не получилось</string>
+    <string name="original_stays">Оригинал остался в галерее. Удалите его там, если никто не должен его видеть.</string>
+    <string name="photo">Фото</string>
+    <string name="password_hint">Шифрует все заметки и фото. Забытый пароль нельзя восстановить.</string>
+    <string name="erase_question">Без пароля заметки никто не прочитает. Удалить все заметки и фото и начать заново? Это нельзя отменить.</string>
+</resources>

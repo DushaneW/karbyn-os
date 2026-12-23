@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">SMS</string>
+    <string name="new_message">New message</string>
+    <string name="empty">No messages yet</string>
+    <string name="message">Message</string>
+    <string name="send">Send</string>
+    <string name="sending">Sending…</string>
+    <string name="failed">Not sent. Tap for options.</string>
+    <string name="warning">Normal SMS: the network operator can read it. Tap here to write encrypted with Karbyn SMS.</string>
+    <string name="delete_chat">Delete conversation</string>
+    <string name="delete_chat_question">Delete this conversation? This cannot be undone.</string>
+    <string name="delete_message">Delete message</string>
+    <string name="copy">Copy</string>
+    <string name="delete">Delete</string>
+    <string name="try_again">Try again</string>
+    <string name="to">Name or number</string>
+    <string name="send_to">Send to %1$s</string>
+    <string name="set_default">Set as SMS app</string>
+    <string name="default_text">To send and receive messages, this has to be your SMS app.</string>
+    <string name="new_sms">New SMS</string>
+    <string name="picture">Picture message</string>
+    <string name="picture_text">Somebody sent you a picture message (MMS). This app cannot show it.</string>
+    <string name="call">Call</string>
+    <string name="more">More options</string>
+</resources>

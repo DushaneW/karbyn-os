@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uygulamalar</string>
+    <string name="intro">Doğrudan geliştiricilerden. İmzası yanlış dosyalar yüklenmez.</string>
+    <string name="messengers">Mesajlaşma</string>
+    <string name="mail_web">E-posta ve web</string>
+    <string name="more_apps">Diğer uygulamalar</string>
+    <string name="about_signal">Şifreli mesaj ve arama. Telefon numarası gerekir.</string>
+    <string name="about_session">Telefon numarası olmadan şifreli mesajlar.</string>
+    <string name="about_telegram">Yalnızca gizli sohbetler uçtan uca şifrelidir.</string>
+    <string name="about_proton">İsviçre\'den şifreli e-posta kutusu.</string>
+    <string name="about_tor">Siteyi kimin ziyaret ettiğini gizler.</string>
+    <string name="about_fdroid">Özgür uygulamalar mağazası.</string>
+    <string name="about_accrescent">Her uygulamayı denetleyen küçük bir mağaza.</string>
+    <string name="about_play">GrapheneOS mağazası üzerinden, korumalı alanda.</string>
+    <string name="install">Yükle</string>
+    <string name="update">Güncelle</string>
+    <string name="open">Aç</string>
+    <string name="cancel">İptal</string>
+    <string name="waiting">Wi-Fi bekleniyor</string>
+    <string name="downloading">İndiriliyor: %%%1$d</string>
+    <string name="installing">Yükleniyor…</string>
+    <string name="installing_apps">Uygulamalar yükleniyor</string>
+    <string name="automatic">Otomatik güncelle</string>
+    <string name="automatic_text">Günde bir kez Wi-Fi üzerinden.</string>
+    <string name="no_connection">Bağlantı yok. Yeniden denenecek.</string>
+    <string name="no_space">Yeterli alan yok</string>
+    <string name="not_genuine">İmza yanlış. Hiçbir şey yüklenmedi.</string>
+    <string name="not_installed">Sistem yüklemeyi reddetti</string>
+</resources>

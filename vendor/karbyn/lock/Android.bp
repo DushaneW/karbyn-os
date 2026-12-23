@@ -1,0 +1,16 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+// Password screens, and locking by ending the process, for apps that encrypt their data.
+android_library {
+    name: "KarbynLock",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: [
+        "KarbynCommon",
+        "KarbynUi",
+    ],
+    sdk_version: "current",
+    min_sdk_version: "33",
+}

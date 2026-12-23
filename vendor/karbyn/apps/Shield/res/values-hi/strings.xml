@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">शील्ड</string>
+    <string name="emergency">आपातकालीन रीस्टार्ट</string>
+    <string name="hold">रीस्टार्ट करने के लिए दबाए रखें</string>
+    <string name="emergency_text">एन्क्रिप्शन की कुंजियाँ मेमोरी से हट जाती हैं। इसके बाद फ़ोन सिर्फ़ आपके पासवर्ड से खुलता है।</string>
+    <string name="unavailable">सिर्फ़ Karbyn OS में काम करता है</string>
+    <string name="power_off">रीस्टार्ट के बजाय बंद करें</string>
+    <string name="tripwires">लॉक रहने पर अपने-आप रीस्टार्ट</string>
+    <string name="cable">केबल लगाने पर</string>
+    <string name="cable_text">फ़ोन अनलॉक करने के लिए आपके पास 30 सेकंड हैं।</string>
+    <string name="sim">सिम कार्ड निकालने पर</string>
+    <string name="cable_connected">केबल लगाई गई</string>
+    <string name="unlock_now">%1$d सेकंड में फ़ोन अनलॉक करें, नहीं तो यह रीस्टार्ट हो जाएगा</string>
+    <string name="state">सुरक्षा</string>
+    <string name="strong_lock">मज़बूत पासवर्ड</string>
+    <string name="encryption">एन्क्रिप्ट किया गया स्टोरेज</string>
+    <string name="developer_off">डेवलपर के विकल्प बंद</string>
+    <string name="good">ठीक है</string>
+    <string name="repair">ठीक करें</string>
+    <string name="power_button">पावर बटन 5 बार दबाएँ</string>
+    <string name="power_button_text">जल्दी-जल्दी, एक के बाद एक। फ़ोन लॉक होने पर भी काम करता है। यह SOS आपातकालीन कॉल की जगह लेता है।</string>
+    <string name="wrong_password">5 गलत पासवर्ड के बाद</string>
+    <string name="wrong_password_reason">इससे शील्ड गलत पासवर्ड पहचान पाता है। वह कोई पासवर्ड न देख सकता है, न बदल सकता है।</string>
+    <string name="gesture_on">पावर बटन के जेस्चर की अनुमति है</string>
+    <string name="verified">सिस्टम में बदलाव नहीं, बूटलोडर लॉक</string>
+    <string name="patched">सुरक्षा अपडेट ताज़ा हैं</string>
+    <string name="emulator">एमुलेटर: बूटलोडर, अपडेट और USB डीबगिंग की जाँच केवल असली फ़ोन पर हो सकती है।</string>
+    <string name="bootloader_unlocked">बूटलोडर केवल कंप्यूटर से लॉक हो सकता है और इससे फ़ोन मिट जाता है। अगर इसे आपने अनलॉक नहीं किया, तो इस फ़ोन पर भरोसा न करें।</string>
+</resources>

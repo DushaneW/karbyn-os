@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Телефон</string>
+    <string name="keypad">Клавиатура</string>
+    <string name="recent">Недавние</string>
+    <string name="people">Контакты</string>
+    <string name="search">Поиск контактов</string>
+    <string name="no_calls">Звонков пока нет</string>
+    <string name="no_people">Контактов пока нет</string>
+    <string name="add_person">Добавить контакт</string>
+    <string name="name">Имя</string>
+    <string name="number">Номер</string>
+    <string name="save">Сохранить</string>
+    <string name="call">Позвонить</string>
+    <string name="send_sms">Отправить SMS</string>
+    <string name="copy">Копировать номер</string>
+    <string name="delete_call">Убрать из списка</string>
+    <string name="delete_person">Удалить контакт</string>
+    <string name="delete_person_question">Удалить: %1$s? Это нельзя отменить.</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_digit">Стереть цифру</string>
+    <string name="missed">Пропущенный</string>
+    <string name="incoming">Входящий</string>
+    <string name="outgoing">Исходящий</string>
+    <string name="declined">Отклонённый</string>
+    <string name="unknown">Неизвестный номер</string>
+    <string name="set_default">Сделать приложением «Телефон»</string>
+    <string name="default_text">Чтобы показывать звонки и их историю, это должно быть ваше приложение для звонков.</string>
+    <string name="not_default">Это может только приложение для звонков</string>
+    <string name="incoming_call">Входящий звонок</string>
+    <string name="calling">Вызов…</string>
+    <string name="on_hold">На удержании</string>
+    <string name="waiting">Ожидает: %1$s</string>
+    <string name="ended">Звонок завершён</string>
+    <string name="mute">Без звука</string>
+    <string name="speaker">Динамик</string>
+    <string name="hold">Удержать</string>
+    <string name="hang_up">Завершить</string>
+    <string name="answer">Ответить</string>
+    <string name="decline">Отклонить</string>
+    <string name="warning">Обычный звонок: оператор может его прослушать.</string>
+</resources>

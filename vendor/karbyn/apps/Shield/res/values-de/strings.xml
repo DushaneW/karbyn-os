@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Schild</string>
+    <string name="emergency">Notfall-Neustart</string>
+    <string name="hold">Zum Neustart gedrückt halten</string>
+    <string name="emergency_text">Die Schlüssel verschwinden aus dem Speicher. Danach öffnet nur noch dein Passwort das Telefon.</string>
+    <string name="unavailable">Funktioniert nur in Karbyn OS</string>
+    <string name="power_off">Ausschalten statt neu starten</string>
+    <string name="tripwires">Automatischer Neustart bei gesperrtem Telefon</string>
+    <string name="cable">Wenn ein Kabel angeschlossen wird</string>
+    <string name="cable_text">Du hast 30 Sekunden, um das Telefon zu entsperren.</string>
+    <string name="sim">Wenn die SIM-Karte entfernt wird</string>
+    <string name="cable_connected">Kabel angeschlossen</string>
+    <string name="unlock_now">Entsperre das Telefon innerhalb von %1$d Sekunden, sonst startet es neu</string>
+    <string name="state">Schutz</string>
+    <string name="strong_lock">Starkes Passwort</string>
+    <string name="encryption">Verschlüsselter Speicher</string>
+    <string name="developer_off">Entwickleroptionen aus</string>
+    <string name="good">OK</string>
+    <string name="repair">Beheben</string>
+    <string name="power_button">Ein-/Aus-Taste 5-mal drücken</string>
+    <string name="power_button_text">Schnell hintereinander. Funktioniert auch bei gesperrtem Telefon. Ersetzt den SOS-Notruf.</string>
+    <string name="wrong_password">Nach 5 falschen Passwörtern</string>
+    <string name="wrong_password_reason">Damit bemerkt Schild falsche Passwörter. Es kann kein Passwort sehen oder ändern.</string>
+    <string name="gesture_on">Geste der Ein-/Aus-Taste erlaubt</string>
+    <string name="verified">System unverändert, Bootloader gesperrt</string>
+    <string name="patched">Sicherheitsupdates aktuell</string>
+    <string name="emulator">Emulator: Bootloader, Updates und USB-Debugging lassen sich nur auf einem echten Telefon prüfen.</string>
+    <string name="bootloader_unlocked">Der Bootloader lässt sich nur mit einem Computer sperren, und das löscht das Telefon. Hast du ihn nicht selbst entsperrt, vertraue diesem Telefon nicht.</string>
+</resources>

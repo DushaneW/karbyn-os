@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Telefone</string>
+    <string name="keypad">Teclado</string>
+    <string name="recent">Recentes</string>
+    <string name="people">Contatos</string>
+    <string name="search">Pesquisar contatos</string>
+    <string name="no_calls">Ainda não há chamadas</string>
+    <string name="no_people">Ainda não há contatos</string>
+    <string name="add_person">Adicionar contato</string>
+    <string name="name">Nome</string>
+    <string name="number">Número</string>
+    <string name="save">Salvar</string>
+    <string name="call">Ligar</string>
+    <string name="send_sms">Enviar SMS</string>
+    <string name="copy">Copiar número</string>
+    <string name="delete_call">Remover da lista</string>
+    <string name="delete_person">Excluir contato</string>
+    <string name="delete_person_question">Excluir %1$s? Isso não pode ser desfeito.</string>
+    <string name="delete">Excluir</string>
+    <string name="delete_digit">Apagar dígito</string>
+    <string name="missed">Perdida</string>
+    <string name="incoming">Recebida</string>
+    <string name="outgoing">Efetuada</string>
+    <string name="declined">Recusada</string>
+    <string name="unknown">Número desconhecido</string>
+    <string name="set_default">Usar como app de telefone</string>
+    <string name="default_text">Para mostrar as chamadas e o histórico, este precisa ser seu app de telefone.</string>
+    <string name="not_default">Só o app de telefone pode fazer isso</string>
+    <string name="incoming_call">Chamada recebida</string>
+    <string name="calling">Chamando…</string>
+    <string name="on_hold">Em espera</string>
+    <string name="waiting">Em espera: %1$s</string>
+    <string name="ended">Chamada encerrada</string>
+    <string name="mute">Mudo</string>
+    <string name="speaker">Viva-voz</string>
+    <string name="hold">Espera</string>
+    <string name="hang_up">Desligar</string>
+    <string name="answer">Atender</string>
+    <string name="decline">Recusar</string>
+    <string name="warning">Chamada comum: a operadora pode escutar.</string>
+</resources>

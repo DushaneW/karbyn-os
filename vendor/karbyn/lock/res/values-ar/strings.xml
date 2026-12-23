@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">تعيين كلمة مرور للتطبيق</string>
+    <string name="change_password">تغيير كلمة المرور</string>
+    <string name="remove_password">إزالة كلمة المرور</string>
+    <string name="password_set">تم تعيين كلمة المرور. يُقفل التطبيق عند مغادرته.</string>
+    <string name="wrong_password">كلمة مرور خاطئة</string>
+    <string name="wait">محاولات كثيرة جدًا. انتظر %1$s</string>
+    <string name="open">فتح</string>
+    <string name="forgotten">نسيت كلمة المرور</string>
+    <string name="password">كلمة المرور</string>
+    <string name="repeat_password">كرر كلمة المرور</string>
+    <string name="enter_password">أدخل كلمة المرور</string>
+    <string name="password_too_short">الحد الأدنى للطول: %1$d</string>
+    <string name="passwords_differ">كلمتا المرور غير متطابقتين</string>
+    <string name="checking">جارٍ التحقق من كلمة المرور…</string>
+    <string name="next">التالي</string>
+    <string name="delete">حذف</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">电话</string>
+    <string name="keypad">拨号键盘</string>
+    <string name="recent">最近</string>
+    <string name="people">联系人</string>
+    <string name="search">搜索联系人</string>
+    <string name="no_calls">还没有通话</string>
+    <string name="no_people">还没有联系人</string>
+    <string name="add_person">添加联系人</string>
+    <string name="name">姓名</string>
+    <string name="number">号码</string>
+    <string name="save">保存</string>
+    <string name="call">拨打</string>
+    <string name="send_sms">发送短信</string>
+    <string name="copy">复制号码</string>
+    <string name="delete_call">从列表中移除</string>
+    <string name="delete_person">删除联系人</string>
+    <string name="delete_person_question">要删除 %1$s 吗？此操作无法撤消。</string>
+    <string name="delete">删除</string>
+    <string name="delete_digit">删除数字</string>
+    <string name="missed">未接</string>
+    <string name="incoming">来电</string>
+    <string name="outgoing">去电</string>
+    <string name="declined">已拒接</string>
+    <string name="unknown">未知号码</string>
+    <string name="set_default">设为电话应用</string>
+    <string name="default_text">要显示通话和通话记录，必须将此应用设为电话应用。</string>
+    <string name="not_default">只有电话应用才能执行此操作</string>
+    <string name="incoming_call">来电</string>
+    <string name="calling">正在呼叫…</string>
+    <string name="on_hold">已保持</string>
+    <string name="waiting">等待中：%1$s</string>
+    <string name="ended">通话已结束</string>
+    <string name="mute">静音</string>
+    <string name="speaker">扬声器</string>
+    <string name="hold">保持</string>
+    <string name="hang_up">挂断</string>
+    <string name="answer">接听</string>
+    <string name="decline">拒接</string>
+    <string name="warning">普通电话：运营商可以监听。</string>
+</resources>

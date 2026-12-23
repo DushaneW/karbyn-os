@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Applications</string>
+    <string name="intro">Directement chez les développeurs. Un fichier mal signé n\'est pas installé.</string>
+    <string name="messengers">Messageries</string>
+    <string name="mail_web">Courrier et web</string>
+    <string name="more_apps">Plus d\'applications</string>
+    <string name="about_signal">Messages et appels chiffrés. Demande un numéro de téléphone.</string>
+    <string name="about_session">Messages chiffrés sans numéro de téléphone.</string>
+    <string name="about_telegram">Seuls les échanges secrets sont chiffrés de bout en bout.</string>
+    <string name="about_proton">Boîte mail chiffrée, basée en Suisse.</string>
+    <string name="about_tor">Cache qui visite un site.</string>
+    <string name="about_fdroid">Une boutique d\'applications libres.</string>
+    <string name="about_accrescent">Une petite boutique qui vérifie chaque application.</string>
+    <string name="about_play">Par la boutique de GrapheneOS, dans un bac à sable.</string>
+    <string name="install">Installer</string>
+    <string name="update">Mettre à jour</string>
+    <string name="open">Ouvrir</string>
+    <string name="cancel">Annuler</string>
+    <string name="waiting">En attente du Wi-Fi</string>
+    <string name="downloading">Téléchargement : %1$d %%</string>
+    <string name="installing">Installation…</string>
+    <string name="installing_apps">Installation des applications</string>
+    <string name="automatic">Mise à jour automatique</string>
+    <string name="automatic_text">Une fois par jour en Wi-Fi.</string>
+    <string name="no_connection">Pas de connexion. Un nouvel essai aura lieu.</string>
+    <string name="no_space">Espace insuffisant</string>
+    <string name="not_genuine">La signature est fausse. Rien n\'a été installé.</string>
+    <string name="not_installed">Le système a refusé l\'installation</string>
+</resources>

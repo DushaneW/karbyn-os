@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Telefon</string>
+    <string name="keypad">Klawiatura</string>
+    <string name="recent">Ostatnie</string>
+    <string name="people">Kontakty</string>
+    <string name="search">Szukaj kontaktów</string>
+    <string name="no_calls">Nie ma jeszcze połączeń</string>
+    <string name="no_people">Nie ma jeszcze kontaktów</string>
+    <string name="add_person">Dodaj kontakt</string>
+    <string name="name">Nazwa</string>
+    <string name="number">Numer</string>
+    <string name="save">Zapisz</string>
+    <string name="call">Zadzwoń</string>
+    <string name="send_sms">Wyślij SMS</string>
+    <string name="copy">Kopiuj numer</string>
+    <string name="delete_call">Usuń z listy</string>
+    <string name="delete_person">Usuń kontakt</string>
+    <string name="delete_person_question">Usunąć: %1$s? Tego nie da się cofnąć.</string>
+    <string name="delete">Usuń</string>
+    <string name="delete_digit">Usuń cyfrę</string>
+    <string name="missed">Nieodebrane</string>
+    <string name="incoming">Przychodzące</string>
+    <string name="outgoing">Wychodzące</string>
+    <string name="declined">Odrzucone</string>
+    <string name="unknown">Nieznany numer</string>
+    <string name="set_default">Ustaw jako telefon</string>
+    <string name="default_text">Aby pokazywać połączenia i ich historię, to musi być Twoja aplikacja telefonu.</string>
+    <string name="not_default">Może to zrobić tylko aplikacja telefonu</string>
+    <string name="incoming_call">Połączenie przychodzące</string>
+    <string name="calling">Łączenie…</string>
+    <string name="on_hold">Wstrzymane</string>
+    <string name="waiting">Czeka: %1$s</string>
+    <string name="ended">Połączenie zakończone</string>
+    <string name="mute">Wycisz</string>
+    <string name="speaker">Głośnik</string>
+    <string name="hold">Wstrzymaj</string>
+    <string name="hang_up">Rozłącz</string>
+    <string name="answer">Odbierz</string>
+    <string name="decline">Odrzuć</string>
+    <string name="warning">Zwykłe połączenie: operator może je podsłuchać.</string>
+</resources>

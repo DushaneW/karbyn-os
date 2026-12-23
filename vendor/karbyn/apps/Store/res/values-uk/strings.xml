@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Застосунки</string>
+    <string name="intro">Просто від розробників. Файли з хибним підписом не встановлюються.</string>
+    <string name="messengers">Месенджери</string>
+    <string name="mail_web">Пошта та інтернет</string>
+    <string name="more_apps">Інші застосунки</string>
+    <string name="about_signal">Зашифровані повідомлення та дзвінки. Потрібен номер телефону.</string>
+    <string name="about_session">Зашифровані повідомлення без номера телефону.</string>
+    <string name="about_telegram">Наскрізне шифрування є лише в таємних чатах.</string>
+    <string name="about_proton">Зашифрована пошта зі Швейцарії.</string>
+    <string name="about_tor">Приховує, хто відвідує сайт.</string>
+    <string name="about_fdroid">Крамниця вільних застосунків.</string>
+    <string name="about_accrescent">Невелика крамниця, де перевіряють кожен застосунок.</string>
+    <string name="about_play">Через крамницю GrapheneOS, у пісочниці.</string>
+    <string name="install">Встановити</string>
+    <string name="update">Оновити</string>
+    <string name="open">Відкрити</string>
+    <string name="cancel">Скасувати</string>
+    <string name="waiting">Очікування Wi-Fi</string>
+    <string name="downloading">Завантаження: %1$d %%</string>
+    <string name="installing">Встановлення…</string>
+    <string name="installing_apps">Встановлення застосунків</string>
+    <string name="automatic">Оновлювати автоматично</string>
+    <string name="automatic_text">Раз на день через Wi-Fi.</string>
+    <string name="no_connection">Немає з\'єднання. Спроба повториться.</string>
+    <string name="no_space">Недостатньо місця</string>
+    <string name="not_genuine">Підпис хибний. Нічого не встановлено.</string>
+    <string name="not_installed">Система відхилила встановлення</string>
+</resources>

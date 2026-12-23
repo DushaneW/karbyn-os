@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_to_grapheneos">Welcome to Karbyn OS</string>
+    <string name="grapheneos_icon">Karbyn OS icon</string>
+</resources>

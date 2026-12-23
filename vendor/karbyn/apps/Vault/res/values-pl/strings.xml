@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sejf</string>
+    <string name="intro">Zabezpiecz plik hasłem. Bez hasła nie da się go otworzyć.</string>
+    <string name="encrypt_file">Zaszyfruj plik</string>
+    <string name="decrypt_file">Odszyfruj plik</string>
+    <string name="details">AES-256. Bez dostępu do internetu.</string>
+    <string name="new_password">Ustaw hasło</string>
+    <string name="new_password_hint">Zapomnianego hasła nie da się odzyskać.</string>
+    <string name="enter_password">Podaj hasło</string>
+    <string name="password">Hasło</string>
+    <string name="repeat_password">Powtórz hasło</string>
+    <string name="next">Dalej</string>
+    <string name="password_too_short">Minimalna długość: %1$d</string>
+    <string name="passwords_differ">Hasła nie są takie same</string>
+    <string name="checking_password">Sprawdzanie hasła…</string>
+    <string name="encrypting">Szyfrowanie…</string>
+    <string name="decrypting">Odszyfrowywanie…</string>
+    <string name="encrypted">Zapisano zaszyfrowaną kopię. Oryginalny plik nie został usunięty.</string>
+    <string name="decrypted">Zapisano jako %1$s</string>
+    <string name="error_not_a_vault">Tego pliku nie zaszyfrowano w Sejfie</string>
+    <string name="error_unsupported">Ten plik wymaga nowszej wersji Sejfu</string>
+    <string name="error_wrong_password">Złe hasło lub uszkodzony plik</string>
+    <string name="error_damaged">Plik jest uszkodzony lub niekompletny</string>
+    <string name="error_io">Nie udało się odczytać lub zapisać pliku</string>
+    <string name="error_memory">Za mało pamięci</string>
+    <string name="error_interrupted">Przerwano. Spróbuj ponownie.</string>
+    <string name="error_same_file">Wybierz inną nazwę pliku</string>
+</resources>

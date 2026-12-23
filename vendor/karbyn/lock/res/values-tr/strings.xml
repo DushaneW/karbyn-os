@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">Uygulama parolası belirle</string>
+    <string name="change_password">Parolayı değiştir</string>
+    <string name="remove_password">Parolayı kaldır</string>
+    <string name="password_set">Parola belirlendi. Çıktığınızda uygulama kilitlenir.</string>
+    <string name="wrong_password">Yanlış parola</string>
+    <string name="wait">Çok fazla deneme. Bekleyin: %1$s</string>
+    <string name="open">Aç</string>
+    <string name="forgotten">Parolamı unuttum</string>
+    <string name="password">Parola</string>
+    <string name="repeat_password">Parolayı tekrarla</string>
+    <string name="enter_password">Parolayı girin</string>
+    <string name="password_too_short">Minimum uzunluk: %1$d</string>
+    <string name="passwords_differ">Parolalar eşleşmiyor</string>
+    <string name="checking">Parola kontrol ediliyor…</string>
+    <string name="next">İleri</string>
+    <string name="delete">Sil</string>
+</resources>

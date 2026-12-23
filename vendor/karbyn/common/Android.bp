@@ -1,0 +1,11 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+// Code used by several Karbyn OS apps.
+java_library {
+    name: "KarbynCommon",
+    srcs: ["src/**/*.java"],
+    sdk_version: "current",
+    min_sdk_version: "26",
+}

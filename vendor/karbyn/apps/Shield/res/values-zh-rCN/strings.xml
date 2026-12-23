@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">护盾</string>
+    <string name="emergency">紧急重启</string>
+    <string name="hold">按住即可重启</string>
+    <string name="emergency_text">加密密钥会从内存中清除，之后只有您的密码才能打开手机。</string>
+    <string name="unavailable">仅适用于 Karbyn OS</string>
+    <string name="power_off">关机而不是重启</string>
+    <string name="tripwires">锁定时自动重启</string>
+    <string name="cable">插入数据线时</string>
+    <string name="cable_text">您有 30 秒时间解锁手机。</string>
+    <string name="sim">取出 SIM 卡时</string>
+    <string name="cable_connected">已连接数据线</string>
+    <string name="unlock_now">请在 %1$d 秒内解锁手机，否则将重启</string>
+    <string name="state">保护状态</string>
+    <string name="strong_lock">强密码</string>
+    <string name="encryption">存储已加密</string>
+    <string name="developer_off">开发者选项已关闭</string>
+    <string name="good">正常</string>
+    <string name="repair">修复</string>
+    <string name="power_button">连按 5 次电源键</string>
+    <string name="power_button_text">快速连续按下。手机锁定时也有效。会取代 SOS 紧急呼叫。</string>
+    <string name="wrong_password">输错 5 次密码后</string>
+    <string name="wrong_password_reason">让护盾能够发现错误的密码。它无法查看或更改任何密码。</string>
+    <string name="gesture_on">已允许电源键手势</string>
+    <string name="verified">系统未被修改，引导加载程序已锁定</string>
+    <string name="patched">安全更新为最新</string>
+    <string name="emulator">模拟器：引导加载程序、更新和 USB 调试只能在真实手机上检查。</string>
+    <string name="bootloader_unlocked">引导加载程序只能用电脑锁定，并且会清除手机数据。如果不是您本人解锁的，请不要信任这部手机。</string>
+</resources>

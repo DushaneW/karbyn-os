@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">Ustaw hasło aplikacji</string>
+    <string name="change_password">Zmień hasło</string>
+    <string name="remove_password">Usuń hasło</string>
+    <string name="password_set">Hasło ustawione. Aplikacja zablokuje się po wyjściu.</string>
+    <string name="wrong_password">Złe hasło</string>
+    <string name="wait">Za dużo prób. Poczekaj %1$s</string>
+    <string name="open">Otwórz</string>
+    <string name="forgotten">Nie pamiętam hasła</string>
+    <string name="password">Hasło</string>
+    <string name="repeat_password">Powtórz hasło</string>
+    <string name="enter_password">Podaj hasło</string>
+    <string name="password_too_short">Minimalna długość: %1$d</string>
+    <string name="passwords_differ">Hasła nie są takie same</string>
+    <string name="checking">Sprawdzanie hasła…</string>
+    <string name="next">Dalej</string>
+    <string name="delete">Usuń</string>
+</resources>

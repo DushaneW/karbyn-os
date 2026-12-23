@@ -1,0 +1,27 @@
+package {
+    default_applicable_licenses: ["karbyn_messages_license"],
+}
+
+// AGPL because the app contains libsignal.
+license {
+    name: "karbyn_messages_license",
+    license_kinds: ["SPDX-license-identifier-AGPL-3.0-only"],
+    license_text: ["LICENSE"],
+}
+
+// Built from the sources in this directory with tools/app_dev.py prebuilt messages.
+android_app_import {
+    name: "KarbynMessages",
+    product_specific: true,
+    apk: "prebuilt/KarbynMessages.apk",
+    default_dev_cert: true,
+    required: ["preinstalled-packages-karbyn-messages.xml"],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-messages.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-messages.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}

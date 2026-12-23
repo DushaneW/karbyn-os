@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkan</string>
+    <string name="emergency">Acil yeniden başlatma</string>
+    <string name="hold">Yeniden başlatmak için basılı tutun</string>
+    <string name="emergency_text">Şifreleme anahtarları bellekten silinir. Sonrasında telefonu yalnızca parolanız açar.</string>
+    <string name="unavailable">Yalnızca Karbyn OS\'ta çalışır</string>
+    <string name="power_off">Yeniden başlatmak yerine kapat</string>
+    <string name="tripwires">Telefon kilitliyken kendiliğinden yeniden başlatma</string>
+    <string name="cable">Kablo takıldığında</string>
+    <string name="cable_text">Telefonun kilidini açmak için 30 saniyeniz var.</string>
+    <string name="sim">SIM kart çıkarıldığında</string>
+    <string name="cable_connected">Kablo takıldı</string>
+    <string name="unlock_now">%1$d saniye içinde telefonun kilidini açın, yoksa yeniden başlatılacak</string>
+    <string name="state">Koruma</string>
+    <string name="strong_lock">Güçlü parola</string>
+    <string name="encryption">Şifreli depolama</string>
+    <string name="developer_off">Geliştirici seçenekleri kapalı</string>
+    <string name="good">Tamam</string>
+    <string name="repair">Düzelt</string>
+    <string name="power_button">Güç düğmesine 5 kez basma</string>
+    <string name="power_button_text">Hızlıca art arda. Telefon kilitliyken de çalışır. SOS acil durum aramasının yerini alır.</string>
+    <string name="wrong_password">5 yanlış paroladan sonra</string>
+    <string name="wrong_password_reason">Kalkan\'ın yanlış parolaları fark etmesini sağlar. Hiçbir parolayı göremez veya değiştiremez.</string>
+    <string name="gesture_on">Güç düğmesi hareketine izin veriliyor</string>
+    <string name="verified">Sistem değiştirilmemiş, önyükleyici kilitli</string>
+    <string name="patched">Güvenlik güncellemeleri güncel</string>
+    <string name="emulator">Emülatör: önyükleyici, güncellemeler ve USB hata ayıklama yalnızca gerçek bir telefonda denetlenebilir.</string>
+    <string name="bootloader_unlocked">Önyükleyici yalnızca bilgisayarla kilitlenebilir ve bu telefonu siler. Kilidini siz açmadıysanız bu telefona güvenmeyin.</string>
+</resources>

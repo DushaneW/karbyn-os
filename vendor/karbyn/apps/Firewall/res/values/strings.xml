@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Firewall</string>
+    <string name="more">More options</string>
+    <string name="search">Search apps</string>
+    <string name="show_system">Show parts of the system</string>
+    <string name="intro">Switch off the internet for apps that do not need it.</string>
+    <string name="blocked_count">Blocked: %1$d</string>
+    <string name="sent">Sent in %1$d days: %2$s</string>
+    <string name="nothing_sent">Nothing sent in %1$d days</string>
+    <string name="blocked">No internet</string>
+    <string name="block">Block</string>
+    <string name="system_warning">This is a part of the system. Without the internet, some functions of the phone may stop working, for example updates.</string>
+    <string name="failed">The system did not allow this change</string>
+    <string name="unavailable">Works only in Karbyn OS</string>
+    <string name="block_new">Block new apps</string>
+    <string name="minutes">For %1$d minutes</string>
+    <string name="always">Permanently</string>
+    <string name="until">Internet until %1$s</string>
+    <string name="new_app_blocked">%1$s has no internet</string>
+    <string name="new_app_text">Firewall blocks new apps</string>
+    <string name="allow">Allow</string>
+</resources>

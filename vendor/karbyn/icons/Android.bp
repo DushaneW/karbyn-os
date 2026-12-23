@@ -1,0 +1,13 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+// The icon set and the tiles it stands on. Themes that use it have to set the "accent" attribute.
+android_library {
+    name: "KarbynIcons",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: ["KarbynUi"],
+    sdk_version: "current",
+    min_sdk_version: "33",
+}

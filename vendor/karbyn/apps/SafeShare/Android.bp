@@ -1,0 +1,24 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynSafeShare",
+    srcs: ["src/**/*.java"],
+    static_libs: [
+        "KarbynIcons",
+        "KarbynUi",
+    ],
+    product_specific: true,
+    sdk_version: "current",
+    min_sdk_version: "33",
+    required: ["preinstalled-packages-karbyn-safe-share.xml"],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-safe-share.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-safe-share.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}

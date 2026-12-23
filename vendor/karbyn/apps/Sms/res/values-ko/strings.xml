@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">새 메시지</string>
+    <string name="empty">아직 메시지가 없습니다</string>
+    <string name="message">메시지</string>
+    <string name="send">보내기</string>
+    <string name="sending">보내는 중…</string>
+    <string name="failed">전송되지 않음. 탭하여 옵션을 확인하세요.</string>
+    <string name="warning">일반 SMS: 통신사가 읽을 수 있습니다. Karbyn SMS로 암호화해서 쓰려면 여기를 탭하세요.</string>
+    <string name="delete_chat">대화 삭제</string>
+    <string name="delete_chat_question">이 대화를 삭제할까요? 이 작업은 취소할 수 없습니다.</string>
+    <string name="delete_message">메시지 삭제</string>
+    <string name="copy">복사</string>
+    <string name="delete">삭제</string>
+    <string name="try_again">다시 시도</string>
+    <string name="to">이름 또는 번호</string>
+    <string name="send_to">%1$s(으)로 보내기</string>
+    <string name="set_default">SMS 앱으로 설정</string>
+    <string name="default_text">메시지를 주고받으려면 이 앱이 SMS 앱이어야 합니다.</string>
+    <string name="new_sms">새 SMS</string>
+    <string name="picture">사진 메시지</string>
+    <string name="picture_text">MMS가 도착했습니다. 이 앱에서는 표시할 수 없습니다.</string>
+    <string name="call">전화 걸기</string>
+    <string name="more">옵션 더보기</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Caja fuerte</string>
+    <string name="intro">Protege un archivo con una contraseña. No se puede abrir sin ella.</string>
+    <string name="encrypt_file">Cifrar un archivo</string>
+    <string name="decrypt_file">Descifrar un archivo</string>
+    <string name="details">AES-256. Sin acceso a Internet.</string>
+    <string name="new_password">Establecer contraseña</string>
+    <string name="new_password_hint">Una contraseña olvidada no se puede recuperar.</string>
+    <string name="enter_password">Introducir contraseña</string>
+    <string name="password">Contraseña</string>
+    <string name="repeat_password">Repetir contraseña</string>
+    <string name="next">Siguiente</string>
+    <string name="password_too_short">Longitud mínima: %1$d</string>
+    <string name="passwords_differ">Las contraseñas no coinciden</string>
+    <string name="checking_password">Comprobando la contraseña…</string>
+    <string name="encrypting">Cifrando…</string>
+    <string name="decrypting">Descifrando…</string>
+    <string name="encrypted">Copia cifrada guardada. El archivo original no se ha eliminado.</string>
+    <string name="decrypted">Guardado como %1$s</string>
+    <string name="error_not_a_vault">Este archivo no se cifró con Caja fuerte</string>
+    <string name="error_unsupported">Este archivo requiere una versión más reciente de Caja fuerte</string>
+    <string name="error_wrong_password">Contraseña incorrecta o archivo dañado</string>
+    <string name="error_damaged">El archivo está dañado o incompleto</string>
+    <string name="error_io">No se pudo leer o guardar el archivo</string>
+    <string name="error_memory">Memoria insuficiente</string>
+    <string name="error_interrupted">Operación interrumpida. Inténtalo de nuevo.</string>
+    <string name="error_same_file">Elige otro nombre de archivo</string>
+</resources>

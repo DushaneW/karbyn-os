@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">新信息</string>
+    <string name="empty">还没有信息</string>
+    <string name="message">信息</string>
+    <string name="send">发送</string>
+    <string name="sending">正在发送…</string>
+    <string name="failed">未发送。点按查看选项。</string>
+    <string name="warning">普通短信：运营商可以读取。点按此处，用 Karbyn SMS 加密发送。</string>
+    <string name="delete_chat">删除对话</string>
+    <string name="delete_chat_question">要删除此对话吗？此操作无法撤消。</string>
+    <string name="delete_message">删除信息</string>
+    <string name="copy">复制</string>
+    <string name="delete">删除</string>
+    <string name="try_again">重试</string>
+    <string name="to">姓名或号码</string>
+    <string name="send_to">发送给 %1$s</string>
+    <string name="set_default">设为短信应用</string>
+    <string name="default_text">要收发信息，必须将此应用设为短信应用。</string>
+    <string name="new_sms">新短信</string>
+    <string name="picture">彩信</string>
+    <string name="picture_text">有人给您发送了彩信。此应用无法显示。</string>
+    <string name="call">拨打</string>
+    <string name="more">更多选项</string>
+</resources>

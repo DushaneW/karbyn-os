@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">सुरक्षित SMS</string>
+    <string name="empty">यहाँ अभी कोई नहीं है। आमने-सामने मिलें और एक-दूसरे के कोड स्कैन करें।</string>
+    <string name="add_person">व्यक्ति जोड़ें</string>
+    <string name="own_number">आपका फ़ोन नंबर</string>
+    <string name="own_number_hint">दूसरे व्यक्ति का फ़ोन इसी नंबर पर मैसेज भेजेगा।</string>
+    <string name="invalid_number">यह फ़ोन नंबर नहीं है</string>
+    <string name="pair_intro">एक व्यक्ति कोड दिखाए और दूसरा उसे स्कैन करे। फिर अदला-बदली करें।</string>
+    <string name="show_code">कोड दिखाएँ</string>
+    <string name="scan_code">कोड स्कैन करें</string>
+    <string name="show_invite">दूसरे व्यक्ति को यह कोड स्कैन करने दें। फिर उनके फ़ोन का कोड स्कैन करें।</string>
+    <string name="scan_their_code">उनका कोड स्कैन करें</string>
+    <string name="scan_other">दूसरे फ़ोन का कोड स्कैन करें।</string>
+    <string name="show_answer">दूसरे व्यक्ति को यह कोड स्कैन करने दें।</string>
+    <string name="done">हो गया</string>
+    <string name="person_name">नाम</string>
+    <string name="who_is_this">यह कौन है?</string>
+    <string name="invalid_code">यह कोड काम नहीं करता। फिर से शुरू करें।</string>
+    <string name="camera_error">कैमरा उपलब्ध नहीं है</string>
+    <string name="permission_camera">कोड स्कैन करने के लिए कैमरे का ऐक्सेस दें</string>
+    <string name="permission_sms">मैसेज भेजने और पाने के लिए SMS का ऐक्सेस दें</string>
+    <string name="message">मैसेज</string>
+    <string name="send">भेजें</string>
+    <string name="more">ज़्यादा विकल्प</string>
+    <string name="sms_count">ज़्यादा से ज़्यादा %1$d SMS</string>
+    <string name="too_long">मैसेज बहुत लंबा है</string>
+    <string name="waiting">%1$s के पुष्टि वाले SMS का इंतज़ार है</string>
+    <string name="sending">भेजा जा रहा है…</string>
+    <string name="failed">नहीं भेजा गया। फिर से कोशिश करने के लिए टैप करें।</string>
+    <string name="unreadable">मैसेज डिक्रिप्ट नहीं किया जा सका</string>
+    <string name="new_message">नया मैसेज</string>
+    <string name="confirm_again">पुष्टि फिर से भेजें</string>
+    <string name="delete_person">व्यक्ति को मिटाएँ</string>
+    <string name="delete_question">%1$s और सभी मैसेज मिटाएँ? इसे पहले जैसा नहीं किया जा सकता।</string>
+    <string name="call">कॉल करें</string>
+    <string name="call_sent">की गई कॉल</string>
+    <string name="call_received">आने वाली कॉल</string>
+    <string name="call_setup">पहले कॉल ऐप में रिले सर्वर जोड़ें</string>
+    <string name="password_hint">संदेशों और कॉल के इतिहास को एन्क्रिप्ट करता है। भूला हुआ पासवर्ड वापस नहीं पाया जा सकता।</string>
+    <string name="delete_history">पासवर्ड के बिना कोई भी इतिहास नहीं पढ़ सकता। सभी संदेश मिटाकर फिर से शुरू करें? लोग बने रहेंगे। इसे वापस नहीं किया जा सकता।</string>
+    <string name="code_parts">कोड के %1$d हिस्से हैं और यह अपने-आप बदलता है। दूसरे फ़ोन को इसके सामने स्थिर रखें।</string>
+</resources>

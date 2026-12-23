@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Teléfono</string>
+    <string name="keypad">Teclado</string>
+    <string name="recent">Recientes</string>
+    <string name="people">Contactos</string>
+    <string name="search">Buscar contactos</string>
+    <string name="no_calls">Aún no hay llamadas</string>
+    <string name="no_people">Aún no hay contactos</string>
+    <string name="add_person">Añadir contacto</string>
+    <string name="name">Nombre</string>
+    <string name="number">Número</string>
+    <string name="save">Guardar</string>
+    <string name="call">Llamar</string>
+    <string name="send_sms">Enviar SMS</string>
+    <string name="copy">Copiar número</string>
+    <string name="delete_call">Quitar de la lista</string>
+    <string name="delete_person">Eliminar contacto</string>
+    <string name="delete_person_question">¿Eliminar a %1$s? No se puede deshacer.</string>
+    <string name="delete">Eliminar</string>
+    <string name="delete_digit">Borrar dígito</string>
+    <string name="missed">Perdida</string>
+    <string name="incoming">Entrante</string>
+    <string name="outgoing">Saliente</string>
+    <string name="declined">Rechazada</string>
+    <string name="unknown">Número desconocido</string>
+    <string name="set_default">Usar como aplicación de teléfono</string>
+    <string name="default_text">Para mostrar las llamadas y el historial, esta debe ser tu aplicación de teléfono.</string>
+    <string name="not_default">Solo puede hacerlo la aplicación de teléfono</string>
+    <string name="incoming_call">Llamada entrante</string>
+    <string name="calling">Llamando…</string>
+    <string name="on_hold">En espera</string>
+    <string name="waiting">En espera: %1$s</string>
+    <string name="ended">Llamada finalizada</string>
+    <string name="mute">Silenciar</string>
+    <string name="speaker">Altavoz</string>
+    <string name="hold">Espera</string>
+    <string name="hang_up">Colgar</string>
+    <string name="answer">Responder</string>
+    <string name="decline">Rechazar</string>
+    <string name="warning">Llamada normal: el operador puede escucharla.</string>
+</resources>

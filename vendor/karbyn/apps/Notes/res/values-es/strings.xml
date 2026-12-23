@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notas</string>
+    <string name="more">Más opciones</string>
+    <string name="new_note">Nueva nota</string>
+    <string name="empty">Aún no hay notas. Los textos y fotos que añadas aquí se cifran.</string>
+    <string name="write">Escribe algo…</string>
+    <string name="add_photo">Añadir foto</string>
+    <string name="take_photo">Hacer foto</string>
+    <string name="delete_note">Eliminar nota</string>
+    <string name="delete_question">¿Eliminar esta nota y sus fotos? No se puede deshacer.</string>
+    <string name="delete_photo_question">¿Eliminar esta foto? No se puede deshacer.</string>
+    <string name="save_copy">Guardar en el teléfono</string>
+    <string name="saved">Guardado, ya sin cifrar</string>
+    <string name="failed">No ha funcionado</string>
+    <string name="original_stays">El original sigue en tus fotos. Elimínalo allí si nadie debe verlo.</string>
+    <string name="photo">Foto</string>
+    <string name="password_hint">Cifra todas las notas y fotos. Una contraseña olvidada no se puede recuperar.</string>
+    <string name="erase_question">Sin la contraseña nadie puede leer las notas. ¿Eliminar todas las notas y fotos y empezar de nuevo? No se puede deshacer.</string>
+</resources>

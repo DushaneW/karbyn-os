@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aplikacje</string>
+    <string name="intro">Prosto od twórców. Pliki ze złym podpisem nie zostaną zainstalowane.</string>
+    <string name="messengers">Komunikatory</string>
+    <string name="mail_web">Poczta i internet</string>
+    <string name="more_apps">Więcej aplikacji</string>
+    <string name="about_signal">Szyfrowane wiadomości i rozmowy. Wymaga numeru telefonu.</string>
+    <string name="about_session">Szyfrowane wiadomości bez numeru telefonu.</string>
+    <string name="about_telegram">Tylko tajne czaty są szyfrowane od telefonu do telefonu.</string>
+    <string name="about_proton">Szyfrowana skrzynka pocztowa ze Szwajcarii.</string>
+    <string name="about_tor">Ukrywa, kto odwiedza stronę.</string>
+    <string name="about_fdroid">Sklep z darmowymi i otwartymi aplikacjami.</string>
+    <string name="about_accrescent">Mały sklep, który sprawdza każdą aplikację.</string>
+    <string name="about_play">Przez sklep GrapheneOS, w piaskownicy.</string>
+    <string name="install">Zainstaluj</string>
+    <string name="update">Aktualizuj</string>
+    <string name="open">Otwórz</string>
+    <string name="cancel">Anuluj</string>
+    <string name="waiting">Czeka na Wi-Fi</string>
+    <string name="downloading">Pobieranie %1$d%%</string>
+    <string name="installing">Instalowanie…</string>
+    <string name="installing_apps">Instalowanie aplikacji</string>
+    <string name="automatic">Aktualizuj automatycznie</string>
+    <string name="automatic_text">Raz dziennie przez Wi-Fi.</string>
+    <string name="no_connection">Brak połączenia. Spróbujemy ponownie.</string>
+    <string name="no_space">Za mało miejsca</string>
+    <string name="not_genuine">Podpis się nie zgadza. Nic nie zainstalowano.</string>
+    <string name="not_installed">System odrzucił instalację</string>
+</resources>

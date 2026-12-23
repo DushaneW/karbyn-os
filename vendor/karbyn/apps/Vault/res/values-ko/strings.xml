@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">보관함</string>
+    <string name="intro">파일을 비밀번호로 보호합니다. 비밀번호 없이는 열 수 없습니다.</string>
+    <string name="encrypt_file">파일 암호화</string>
+    <string name="decrypt_file">파일 복호화</string>
+    <string name="details">AES-256. 인터넷에 연결하지 않습니다.</string>
+    <string name="new_password">비밀번호 설정</string>
+    <string name="new_password_hint">잊어버린 비밀번호는 복구할 수 없습니다.</string>
+    <string name="enter_password">비밀번호 입력</string>
+    <string name="password">비밀번호</string>
+    <string name="repeat_password">비밀번호 다시 입력</string>
+    <string name="next">다음</string>
+    <string name="password_too_short">최소 길이: %1$d</string>
+    <string name="passwords_differ">비밀번호가 일치하지 않습니다</string>
+    <string name="checking_password">비밀번호 확인 중…</string>
+    <string name="encrypting">암호화 중…</string>
+    <string name="decrypting">복호화 중…</string>
+    <string name="encrypted">암호화된 사본을 저장했습니다. 원본 파일은 삭제되지 않았습니다.</string>
+    <string name="decrypted">%1$s(으)로 저장됨</string>
+    <string name="error_not_a_vault">보관함으로 암호화한 파일이 아닙니다</string>
+    <string name="error_unsupported">이 파일을 열려면 최신 버전의 보관함이 필요합니다</string>
+    <string name="error_wrong_password">비밀번호가 틀렸거나 파일이 손상되었습니다</string>
+    <string name="error_damaged">파일이 손상되었거나 불완전합니다</string>
+    <string name="error_io">파일을 읽거나 저장할 수 없습니다</string>
+    <string name="error_memory">메모리가 부족합니다</string>
+    <string name="error_interrupted">중단되었습니다. 다시 시도하세요.</string>
+    <string name="error_same_file">다른 파일 이름을 선택하세요</string>
+</resources>

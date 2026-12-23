@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">送信する前に、写真、動画、PDF ファイルから位置情報、機種名、日付などの隠れたデータを削除します。元のファイルは変わりません。</string>
+    <string name="choose">ファイルを選択</string>
+    <string name="cleaning">処理中…</string>
+    <string name="removed">削除しました</string>
+    <string name="left_out">除外しました</string>
+    <string name="location">位置情報: %1$s</string>
+    <string name="device">スマートフォンまたはカメラ: %1$s</string>
+    <string name="date">日付: %1$s</string>
+    <string name="author">作成者: %1$s</string>
+    <string name="other">その他の隠れたデータ: %1$s</string>
+    <string name="name">ファイル名: %1$s</string>
+    <string name="pages">隠れた文字とコメント: ページは画像になりました</string>
+    <string name="unsupported">この種類のファイルは処理できません</string>
+    <string name="damaged">ファイルが破損しているか、保護されています</string>
+    <string name="visible">見えるものや聞こえるものは残ります: 顔、看板、声。</string>
+    <string name="share">共有</string>
+</resources>

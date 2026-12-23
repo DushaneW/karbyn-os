@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">Rimuove posizione, modello del telefono, data e altri dati nascosti da foto, video e file PDF prima dell\'invio. Gli originali restano invariati.</string>
+    <string name="choose">Scegli file</string>
+    <string name="cleaning">Pulizia…</string>
+    <string name="removed">Rimosso</string>
+    <string name="left_out">Escluso</string>
+    <string name="location">Posizione: %1$s</string>
+    <string name="device">Telefono o fotocamera: %1$s</string>
+    <string name="date">Data: %1$s</string>
+    <string name="author">Autore: %1$s</string>
+    <string name="other">Altri dati nascosti: %1$s</string>
+    <string name="name">Nome del file: %1$s</string>
+    <string name="pages">Testo nascosto e commenti: le pagine ora sono immagini</string>
+    <string name="unsupported">Questo tipo di file non può essere pulito</string>
+    <string name="damaged">Il file è danneggiato o protetto</string>
+    <string name="visible">Ciò che si vede e si sente resta: volti, cartelli, voci.</string>
+    <string name="share">Condividi</string>
+</resources>

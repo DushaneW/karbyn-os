@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signed with the platform key. It has no screen, no internet access and works only once. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="os.karbyn.setup">
+
+    <uses-permission android:name="android.permission.MANAGE_DEVICE_ADMINS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <queries>
+        <package android:name="os.karbyn.shield" />
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:hasCode="true"
+        android:label="Karbyn Setup"
+        android:supportsRtl="true">
+
+        <receiver
+            android:name=".FirstStart"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

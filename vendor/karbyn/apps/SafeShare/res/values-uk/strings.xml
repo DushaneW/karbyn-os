@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">Видаляє місцезнаходження, модель телефона, дату та інші приховані дані з фото, відео й файлів PDF перед надсиланням. Оригінали не змінюються.</string>
+    <string name="choose">Вибрати файли</string>
+    <string name="cleaning">Очищення…</string>
+    <string name="removed">Видалено</string>
+    <string name="left_out">Пропущено</string>
+    <string name="location">Місцезнаходження: %1$s</string>
+    <string name="device">Телефон або камера: %1$s</string>
+    <string name="date">Дата: %1$s</string>
+    <string name="author">Автор: %1$s</string>
+    <string name="other">Інші приховані дані: %1$s</string>
+    <string name="name">Ім\'я файлу: %1$s</string>
+    <string name="pages">Прихований текст і коментарі: сторінки тепер є зображеннями</string>
+    <string name="unsupported">Файли цього типу неможливо очистити</string>
+    <string name="damaged">Файл пошкоджений або захищений</string>
+    <string name="visible">Те, що видно й чути, залишається: обличчя, написи, голоси.</string>
+    <string name="share">Поділитися</string>
+</resources>

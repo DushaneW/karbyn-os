@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">Entfernt Standort, Telefonmodell, Datum und andere versteckte Daten aus Fotos, Videos und PDF-Dateien, bevor du sie verschickst. Die Originale bleiben unverändert.</string>
+    <string name="choose">Dateien auswählen</string>
+    <string name="cleaning">Wird bereinigt…</string>
+    <string name="removed">Entfernt</string>
+    <string name="left_out">Ausgelassen</string>
+    <string name="location">Standort: %1$s</string>
+    <string name="device">Telefon oder Kamera: %1$s</string>
+    <string name="date">Datum: %1$s</string>
+    <string name="author">Autor: %1$s</string>
+    <string name="other">Andere versteckte Daten: %1$s</string>
+    <string name="name">Dateiname: %1$s</string>
+    <string name="pages">Versteckter Text und Kommentare: Die Seiten sind jetzt Bilder</string>
+    <string name="unsupported">Diese Art von Datei kann nicht bereinigt werden</string>
+    <string name="damaged">Diese Datei ist beschädigt oder geschützt</string>
+    <string name="visible">Was man sieht und hört, bleibt: Gesichter, Schilder, Stimmen.</string>
+    <string name="share">Teilen</string>
+</resources>

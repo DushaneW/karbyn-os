@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Firewall</string>
+    <string name="more">Altre opzioni</string>
+    <string name="search">Cerca app</string>
+    <string name="show_system">Mostra parti del sistema</string>
+    <string name="intro">Togli Internet alle app che non ne hanno bisogno.</string>
+    <string name="blocked_count">Bloccate: %1$d</string>
+    <string name="sent">Inviati in %1$d giorni: %2$s</string>
+    <string name="nothing_sent">Niente inviato in %1$d giorni</string>
+    <string name="blocked">Senza Internet</string>
+    <string name="block">Blocca</string>
+    <string name="system_warning">È una parte del sistema. Senza Internet alcune funzioni del telefono potrebbero non funzionare più, per esempio gli aggiornamenti.</string>
+    <string name="failed">Il sistema non ha consentito questa modifica</string>
+    <string name="unavailable">Funziona solo in Karbyn OS</string>
+    <string name="block_new">Blocca le nuove app</string>
+    <string name="minutes">Per %1$d minuti</string>
+    <string name="always">In modo permanente</string>
+    <string name="until">Internet fino alle %1$s</string>
+    <string name="new_app_blocked">%1$s non ha Internet</string>
+    <string name="new_app_text">Il firewall blocca le nuove app</string>
+    <string name="allow">Consenti</string>
+</resources>

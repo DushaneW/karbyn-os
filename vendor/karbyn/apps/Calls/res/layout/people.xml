@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="28dp"
+        android:paddingTop="28dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:layout_marginStart="28dp">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/mark" />
+
+            <ImageButton
+                android:id="@+id/settings"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="end"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/relays"
+                android:src="@drawable/icon_settings" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="28dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="16dp"
+            android:fontFamily="sans-serif-light"
+            android:text="@string/app_name"
+            android:textAlignment="viewStart"
+            android:textColor="@color/text"
+            android:textSize="34sp" />
+
+        <TextView
+            style="@style/Explanation"
+            android:layout_marginBottom="12dp"
+            android:layout_marginEnd="28dp"
+            android:layout_marginStart="28dp"
+            android:text="@string/tap_to_call" />
+
+        <Button
+            android:id="@+id/no_relay"
+            style="@style/Action"
+            android:layout_marginBottom="12dp"
+            android:layout_marginEnd="28dp"
+            android:layout_marginStart="28dp"
+            android:background="@drawable/button_primary"
+            android:text="@string/add_relay"
+            android:textColor="@color/on_accent"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/people"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:id="@+id/nobody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingEnd="28dp"
+            android:paddingStart="28dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/nobody_text"
+                style="@style/Explanation" />
+
+            <Button
+                android:id="@+id/add"
+                style="@style/Action"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/button_secondary"
+                android:text="@string/open_messages"
+                android:textColor="@color/text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="20dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/card"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/voice_changer"
+                android:textAlignment="viewStart"
+                android:textColor="@color/text"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/voice_text"
+                style="@style/Explanation"
+                android:accessibilityLiveRegion="polite"
+                android:minLines="2"
+                android:text="@string/voice_text" />
+
+            <LinearLayout
+                android:id="@+id/voices"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal" />
+
+            <Button
+                android:id="@+id/test"
+                style="@style/Action"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/button_secondary"
+                android:text="@string/try_voice"
+                android:textColor="@color/text" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

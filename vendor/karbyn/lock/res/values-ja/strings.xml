@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">アプリのパスワードを設定</string>
+    <string name="change_password">パスワードを変更</string>
+    <string name="remove_password">パスワードを削除</string>
+    <string name="password_set">パスワードを設定しました。アプリを離れるとロックされます。</string>
+    <string name="wrong_password">パスワードが違います</string>
+    <string name="wait">試行回数が多すぎます。%1$s お待ちください</string>
+    <string name="open">開く</string>
+    <string name="forgotten">パスワードを忘れた</string>
+    <string name="password">パスワード</string>
+    <string name="repeat_password">パスワードを再入力</string>
+    <string name="enter_password">パスワードを入力</string>
+    <string name="password_too_short">最小文字数: %1$d</string>
+    <string name="passwords_differ">パスワードが一致しません</string>
+    <string name="checking">パスワードを確認しています…</string>
+    <string name="next">次へ</string>
+    <string name="delete">削除</string>
+</resources>

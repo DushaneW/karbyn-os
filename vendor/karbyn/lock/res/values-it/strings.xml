@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">Imposta password dell\'app</string>
+    <string name="change_password">Cambia password</string>
+    <string name="remove_password">Rimuovi password</string>
+    <string name="password_set">Password impostata. L\'app si blocca quando esci.</string>
+    <string name="wrong_password">Password errata</string>
+    <string name="wait">Troppi tentativi. Attendi %1$s</string>
+    <string name="open">Apri</string>
+    <string name="forgotten">Password dimenticata</string>
+    <string name="password">Password</string>
+    <string name="repeat_password">Ripeti password</string>
+    <string name="enter_password">Inserisci la password</string>
+    <string name="password_too_short">Lunghezza minima: %1$d</string>
+    <string name="passwords_differ">Le password non corrispondono</string>
+    <string name="checking">Verifica della password…</string>
+    <string name="next">Avanti</string>
+    <string name="delete">Elimina</string>
+</resources>

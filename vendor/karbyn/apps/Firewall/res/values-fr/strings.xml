@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pare-feu</string>
+    <string name="more">Autres options</string>
+    <string name="search">Rechercher des applis</string>
+    <string name="show_system">Afficher les composants du système</string>
+    <string name="intro">Coupez Internet aux applis qui n\'en ont pas besoin.</string>
+    <string name="blocked_count">Bloquées : %1$d</string>
+    <string name="sent">Envoyé en %1$d jours : %2$s</string>
+    <string name="nothing_sent">Rien envoyé en %1$d jours</string>
+    <string name="blocked">Pas d\'Internet</string>
+    <string name="block">Bloquer</string>
+    <string name="system_warning">Cet élément fait partie du système. Sans Internet, certaines fonctions du téléphone peuvent cesser de marcher, par exemple les mises à jour.</string>
+    <string name="failed">Le système n\'a pas autorisé cette modification</string>
+    <string name="unavailable">Fonctionne uniquement dans Karbyn OS</string>
+    <string name="block_new">Bloquer les nouvelles applis</string>
+    <string name="minutes">Pendant %1$d minutes</string>
+    <string name="always">Définitivement</string>
+    <string name="until">Internet jusqu\'à %1$s</string>
+    <string name="new_app_blocked">%1$s n\'a pas Internet</string>
+    <string name="new_app_text">Le pare-feu bloque les nouvelles applis</string>
+    <string name="allow">Autoriser</string>
+</resources>

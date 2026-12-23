@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tresor</string>
+    <string name="intro">Datei mit einem Passwort sichern. Ohne das Passwort lässt sie sich nicht öffnen.</string>
+    <string name="encrypt_file">Datei verschlüsseln</string>
+    <string name="decrypt_file">Datei entschlüsseln</string>
+    <string name="details">AES-256. Kein Internetzugriff.</string>
+    <string name="new_password">Passwort festlegen</string>
+    <string name="new_password_hint">Ein vergessenes Passwort kann nicht wiederhergestellt werden.</string>
+    <string name="enter_password">Passwort eingeben</string>
+    <string name="password">Passwort</string>
+    <string name="repeat_password">Passwort wiederholen</string>
+    <string name="next">Weiter</string>
+    <string name="password_too_short">Mindestlänge: %1$d</string>
+    <string name="passwords_differ">Passwörter stimmen nicht überein</string>
+    <string name="checking_password">Passwort wird geprüft…</string>
+    <string name="encrypting">Wird verschlüsselt…</string>
+    <string name="decrypting">Wird entschlüsselt…</string>
+    <string name="encrypted">Verschlüsselte Kopie gespeichert. Die Originaldatei wurde nicht gelöscht.</string>
+    <string name="decrypted">Gespeichert als %1$s</string>
+    <string name="error_not_a_vault">Diese Datei wurde nicht mit Tresor verschlüsselt</string>
+    <string name="error_unsupported">Diese Datei erfordert eine neuere Version von Tresor</string>
+    <string name="error_wrong_password">Falsches Passwort oder beschädigte Datei</string>
+    <string name="error_damaged">Die Datei ist beschädigt oder unvollständig</string>
+    <string name="error_io">Datei konnte nicht gelesen oder gespeichert werden</string>
+    <string name="error_memory">Nicht genügend Arbeitsspeicher</string>
+    <string name="error_interrupted">Unterbrochen. Bitte erneut versuchen.</string>
+    <string name="error_same_file">Anderen Dateinamen wählen</string>
+</resources>

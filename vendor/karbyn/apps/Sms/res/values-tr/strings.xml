@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">Yeni mesaj</string>
+    <string name="empty">Henüz mesaj yok</string>
+    <string name="message">Mesaj</string>
+    <string name="send">Gönder</string>
+    <string name="sending">Gönderiliyor…</string>
+    <string name="failed">Gönderilemedi. Seçenekler için dokunun.</string>
+    <string name="warning">Normal SMS: operatör okuyabilir. Karbyn SMS ile şifreli yazmak için buraya dokunun.</string>
+    <string name="delete_chat">Görüşmeyi sil</string>
+    <string name="delete_chat_question">Bu görüşme silinsin mi? Bu işlem geri alınamaz.</string>
+    <string name="delete_message">Mesajı sil</string>
+    <string name="copy">Kopyala</string>
+    <string name="delete">Sil</string>
+    <string name="try_again">Tekrar dene</string>
+    <string name="to">Ad veya numara</string>
+    <string name="send_to">Gönder: %1$s</string>
+    <string name="set_default">SMS uygulaması yap</string>
+    <string name="default_text">Mesaj gönderip almak için bu, SMS uygulamanız olmalıdır.</string>
+    <string name="new_sms">Yeni SMS</string>
+    <string name="picture">Resimli mesaj</string>
+    <string name="picture_text">Biri size MMS gönderdi. Bu uygulama onu gösteremez.</string>
+    <string name="call">Ara</string>
+    <string name="more">Diğer seçenekler</string>
+</resources>

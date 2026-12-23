@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- For the notification dots. Launcher3 is not the home screen here and does not need it. -->
+    <string name="config_defaultListenerAccessPackages" translatable="false">os.karbyn.home</string>
+
+    <!-- Also the phone app that shows emergency calls, whatever the user has chosen. -->
+    <string name="config_defaultDialer" translatable="false">os.karbyn.phone</string>
+    <string name="config_defaultSms" translatable="false">os.karbyn.sms</string>
+</resources>

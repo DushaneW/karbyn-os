@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bouclier</string>
+    <string name="emergency">Redémarrage d\'urgence</string>
+    <string name="hold">Maintenir pour redémarrer</string>
+    <string name="emergency_text">Les clés de chiffrement quittent la mémoire. Ensuite, seul votre mot de passe ouvre le téléphone.</string>
+    <string name="unavailable">Fonctionne uniquement dans Karbyn OS</string>
+    <string name="power_off">Éteindre au lieu de redémarrer</string>
+    <string name="tripwires">Redémarrage automatique si le téléphone est verrouillé</string>
+    <string name="cable">Quand un câble est branché</string>
+    <string name="cable_text">Vous avez 30 secondes pour déverrouiller le téléphone.</string>
+    <string name="sim">Quand la carte SIM est retirée</string>
+    <string name="cable_connected">Câble branché</string>
+    <string name="unlock_now">Déverrouillez le téléphone dans les %1$d secondes, sinon il redémarrera</string>
+    <string name="state">Protection</string>
+    <string name="strong_lock">Mot de passe fort</string>
+    <string name="encryption">Stockage chiffré</string>
+    <string name="developer_off">Options pour les développeurs désactivées</string>
+    <string name="good">OK</string>
+    <string name="repair">Corriger</string>
+    <string name="power_button">Appuyer 5 fois sur le bouton Marche/Arrêt</string>
+    <string name="power_button_text">Rapidement, à la suite. Fonctionne aussi quand le téléphone est verrouillé. Remplace l\'appel d\'urgence SOS.</string>
+    <string name="wrong_password">Après 5 mots de passe incorrects</string>
+    <string name="wrong_password_reason">Permet à Bouclier de remarquer les mots de passe incorrects. Il ne peut ni voir ni modifier un mot de passe.</string>
+    <string name="gesture_on">Geste du bouton Marche/Arrêt autorisé</string>
+    <string name="verified">Système intact, bootloader verrouillé</string>
+    <string name="patched">Correctifs de sécurité à jour</string>
+    <string name="emulator">Émulateur : le bootloader, les mises à jour et le débogage USB ne se vérifient que sur un vrai téléphone.</string>
+    <string name="bootloader_unlocked">Le bootloader ne se verrouille qu\'avec un ordinateur, ce qui efface le téléphone. Si vous ne l\'avez pas déverrouillé vous-même, ne faites pas confiance à ce téléphone.</string>
+</resources>

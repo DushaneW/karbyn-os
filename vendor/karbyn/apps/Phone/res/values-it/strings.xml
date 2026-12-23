@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Telefono</string>
+    <string name="keypad">Tastiera</string>
+    <string name="recent">Recenti</string>
+    <string name="people">Contatti</string>
+    <string name="search">Cerca contatti</string>
+    <string name="no_calls">Ancora nessuna chiamata</string>
+    <string name="no_people">Ancora nessun contatto</string>
+    <string name="add_person">Aggiungi contatto</string>
+    <string name="name">Nome</string>
+    <string name="number">Numero</string>
+    <string name="save">Salva</string>
+    <string name="call">Chiama</string>
+    <string name="send_sms">Invia SMS</string>
+    <string name="copy">Copia numero</string>
+    <string name="delete_call">Rimuovi dall\'elenco</string>
+    <string name="delete_person">Elimina contatto</string>
+    <string name="delete_person_question">Eliminare %1$s? L\'operazione non può essere annullata.</string>
+    <string name="delete">Elimina</string>
+    <string name="delete_digit">Cancella cifra</string>
+    <string name="missed">Persa</string>
+    <string name="incoming">In arrivo</string>
+    <string name="outgoing">In uscita</string>
+    <string name="declined">Rifiutata</string>
+    <string name="unknown">Numero sconosciuto</string>
+    <string name="set_default">Imposta come app Telefono</string>
+    <string name="default_text">Per mostrare le chiamate e la cronologia, questa deve essere la tua app Telefono.</string>
+    <string name="not_default">Può farlo solo l\'app Telefono</string>
+    <string name="incoming_call">Chiamata in arrivo</string>
+    <string name="calling">Chiamata in corso…</string>
+    <string name="on_hold">In attesa</string>
+    <string name="waiting">In attesa: %1$s</string>
+    <string name="ended">Chiamata terminata</string>
+    <string name="mute">Muto</string>
+    <string name="speaker">Vivavoce</string>
+    <string name="hold">Attesa</string>
+    <string name="hang_up">Riaggancia</string>
+    <string name="answer">Rispondi</string>
+    <string name="decline">Rifiuta</string>
+    <string name="warning">Chiamata normale: l\'operatore può ascoltarla.</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shield</string>
+    <string name="emergency">Emergency restart</string>
+    <string name="hold">Hold to restart</string>
+    <string name="emergency_text">The encryption keys leave the memory. After that, only your password opens the phone.</string>
+    <string name="unavailable">Works only in Karbyn OS</string>
+    <string name="power_off">Power off instead of restarting</string>
+    <string name="tripwires">Restart by itself while locked</string>
+    <string name="cable">When a cable is plugged in</string>
+    <string name="cable_text">You have 30 seconds to unlock the phone.</string>
+    <string name="sim">When the SIM card is removed</string>
+    <string name="cable_connected">Cable connected</string>
+    <string name="unlock_now">Unlock the phone within %1$d seconds or it will restart</string>
+    <string name="state">Protection</string>
+    <string name="strong_lock">Strong password</string>
+    <string name="encryption">Encrypted storage</string>
+    <string name="developer_off">Developer options off</string>
+    <string name="good">OK</string>
+    <string name="repair">Fix</string>
+    <string name="power_button">Press the power button 5 times</string>
+    <string name="power_button_text">Quickly one after another. Also works while the phone is locked. Replaces the SOS emergency call.</string>
+    <string name="wrong_password">After 5 wrong passwords</string>
+    <string name="wrong_password_reason">Lets Shield notice wrong passwords. It cannot see or change any password.</string>
+    <string name="gesture_on">Power button gesture allowed</string>
+    <string name="verified">System unchanged, bootloader locked</string>
+    <string name="patched">Security updates up to date</string>
+    <string name="emulator">Emulator: the bootloader, updates and USB debugging can only be checked on a real phone.</string>
+    <string name="bootloader_unlocked">The bootloader can only be locked with a computer, and this erases the phone. If you did not unlock it yourself, do not trust this phone.</string>
+</resources>

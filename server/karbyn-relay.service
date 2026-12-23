@@ -1,0 +1,24 @@
+# Copy to /etc/systemd/system, relay.py to /opt/karbyn/relay.py, and write the access code to
+# /etc/karbyn-relay.conf as CODE=...
+
+[Unit]
+Description=Karbyn OS call relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/karbyn-relay.conf
+ExecStart=/usr/bin/python3 /opt/karbyn/relay.py
+Restart=always
+DynamicUser=yes
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+MemoryDenyWriteExecute=yes
+
+[Install]
+WantedBy=multi-user.target

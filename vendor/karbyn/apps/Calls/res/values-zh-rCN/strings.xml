@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">中继服务器</string>
+    <string name="relays_text">每次通话都会经过从中随机选择的一台服务器。服务器无法窃听，但能看到双方的 IP 地址。每行一个地址。</string>
+    <string name="relay_invalid">不是服务器地址：%1$s</string>
+    <string name="save">保存</string>
+    <string name="saved">已保存</string>
+    <string name="voice">声音</string>
+    <string name="voice_text">改变您的声音。无法对分析录音的人隐藏您的身份。</string>
+    <string name="voice_normal">正常</string>
+    <string name="voice_low">低沉</string>
+    <string name="voice_high">尖细</string>
+    <string name="voice_robot">机器人</string>
+    <string name="mute">静音</string>
+    <string name="speaker">扬声器</string>
+    <string name="hang_up">挂断</string>
+    <string name="answer">接听</string>
+    <string name="decline">拒绝</string>
+    <string name="on">开启</string>
+    <string name="off">关闭</string>
+    <string name="incoming">来电</string>
+    <string name="missed">未接来电</string>
+    <string name="connecting">正在连接…</string>
+    <string name="ringing">正在响铃…</string>
+    <string name="ended">通话已结束</string>
+    <string name="no_answer">无人接听</string>
+    <string name="declined">对方已拒绝</string>
+    <string name="failed">无法连接到服务器</string>
+    <string name="over">通话已经结束</string>
+    <string name="no_microphone">麦克风不可用</string>
+    <string name="permission_microphone">请允许使用麦克风以进行通话</string>
+    <string name="app_name">安全通话</string>
+    <string name="tap_to_call">端到端加密。点按联系人即可拨打。</string>
+    <string name="add_relay">添加中继服务器</string>
+    <string name="nobody">您可以呼叫在 Karbyn SMS 中配对的人。</string>
+    <string name="open_messages">打开 Karbyn SMS</string>
+    <string name="voice_changer">变声器</string>
+    <string name="try_voice">试一试</string>
+    <string name="stop">停止</string>
+    <string name="speak_now">请说话…</string>
+    <string name="how_you_sound">对方会听到这样的声音</string>
+    <string name="no_invite">Karbyn SMS 无法发送邀请。请打开它并允许访问短信。</string>
+    <string name="people_locked">Karbyn SMS 受密码保护。请打开它并从聊天中拨打。</string>
+</resources>

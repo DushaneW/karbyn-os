@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">電話</string>
+    <string name="keypad">キーパッド</string>
+    <string name="recent">履歴</string>
+    <string name="people">連絡先</string>
+    <string name="search">連絡先を検索</string>
+    <string name="no_calls">通話はまだありません</string>
+    <string name="no_people">連絡先はまだありません</string>
+    <string name="add_person">連絡先を追加</string>
+    <string name="name">名前</string>
+    <string name="number">番号</string>
+    <string name="save">保存</string>
+    <string name="call">発信</string>
+    <string name="send_sms">SMS を送信</string>
+    <string name="copy">番号をコピー</string>
+    <string name="delete_call">リストから削除</string>
+    <string name="delete_person">連絡先を削除</string>
+    <string name="delete_person_question">%1$s を削除しますか？この操作は取り消せません。</string>
+    <string name="delete">削除</string>
+    <string name="delete_digit">数字を削除</string>
+    <string name="missed">不在着信</string>
+    <string name="incoming">着信</string>
+    <string name="outgoing">発信済み</string>
+    <string name="declined">拒否</string>
+    <string name="unknown">不明な番号</string>
+    <string name="set_default">電話アプリに設定</string>
+    <string name="default_text">通話と履歴を表示するには、これを電話アプリに設定する必要があります。</string>
+    <string name="not_default">電話アプリでのみ可能です</string>
+    <string name="incoming_call">着信中</string>
+    <string name="calling">呼び出し中…</string>
+    <string name="on_hold">保留中</string>
+    <string name="waiting">待機中: %1$s</string>
+    <string name="ended">通話終了</string>
+    <string name="mute">ミュート</string>
+    <string name="speaker">スピーカー</string>
+    <string name="hold">保留</string>
+    <string name="hang_up">通話を終了</string>
+    <string name="answer">応答</string>
+    <string name="decline">拒否</string>
+    <string name="warning">通常の通話: 通信事業者が傍受できます。</string>
+</resources>

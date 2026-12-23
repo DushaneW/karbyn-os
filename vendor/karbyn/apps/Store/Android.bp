@@ -1,0 +1,37 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynStore",
+    srcs: ["src/**/*.java"],
+    static_libs: [
+        "KarbynIcons",
+        "KarbynPeople",
+        "KarbynUi",
+    ],
+    product_specific: true,
+    privileged: true,
+    sdk_version: "current",
+    min_sdk_version: "34",
+    required: [
+        "preinstalled-packages-karbyn-store.xml",
+        "privapp-permissions-karbyn-store.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-store.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-store.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-karbyn-store.xml",
+    product_specific: true,
+    src: "permissions/privapp-permissions-karbyn-store.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+}

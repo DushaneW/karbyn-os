@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kasa</string>
+    <string name="intro">Bir dosyayı parolayla koruyun. Parola olmadan açılamaz.</string>
+    <string name="encrypt_file">Dosya şifrele</string>
+    <string name="decrypt_file">Dosyanın şifresini çöz</string>
+    <string name="details">AES-256. İnternet erişimi yok.</string>
+    <string name="new_password">Parola belirle</string>
+    <string name="new_password_hint">Unutulan parola kurtarılamaz.</string>
+    <string name="enter_password">Parolayı girin</string>
+    <string name="password">Parola</string>
+    <string name="repeat_password">Parolayı tekrarla</string>
+    <string name="next">İleri</string>
+    <string name="password_too_short">Minimum uzunluk: %1$d</string>
+    <string name="passwords_differ">Parolalar eşleşmiyor</string>
+    <string name="checking_password">Parola kontrol ediliyor…</string>
+    <string name="encrypting">Şifreleniyor…</string>
+    <string name="decrypting">Şifre çözülüyor…</string>
+    <string name="encrypted">Şifreli kopya kaydedildi. Orijinal dosya silinmedi.</string>
+    <string name="decrypted">%1$s olarak kaydedildi</string>
+    <string name="error_not_a_vault">Bu dosya Kasa ile şifrelenmemiş</string>
+    <string name="error_unsupported">Bu dosya için Kasa uygulamasının daha yeni bir sürümü gerekiyor</string>
+    <string name="error_wrong_password">Yanlış parola veya hasarlı dosya</string>
+    <string name="error_damaged">Dosya hasarlı veya eksik</string>
+    <string name="error_io">Dosya okunamadı veya kaydedilemedi</string>
+    <string name="error_memory">Yetersiz bellek</string>
+    <string name="error_interrupted">İşlem yarıda kesildi. Tekrar deneyin.</string>
+    <string name="error_same_file">Farklı bir dosya adı seçin</string>
+</resources>

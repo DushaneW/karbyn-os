@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zapora</string>
+    <string name="more">Więcej opcji</string>
+    <string name="search">Szukaj aplikacji</string>
+    <string name="show_system">Pokaż części systemu</string>
+    <string name="intro">Wyłącz internet aplikacjom, które go nie potrzebują.</string>
+    <string name="blocked_count">Zablokowane: %1$d</string>
+    <string name="sent">Wysłane przez %1$d dni: %2$s</string>
+    <string name="nothing_sent">Nic nie wysłano przez %1$d dni</string>
+    <string name="blocked">Bez internetu</string>
+    <string name="block">Zablokuj</string>
+    <string name="system_warning">To część systemu. Bez internetu mogą przestać działać niektóre funkcje telefonu, na przykład aktualizacje.</string>
+    <string name="failed">System nie pozwolił na tę zmianę</string>
+    <string name="unavailable">Działa tylko w Karbyn OS</string>
+    <string name="block_new">Blokuj nowe aplikacje</string>
+    <string name="minutes">Na %1$d minut</string>
+    <string name="always">Na stałe</string>
+    <string name="until">Internet do %1$s</string>
+    <string name="new_app_blocked">%1$s nie ma internetu</string>
+    <string name="new_app_text">Zapora blokuje nowe aplikacje</string>
+    <string name="allow">Zezwól</string>
+</resources>

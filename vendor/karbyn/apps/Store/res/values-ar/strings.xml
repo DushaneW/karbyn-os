@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">التطبيقات</string>
+    <string name="intro">مباشرة من المطورين. لا تُثبَّت الملفات ذات التوقيع الخاطئ.</string>
+    <string name="messengers">المراسلة</string>
+    <string name="mail_web">البريد والويب</string>
+    <string name="more_apps">المزيد من التطبيقات</string>
+    <string name="about_signal">رسائل ومكالمات مشفّرة. يحتاج إلى رقم هاتف.</string>
+    <string name="about_session">رسائل مشفّرة من دون رقم هاتف.</string>
+    <string name="about_telegram">الدردشات السرية وحدها مشفّرة من طرف إلى طرف.</string>
+    <string name="about_proton">صندوق بريد مشفّر من سويسرا.</string>
+    <string name="about_tor">يخفي هوية زائر الموقع.</string>
+    <string name="about_fdroid">متجر للتطبيقات الحرة.</string>
+    <string name="about_accrescent">متجر صغير يفحص كل تطبيق.</string>
+    <string name="about_play">عبر متجر GrapheneOS في بيئة معزولة.</string>
+    <string name="install">تثبيت</string>
+    <string name="update">تحديث</string>
+    <string name="open">فتح</string>
+    <string name="cancel">إلغاء</string>
+    <string name="waiting">في انتظار Wi-Fi</string>
+    <string name="downloading">جارٍ التنزيل: %1$d%%</string>
+    <string name="installing">جارٍ التثبيت…</string>
+    <string name="installing_apps">تثبيت التطبيقات</string>
+    <string name="automatic">التحديث تلقائيًا</string>
+    <string name="automatic_text">مرة يوميًا عبر Wi-Fi.</string>
+    <string name="no_connection">لا يوجد اتصال. ستُعاد المحاولة.</string>
+    <string name="no_space">لا توجد مساحة كافية</string>
+    <string name="not_genuine">التوقيع خاطئ. لم يُثبَّت شيء.</string>
+    <string name="not_installed">رفض النظام التثبيت</string>
+</resources>

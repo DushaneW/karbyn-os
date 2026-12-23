@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Брандмауэр</string>
+    <string name="more">Другие параметры</string>
+    <string name="search">Поиск приложений</string>
+    <string name="show_system">Показать части системы</string>
+    <string name="intro">Отключите интернет приложениям, которым он не нужен.</string>
+    <string name="blocked_count">Заблокировано: %1$d</string>
+    <string name="sent">Отправлено за %1$d дней: %2$s</string>
+    <string name="nothing_sent">За %1$d дней ничего не отправлено</string>
+    <string name="blocked">Без интернета</string>
+    <string name="block">Заблокировать</string>
+    <string name="system_warning">Это часть системы. Без интернета некоторые функции телефона могут перестать работать, например обновления.</string>
+    <string name="failed">Система не разрешила это изменение</string>
+    <string name="unavailable">Работает только в Karbyn OS</string>
+    <string name="block_new">Блокировать новые приложения</string>
+    <string name="minutes">На %1$d минут</string>
+    <string name="always">Навсегда</string>
+    <string name="until">Интернет до %1$s</string>
+    <string name="new_app_blocked">%1$s: нет интернета</string>
+    <string name="new_app_text">Брандмауэр блокирует новые приложения</string>
+    <string name="allow">Разрешить</string>
+</resources>

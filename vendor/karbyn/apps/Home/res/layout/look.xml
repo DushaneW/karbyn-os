@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="14dp"
+    android:paddingTop="26dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-light"
+        android:paddingEnd="28dp"
+        android:paddingStart="28dp"
+        android:text="@string/look"
+        android:textColor="@color/text"
+        android:textSize="28sp" />
+
+    <LinearLayout
+        android:id="@+id/colors"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="18dp"
+        android:orientation="horizontal" />
+
+    <Switch
+        android:id="@+id/labels"
+        style="@style/SheetRow"
+        android:text="@string/names" />
+
+    <Switch
+        android:id="@+id/original_icons"
+        style="@style/SheetRow"
+        android:text="@string/original_icons" />
+
+    <Switch
+        android:id="@+id/dots"
+        style="@style/SheetRow"
+        android:text="@string/notification_dots" />
+
+    <TextView
+        android:id="@+id/karbyn_wallpaper"
+        style="@style/SheetRow"
+        android:text="@string/karbyn_wallpaper" />
+
+    <TextView
+        android:id="@+id/choose_wallpaper"
+        style="@style/SheetRow"
+        android:text="@string/choose_wallpaper" />
+</LinearLayout>

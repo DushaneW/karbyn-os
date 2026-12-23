@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notatki</string>
+    <string name="more">Więcej opcji</string>
+    <string name="new_note">Nowa notatka</string>
+    <string name="empty">Nie ma jeszcze notatek. Teksty i zdjęcia, które tu dodasz, będą zaszyfrowane.</string>
+    <string name="write">Napisz coś…</string>
+    <string name="add_photo">Dodaj zdjęcie</string>
+    <string name="take_photo">Zrób zdjęcie</string>
+    <string name="delete_note">Usuń notatkę</string>
+    <string name="delete_question">Usunąć tę notatkę i jej zdjęcia? Tego nie da się cofnąć.</string>
+    <string name="delete_photo_question">Usunąć to zdjęcie? Tego nie da się cofnąć.</string>
+    <string name="save_copy">Zapisz w telefonie</string>
+    <string name="saved">Zapisano, już bez szyfrowania</string>
+    <string name="failed">Nie udało się</string>
+    <string name="original_stays">Oryginał jest nadal w galerii. Usuń go tam, jeśli nikt nie ma go widzieć.</string>
+    <string name="photo">Zdjęcie</string>
+    <string name="password_hint">Szyfruje wszystkie notatki i zdjęcia. Zapomnianego hasła nie da się odzyskać.</string>
+    <string name="erase_question">Bez hasła nikt nie odczyta notatek. Usunąć wszystkie notatki i zdjęcia i zacząć od nowa? Tego nie da się cofnąć.</string>
+</resources>

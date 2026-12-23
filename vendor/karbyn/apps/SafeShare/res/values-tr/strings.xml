@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">Göndermeden önce fotoğraf, video ve PDF dosyalarından konumu, telefon modelini, tarihi ve diğer gizli verileri siler. Asılları değişmez.</string>
+    <string name="choose">Dosya seç</string>
+    <string name="cleaning">Temizleniyor…</string>
+    <string name="removed">Silindi</string>
+    <string name="left_out">Atlandı</string>
+    <string name="location">Konum: %1$s</string>
+    <string name="device">Telefon veya kamera: %1$s</string>
+    <string name="date">Tarih: %1$s</string>
+    <string name="author">Yazar: %1$s</string>
+    <string name="other">Diğer gizli veriler: %1$s</string>
+    <string name="name">Dosya adı: %1$s</string>
+    <string name="pages">Gizli metin ve yorumlar: sayfalar artık resim</string>
+    <string name="unsupported">Bu dosya türü temizlenemez</string>
+    <string name="damaged">Dosya bozuk veya korumalı</string>
+    <string name="visible">Görülen ve duyulan kalır: yüzler, tabelalar, sesler.</string>
+    <string name="share">Paylaş</string>
+</resources>

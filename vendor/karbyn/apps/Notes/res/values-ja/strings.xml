@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">メモ</string>
+    <string name="more">その他のオプション</string>
+    <string name="new_note">新しいメモ</string>
+    <string name="empty">メモはまだありません。ここに追加した文章と写真は暗号化されます。</string>
+    <string name="write">何か書いてください…</string>
+    <string name="add_photo">写真を追加</string>
+    <string name="take_photo">写真を撮る</string>
+    <string name="delete_note">メモを削除</string>
+    <string name="delete_question">このメモと写真を削除しますか？この操作は取り消せません。</string>
+    <string name="delete_photo_question">この写真を削除しますか？この操作は取り消せません。</string>
+    <string name="save_copy">スマートフォンに保存</string>
+    <string name="saved">保存しました（暗号化なし）</string>
+    <string name="failed">うまくいきませんでした</string>
+    <string name="original_stays">元の写真はまだギャラリーにあります。見られたくない場合はそちらで削除してください。</string>
+    <string name="photo">写真</string>
+    <string name="password_hint">すべてのメモと写真を暗号化します。忘れたパスワードは復元できません。</string>
+    <string name="erase_question">パスワードがなければメモは誰にも読めません。すべてのメモと写真を削除してやり直しますか？この操作は取り消せません。</string>
+</resources>

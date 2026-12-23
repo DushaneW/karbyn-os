@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cortafuegos</string>
+    <string name="more">Más opciones</string>
+    <string name="search">Buscar aplicaciones</string>
+    <string name="show_system">Mostrar partes del sistema</string>
+    <string name="intro">Quita Internet a las aplicaciones que no lo necesitan.</string>
+    <string name="blocked_count">Bloqueadas: %1$d</string>
+    <string name="sent">Enviado en %1$d días: %2$s</string>
+    <string name="nothing_sent">Nada enviado en %1$d días</string>
+    <string name="blocked">Sin Internet</string>
+    <string name="block">Bloquear</string>
+    <string name="system_warning">Es una parte del sistema. Sin Internet, algunas funciones del teléfono pueden dejar de funcionar, por ejemplo las actualizaciones.</string>
+    <string name="failed">El sistema no ha permitido este cambio</string>
+    <string name="unavailable">Solo funciona en Karbyn OS</string>
+    <string name="block_new">Bloquear aplicaciones nuevas</string>
+    <string name="minutes">Durante %1$d minutos</string>
+    <string name="always">Permanentemente</string>
+    <string name="until">Internet hasta las %1$s</string>
+    <string name="new_app_blocked">%1$s no tiene Internet</string>
+    <string name="new_app_text">El cortafuegos bloquea las aplicaciones nuevas</string>
+    <string name="allow">Permitir</string>
+</resources>

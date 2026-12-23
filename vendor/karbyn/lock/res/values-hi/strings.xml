@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">ऐप का पासवर्ड सेट करें</string>
+    <string name="change_password">पासवर्ड बदलें</string>
+    <string name="remove_password">पासवर्ड हटाएँ</string>
+    <string name="password_set">पासवर्ड सेट हो गया। बाहर निकलते ही ऐप लॉक हो जाता है।</string>
+    <string name="wrong_password">गलत पासवर्ड</string>
+    <string name="wait">बहुत ज़्यादा कोशिशें। %1$s रुकें</string>
+    <string name="open">खोलें</string>
+    <string name="forgotten">पासवर्ड भूल गए</string>
+    <string name="password">पासवर्ड</string>
+    <string name="repeat_password">पासवर्ड दोबारा डालें</string>
+    <string name="enter_password">पासवर्ड डालें</string>
+    <string name="password_too_short">कम से कम लंबाई: %1$d</string>
+    <string name="passwords_differ">पासवर्ड मेल नहीं खाते</string>
+    <string name="checking">पासवर्ड की जाँच हो रही है…</string>
+    <string name="next">आगे बढ़ें</string>
+    <string name="delete">मिटाएँ</string>
+</resources>

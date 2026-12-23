@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">Задать пароль приложения</string>
+    <string name="change_password">Изменить пароль</string>
+    <string name="remove_password">Удалить пароль</string>
+    <string name="password_set">Пароль задан. Приложение блокируется при выходе.</string>
+    <string name="wrong_password">Неверный пароль</string>
+    <string name="wait">Слишком много попыток. Подождите %1$s</string>
+    <string name="open">Открыть</string>
+    <string name="forgotten">Не помню пароль</string>
+    <string name="password">Пароль</string>
+    <string name="repeat_password">Повторите пароль</string>
+    <string name="enter_password">Введите пароль</string>
+    <string name="password_too_short">Минимальная длина: %1$d</string>
+    <string name="passwords_differ">Пароли не совпадают</string>
+    <string name="checking">Проверка пароля…</string>
+    <string name="next">Далее</string>
+    <string name="delete">Удалить</string>
+</resources>

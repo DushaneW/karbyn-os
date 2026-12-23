@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">Nova mensagem</string>
+    <string name="empty">Ainda não há mensagens</string>
+    <string name="message">Mensagem</string>
+    <string name="send">Enviar</string>
+    <string name="sending">Enviando…</string>
+    <string name="failed">Não enviada. Toque para ver opções.</string>
+    <string name="warning">SMS comum: a operadora pode ler. Toque aqui para escrever criptografado com o Karbyn SMS.</string>
+    <string name="delete_chat">Excluir conversa</string>
+    <string name="delete_chat_question">Excluir esta conversa? Isso não pode ser desfeito.</string>
+    <string name="delete_message">Excluir mensagem</string>
+    <string name="copy">Copiar</string>
+    <string name="delete">Excluir</string>
+    <string name="try_again">Tentar de novo</string>
+    <string name="to">Nome ou número</string>
+    <string name="send_to">Enviar para %1$s</string>
+    <string name="set_default">Usar como app de SMS</string>
+    <string name="default_text">Para enviar e receber mensagens, este precisa ser seu app de SMS.</string>
+    <string name="new_sms">Novo SMS</string>
+    <string name="picture">Mensagem com foto</string>
+    <string name="picture_text">Alguém enviou um MMS para você. Este app não consegue mostrá-lo.</string>
+    <string name="call">Ligar</string>
+    <string name="more">Mais opções</string>
+</resources>

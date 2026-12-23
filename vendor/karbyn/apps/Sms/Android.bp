@@ -1,0 +1,27 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynSms",
+    srcs: ["src/**/*.java"],
+    static_libs: [
+        "KarbynIcons",
+        "KarbynPeople",
+        "KarbynUi",
+    ],
+    product_specific: true,
+    sdk_version: "current",
+    min_sdk_version: "33",
+    // Made the default SMS app in overlay/frameworks/base/core.
+    overrides: ["messaging"],
+    required: ["preinstalled-packages-karbyn-sms.xml"],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-sms.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-sms.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}

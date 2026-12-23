@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Szyfrowane SMS-y</string>
+    <string name="empty">Nikogo tu jeszcze nie ma. Spotkajcie się i zeskanujcie swoje kody.</string>
+    <string name="add_person">Dodaj osobę</string>
+    <string name="own_number">Twój numer telefonu</string>
+    <string name="own_number_hint">Na ten numer telefon drugiej osoby będzie wysyłać wiadomości.</string>
+    <string name="invalid_number">To nie jest numer telefonu</string>
+    <string name="pair_intro">Jedna osoba pokazuje kod, a druga go skanuje. Potem odwrotnie.</string>
+    <string name="show_code">Pokaż kod</string>
+    <string name="scan_code">Zeskanuj kod</string>
+    <string name="show_invite">Pokaż ten kod do zeskanowania. Potem zeskanuj kod na telefonie drugiej osoby.</string>
+    <string name="scan_their_code">Zeskanuj kod drugiej osoby</string>
+    <string name="scan_other">Zeskanuj kod na drugim telefonie.</string>
+    <string name="show_answer">Pokaż ten kod drugiej osobie do zeskanowania.</string>
+    <string name="done">Gotowe</string>
+    <string name="person_name">Imię</string>
+    <string name="who_is_this">Kto to jest?</string>
+    <string name="invalid_code">Ten kod nie działa. Zacznij od nowa.</string>
+    <string name="camera_error">Aparat jest niedostępny</string>
+    <string name="permission_camera">Zezwól na dostęp do aparatu, aby skanować kody</string>
+    <string name="permission_sms">Zezwól na dostęp do SMS-ów, aby wysyłać i odbierać wiadomości</string>
+    <string name="message">Wiadomość</string>
+    <string name="send">Wyślij</string>
+    <string name="more">Więcej opcji</string>
+    <string name="sms_count">Maks. liczba SMS-ów: %1$d</string>
+    <string name="too_long">Wiadomość jest za długa</string>
+    <string name="waiting">Oczekiwanie na SMS z potwierdzeniem od: %1$s</string>
+    <string name="sending">Wysyłanie…</string>
+    <string name="failed">Nie wysłano. Dotknij, aby ponowić.</string>
+    <string name="unreadable">Nie udało się odszyfrować wiadomości</string>
+    <string name="new_message">Nowa wiadomość</string>
+    <string name="confirm_again">Wyślij potwierdzenie ponownie</string>
+    <string name="delete_person">Usuń osobę</string>
+    <string name="delete_question">Usunąć: %1$s i wszystkie wiadomości? Tego nie można cofnąć.</string>
+    <string name="call">Zadzwoń</string>
+    <string name="call_sent">Połączenie wychodzące</string>
+    <string name="call_received">Połączenie przychodzące</string>
+    <string name="call_setup">Najpierw dodaj serwer w aplikacji Rozmowy</string>
+    <string name="password_hint">Szyfruje historię wiadomości i połączeń. Zapomnianego hasła nie da się odzyskać.</string>
+    <string name="delete_history">Bez hasła nikt nie odczyta historii. Usunąć wszystkie wiadomości i zacząć od nowa? Osoby zostaną. Tego nie da się cofnąć.</string>
+    <string name="code_parts">Kod składa się z %1$d części i sam się zmienia. Trzymaj przed nim nieruchomo drugi telefon.</string>
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A separate app, so that the Messages app can do without internet access. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="os.karbyn.calls">
+
+    <permission
+        android:name="os.karbyn.permission.CALL"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- The Messages app hands invites only to an app that holds this. -->
+    <uses-permission android:name="os.karbyn.permission.CALL" />
+
+    <uses-feature android:name="android.hardware.microphone" />
+
+    <queries>
+        <package android:name="os.karbyn.messages" />
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/no_transfer"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/launcher_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Calls">
+
+        <activity
+            android:name=".PeopleActivity"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:parentActivityName=".PeopleActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".CallActivity"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:permission="os.karbyn.permission.CALL"
+            android:taskAffinity="os.karbyn.calls.call" />
+
+        <service
+            android:name=".CallService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+        <receiver
+            android:name=".IncomingReceiver"
+            android:exported="true"
+            android:permission="os.karbyn.permission.CALL" />
+
+        <receiver
+            android:name=".RingingReceiver"
+            android:exported="false" />
+
+        <provider
+            android:name=".InviteProvider"
+            android:authorities="os.karbyn.calls"
+            android:exported="true"
+            android:permission="os.karbyn.permission.CALL" />
+    </application>
+</manifest>

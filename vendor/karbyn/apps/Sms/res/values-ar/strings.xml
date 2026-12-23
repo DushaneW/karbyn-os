@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">رسالة جديدة</string>
+    <string name="empty">لا توجد رسائل بعد</string>
+    <string name="message">رسالة</string>
+    <string name="send">إرسال</string>
+    <string name="sending">جارٍ الإرسال…</string>
+    <string name="failed">لم تُرسل. انقر لعرض الخيارات.</string>
+    <string name="warning">رسالة SMS عادية: يمكن لشركة الاتصالات قراءتها. انقر هنا للكتابة بتشفير عبر Karbyn SMS.</string>
+    <string name="delete_chat">حذف المحادثة</string>
+    <string name="delete_chat_question">هل تريد حذف هذه المحادثة؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="delete_message">حذف الرسالة</string>
+    <string name="copy">نسخ</string>
+    <string name="delete">حذف</string>
+    <string name="try_again">إعادة المحاولة</string>
+    <string name="to">الاسم أو الرقم</string>
+    <string name="send_to">إرسال إلى %1$s</string>
+    <string name="set_default">تعيين كتطبيق SMS</string>
+    <string name="default_text">لإرسال الرسائل واستلامها يجب أن يكون هذا تطبيق SMS لديك.</string>
+    <string name="new_sms">رسالة SMS جديدة</string>
+    <string name="picture">رسالة مصوّرة</string>
+    <string name="picture_text">أرسل إليك أحدهم رسالة MMS. لا يمكن لهذا التطبيق عرضها.</string>
+    <string name="call">اتصال</string>
+    <string name="more">خيارات أخرى</string>
+</resources>

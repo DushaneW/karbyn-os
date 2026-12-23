@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Главный экран Karbyn</string>
+    <string name="search">Поиск приложений</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="add_home">Добавить на главный экран</string>
+    <string name="remove_home">Убрать с главного экрана</string>
+    <string name="add_dock">Добавить в док</string>
+    <string name="remove_dock">Убрать из дока</string>
+    <string name="no_room">Нет места</string>
+    <string name="app_info">О приложении</string>
+    <string name="uninstall">Удалить</string>
+    <string name="look">Внешний вид</string>
+    <string name="names">Названия приложений</string>
+    <string name="original_icons">Исходные значки</string>
+    <string name="karbyn_wallpaper">Обои Karbyn</string>
+    <string name="choose_wallpaper">Выбрать обои</string>
+    <string name="color_number">Цвет %1$d</string>
+    <string name="notification_dots">Точки уведомлений</string>
+    <string name="new_notification">Новое уведомление</string>
+    <string name="remove">Убрать</string>
+</resources>

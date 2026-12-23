@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">Définir un mot de passe</string>
+    <string name="change_password">Changer le mot de passe</string>
+    <string name="remove_password">Supprimer le mot de passe</string>
+    <string name="password_set">Mot de passe défini. L\'application se verrouille quand vous la quittez.</string>
+    <string name="wrong_password">Mot de passe incorrect</string>
+    <string name="wait">Trop de tentatives. Attendez %1$s</string>
+    <string name="open">Ouvrir</string>
+    <string name="forgotten">Mot de passe oublié</string>
+    <string name="password">Mot de passe</string>
+    <string name="repeat_password">Répéter le mot de passe</string>
+    <string name="enter_password">Saisir le mot de passe</string>
+    <string name="password_too_short">Longueur minimale : %1$d</string>
+    <string name="passwords_differ">Les mots de passe ne correspondent pas</string>
+    <string name="checking">Vérification du mot de passe…</string>
+    <string name="next">Suivant</string>
+    <string name="delete">Supprimer</string>
+</resources>

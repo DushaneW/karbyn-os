@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Щит</string>
+    <string name="emergency">Екстрене перезавантаження</string>
+    <string name="hold">Утримуйте, щоб перезавантажити</string>
+    <string name="emergency_text">Ключі шифрування зникають із пам\'яті. Після цього телефон відкриє лише ваш пароль.</string>
+    <string name="unavailable">Працює лише в Karbyn OS</string>
+    <string name="power_off">Вимикати замість перезавантаження</string>
+    <string name="tripwires">Автоматичне перезавантаження заблокованого телефона</string>
+    <string name="cable">Коли під\'єднано кабель</string>
+    <string name="cable_text">Ви маєте 30 секунд, щоб розблокувати телефон.</string>
+    <string name="sim">Коли вийнято SIM-картку</string>
+    <string name="cable_connected">Під\'єднано кабель</string>
+    <string name="unlock_now">Розблокуйте телефон протягом %1$d с, інакше він перезавантажиться</string>
+    <string name="state">Захист</string>
+    <string name="strong_lock">Надійний пароль</string>
+    <string name="encryption">Зашифрована пам\'ять</string>
+    <string name="developer_off">Параметри розробника вимкнено</string>
+    <string name="good">Усе гаразд</string>
+    <string name="repair">Виправити</string>
+    <string name="power_button">5 натискань кнопки живлення</string>
+    <string name="power_button_text">Швидко, одне за одним. Працює й на заблокованому телефоні. Замінює екстрений виклик SOS.</string>
+    <string name="wrong_password">Після 5 неправильних паролів</string>
+    <string name="wrong_password_reason">Дає змогу Щиту помічати неправильні паролі. Він не бачить паролів і не може їх змінювати.</string>
+    <string name="gesture_on">Жест кнопки живлення дозволено</string>
+    <string name="verified">Систему не змінено, завантажувач заблоковано</string>
+    <string name="patched">Актуальні оновлення безпеки</string>
+    <string name="emulator">Емулятор: завантажувач, оновлення та налагодження USB можна перевірити лише на справжньому телефоні.</string>
+    <string name="bootloader_unlocked">Завантажувач можна заблокувати лише з комп\'ютера, і це зітре телефон. Якщо його розблокували не ви, не довіряйте цьому телефону.</string>
+</resources>

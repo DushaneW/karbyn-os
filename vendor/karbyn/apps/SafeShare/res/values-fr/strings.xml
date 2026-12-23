@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">Supprime la position, le modèle du téléphone, la date et d\'autres données cachées des photos, vidéos et fichiers PDF avant l\'envoi. Les originaux restent intacts.</string>
+    <string name="choose">Choisir des fichiers</string>
+    <string name="cleaning">Nettoyage…</string>
+    <string name="removed">Supprimé</string>
+    <string name="left_out">Ignoré</string>
+    <string name="location">Position : %1$s</string>
+    <string name="device">Téléphone ou appareil photo : %1$s</string>
+    <string name="date">Date : %1$s</string>
+    <string name="author">Auteur : %1$s</string>
+    <string name="other">Autres données cachées : %1$s</string>
+    <string name="name">Nom du fichier : %1$s</string>
+    <string name="pages">Texte caché et commentaires : les pages sont maintenant des images</string>
+    <string name="unsupported">Ce type de fichier ne peut pas être nettoyé</string>
+    <string name="damaged">Ce fichier est endommagé ou protégé</string>
+    <string name="visible">Ce qui se voit et s\'entend reste : visages, panneaux, voix.</string>
+    <string name="share">Partager</string>
+</resources>

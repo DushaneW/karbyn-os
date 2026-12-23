@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karbyn ホーム</string>
+    <string name="search">アプリを検索</string>
+    <string name="nothing_found">見つかりませんでした</string>
+    <string name="add_home">ホーム画面に追加</string>
+    <string name="remove_home">ホーム画面から削除</string>
+    <string name="add_dock">ドックに追加</string>
+    <string name="remove_dock">ドックから削除</string>
+    <string name="no_room">空きがありません</string>
+    <string name="app_info">アプリ情報</string>
+    <string name="uninstall">アンインストール</string>
+    <string name="look">外観</string>
+    <string name="names">アプリ名</string>
+    <string name="original_icons">元のアイコン</string>
+    <string name="karbyn_wallpaper">Karbyn の壁紙</string>
+    <string name="choose_wallpaper">壁紙を選択</string>
+    <string name="color_number">カラー %1$d</string>
+    <string name="notification_dots">通知ドット</string>
+    <string name="new_notification">新しい通知</string>
+    <string name="remove">削除</string>
+</resources>

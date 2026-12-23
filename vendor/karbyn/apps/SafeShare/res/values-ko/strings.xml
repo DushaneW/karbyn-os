@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">보내기 전에 사진, 동영상, PDF 파일에서 위치, 휴대전화 모델, 날짜 및 기타 숨겨진 데이터를 제거합니다. 원본은 그대로 유지됩니다.</string>
+    <string name="choose">파일 선택</string>
+    <string name="cleaning">정리 중…</string>
+    <string name="removed">제거됨</string>
+    <string name="left_out">제외됨</string>
+    <string name="location">위치: %1$s</string>
+    <string name="device">휴대전화 또는 카메라: %1$s</string>
+    <string name="date">날짜: %1$s</string>
+    <string name="author">작성자: %1$s</string>
+    <string name="other">기타 숨겨진 데이터: %1$s</string>
+    <string name="name">파일 이름: %1$s</string>
+    <string name="pages">숨겨진 텍스트와 댓글: 페이지가 이미지로 바뀌었습니다</string>
+    <string name="unsupported">이 형식의 파일은 정리할 수 없습니다</string>
+    <string name="damaged">파일이 손상되었거나 보호되어 있습니다</string>
+    <string name="visible">보이고 들리는 것은 남습니다: 얼굴, 간판, 목소리.</string>
+    <string name="share">공유</string>
+</resources>

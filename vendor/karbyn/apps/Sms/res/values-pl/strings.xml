@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">Nowa wiadomość</string>
+    <string name="empty">Nie ma jeszcze wiadomości</string>
+    <string name="message">Wiadomość</string>
+    <string name="send">Wyślij</string>
+    <string name="sending">Wysyłanie…</string>
+    <string name="failed">Nie wysłano. Dotknij, aby wybrać, co dalej.</string>
+    <string name="warning">Zwykły SMS: operator może go przeczytać. Dotknij tutaj, aby pisać szyfrowane w Karbyn SMS.</string>
+    <string name="delete_chat">Usuń rozmowę</string>
+    <string name="delete_chat_question">Usunąć tę rozmowę? Tego nie da się cofnąć.</string>
+    <string name="delete_message">Usuń wiadomość</string>
+    <string name="copy">Kopiuj</string>
+    <string name="delete">Usuń</string>
+    <string name="try_again">Spróbuj ponownie</string>
+    <string name="to">Nazwa lub numer</string>
+    <string name="send_to">Wyślij do %1$s</string>
+    <string name="set_default">Ustaw jako aplikację SMS</string>
+    <string name="default_text">Aby wysyłać i odbierać wiadomości, to musi być Twoja aplikacja SMS.</string>
+    <string name="new_sms">Nowy SMS</string>
+    <string name="picture">Wiadomość ze zdjęciem</string>
+    <string name="picture_text">Ktoś wysłał Ci MMS. Ta aplikacja nie potrafi go pokazać.</string>
+    <string name="call">Zadzwoń</string>
+    <string name="more">Więcej opcji</string>
+</resources>

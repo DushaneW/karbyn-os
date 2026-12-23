@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">메모</string>
+    <string name="more">옵션 더보기</string>
+    <string name="new_note">새 메모</string>
+    <string name="empty">아직 메모가 없습니다. 여기에 추가한 글과 사진은 암호화됩니다.</string>
+    <string name="write">내용을 입력하세요…</string>
+    <string name="add_photo">사진 추가</string>
+    <string name="take_photo">사진 찍기</string>
+    <string name="delete_note">메모 삭제</string>
+    <string name="delete_question">이 메모와 사진을 삭제할까요? 이 작업은 취소할 수 없습니다.</string>
+    <string name="delete_photo_question">이 사진을 삭제할까요? 이 작업은 취소할 수 없습니다.</string>
+    <string name="save_copy">휴대전화에 저장</string>
+    <string name="saved">저장됨, 더 이상 암호화되지 않음</string>
+    <string name="failed">실패했습니다</string>
+    <string name="original_stays">원본은 아직 갤러리에 있습니다. 아무도 보면 안 된다면 갤러리에서 삭제하세요.</string>
+    <string name="photo">사진</string>
+    <string name="password_hint">모든 메모와 사진을 암호화합니다. 잊어버린 비밀번호는 복구할 수 없습니다.</string>
+    <string name="erase_question">비밀번호 없이는 아무도 메모를 읽을 수 없습니다. 모든 메모와 사진을 삭제하고 다시 시작할까요? 이 작업은 취소할 수 없습니다.</string>
+</resources>

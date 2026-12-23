@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">中継サーバー</string>
+    <string name="relays_text">通話は毎回、これらのサーバーからランダムに選ばれた 1 台を経由します。サーバーは盗聴できませんが、双方の IP アドレスは見えます。1 行に 1 つ入力してください。</string>
+    <string name="relay_invalid">サーバーのアドレスではありません: %1$s</string>
+    <string name="save">保存</string>
+    <string name="saved">保存しました</string>
+    <string name="voice">声</string>
+    <string name="voice_text">声の聞こえ方を変えます。録音を分析する相手から身元を隠すものではありません。</string>
+    <string name="voice_normal">通常</string>
+    <string name="voice_low">低い</string>
+    <string name="voice_high">高い</string>
+    <string name="voice_robot">ロボット</string>
+    <string name="mute">ミュート</string>
+    <string name="speaker">スピーカー</string>
+    <string name="hang_up">通話を終了</string>
+    <string name="answer">応答</string>
+    <string name="decline">拒否</string>
+    <string name="on">オン</string>
+    <string name="off">オフ</string>
+    <string name="incoming">着信</string>
+    <string name="missed">不在着信</string>
+    <string name="connecting">接続しています…</string>
+    <string name="ringing">呼び出しています…</string>
+    <string name="ended">通話が終了しました</string>
+    <string name="no_answer">応答がありません</string>
+    <string name="declined">通話が拒否されました</string>
+    <string name="failed">サーバーに接続できませんでした</string>
+    <string name="over">通話はすでに終了しています</string>
+    <string name="no_microphone">マイクを使用できません</string>
+    <string name="permission_microphone">通話するには、マイクへのアクセスを許可してください</string>
+    <string name="app_name">安全な通話</string>
+    <string name="tap_to_call">エンドツーエンドで暗号化されています。相手をタップして発信します。</string>
+    <string name="add_relay">中継サーバーを追加</string>
+    <string name="nobody">Karbyn SMS でペア設定した相手に発信できます。</string>
+    <string name="open_messages">Karbyn SMS を開く</string>
+    <string name="voice_changer">ボイスチェンジャー</string>
+    <string name="try_voice">試す</string>
+    <string name="stop">停止</string>
+    <string name="speak_now">何か話してください…</string>
+    <string name="how_you_sound">このように聞こえます</string>
+    <string name="no_invite">Karbyn SMS が招待を送信できませんでした。アプリを開いて SMS へのアクセスを許可してください。</string>
+    <string name="people_locked">Karbyn SMS はパスワードで保護されています。アプリを開き、チャットから発信してください。</string>
+</resources>

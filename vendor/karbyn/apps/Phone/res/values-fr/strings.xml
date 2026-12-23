@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Téléphone</string>
+    <string name="keypad">Clavier</string>
+    <string name="recent">Récents</string>
+    <string name="people">Contacts</string>
+    <string name="search">Rechercher des contacts</string>
+    <string name="no_calls">Pas encore d\'appels</string>
+    <string name="no_people">Pas encore de contacts</string>
+    <string name="add_person">Ajouter un contact</string>
+    <string name="name">Nom</string>
+    <string name="number">Numéro</string>
+    <string name="save">Enregistrer</string>
+    <string name="call">Appeler</string>
+    <string name="send_sms">Envoyer un SMS</string>
+    <string name="copy">Copier le numéro</string>
+    <string name="delete_call">Retirer de la liste</string>
+    <string name="delete_person">Supprimer le contact</string>
+    <string name="delete_person_question">Supprimer %1$s ? Cette action est irréversible.</string>
+    <string name="delete">Supprimer</string>
+    <string name="delete_digit">Effacer un chiffre</string>
+    <string name="missed">Manqué</string>
+    <string name="incoming">Entrant</string>
+    <string name="outgoing">Sortant</string>
+    <string name="declined">Refusé</string>
+    <string name="unknown">Numéro inconnu</string>
+    <string name="set_default">Définir comme appli Téléphone</string>
+    <string name="default_text">Pour afficher les appels et l\'historique, ceci doit être votre appli Téléphone.</string>
+    <string name="not_default">Seule l\'appli Téléphone peut le faire</string>
+    <string name="incoming_call">Appel entrant</string>
+    <string name="calling">Appel en cours…</string>
+    <string name="on_hold">En attente</string>
+    <string name="waiting">En attente : %1$s</string>
+    <string name="ended">Appel terminé</string>
+    <string name="mute">Muet</string>
+    <string name="speaker">Haut-parleur</string>
+    <string name="hold">Attente</string>
+    <string name="hang_up">Raccrocher</string>
+    <string name="answer">Répondre</string>
+    <string name="decline">Refuser</string>
+    <string name="warning">Appel normal : l\'opérateur peut écouter.</string>
+</resources>

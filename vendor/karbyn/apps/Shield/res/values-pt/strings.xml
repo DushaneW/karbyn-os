@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Escudo</string>
+    <string name="emergency">Reinício de emergência</string>
+    <string name="hold">Segure para reiniciar</string>
+    <string name="emergency_text">As chaves de criptografia saem da memória. Depois disso, só sua senha abre o telefone.</string>
+    <string name="unavailable">Funciona somente no Karbyn OS</string>
+    <string name="power_off">Desligar em vez de reiniciar</string>
+    <string name="tripwires">Reinício automático com o telefone bloqueado</string>
+    <string name="cable">Quando um cabo é conectado</string>
+    <string name="cable_text">Você tem 30 segundos para desbloquear o telefone.</string>
+    <string name="sim">Quando o chip é removido</string>
+    <string name="cable_connected">Cabo conectado</string>
+    <string name="unlock_now">Desbloqueie o telefone em %1$d segundos ou ele será reiniciado</string>
+    <string name="state">Proteção</string>
+    <string name="strong_lock">Senha forte</string>
+    <string name="encryption">Armazenamento criptografado</string>
+    <string name="developer_off">Opções do desenvolvedor desativadas</string>
+    <string name="good">OK</string>
+    <string name="repair">Corrigir</string>
+    <string name="power_button">Pressionar 5 vezes o botão liga/desliga</string>
+    <string name="power_button_text">Rapidamente, em sequência. Também funciona com o telefone bloqueado. Substitui a chamada de emergência SOS.</string>
+    <string name="wrong_password">Após 5 senhas incorretas</string>
+    <string name="wrong_password_reason">Permite que o Escudo perceba senhas incorretas. Ele não pode ver nem alterar nenhuma senha.</string>
+    <string name="gesture_on">Gesto do botão liga/desliga permitido</string>
+    <string name="verified">Sistema inalterado, bootloader bloqueado</string>
+    <string name="patched">Atualizações de segurança em dia</string>
+    <string name="emulator">Emulador: o bootloader, as atualizações e a depuração USB só podem ser verificados em um telefone real.</string>
+    <string name="bootloader_unlocked">O bootloader só pode ser bloqueado com um computador, e isso apaga o telefone. Se não foi você que o desbloqueou, não confie neste telefone.</string>
+</resources>

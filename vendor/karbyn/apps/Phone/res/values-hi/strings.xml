@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">फ़ोन</string>
+    <string name="keypad">कीपैड</string>
+    <string name="recent">हाल के</string>
+    <string name="people">संपर्क</string>
+    <string name="search">संपर्क खोजें</string>
+    <string name="no_calls">अभी कोई कॉल नहीं है</string>
+    <string name="no_people">अभी कोई संपर्क नहीं है</string>
+    <string name="add_person">संपर्क जोड़ें</string>
+    <string name="name">नाम</string>
+    <string name="number">नंबर</string>
+    <string name="save">सेव करें</string>
+    <string name="call">कॉल करें</string>
+    <string name="send_sms">SMS भेजें</string>
+    <string name="copy">नंबर कॉपी करें</string>
+    <string name="delete_call">सूची से हटाएँ</string>
+    <string name="delete_person">संपर्क मिटाएँ</string>
+    <string name="delete_person_question">%1$s को मिटाएँ? इसे वापस नहीं किया जा सकता।</string>
+    <string name="delete">मिटाएँ</string>
+    <string name="delete_digit">अंक मिटाएँ</string>
+    <string name="missed">छूटी</string>
+    <string name="incoming">आई हुई</string>
+    <string name="outgoing">की गई</string>
+    <string name="declined">अस्वीकार की गई</string>
+    <string name="unknown">अनजान नंबर</string>
+    <string name="set_default">फ़ोन ऐप बनाएँ</string>
+    <string name="default_text">कॉल और उनका इतिहास दिखाने के लिए इसे आपका फ़ोन ऐप होना चाहिए।</string>
+    <string name="not_default">यह सिर्फ़ फ़ोन ऐप कर सकता है</string>
+    <string name="incoming_call">आने वाली कॉल</string>
+    <string name="calling">कॉल की जा रही है…</string>
+    <string name="on_hold">होल्ड पर</string>
+    <string name="waiting">इंतज़ार में: %1$s</string>
+    <string name="ended">कॉल खत्म हुई</string>
+    <string name="mute">म्यूट</string>
+    <string name="speaker">स्पीकर</string>
+    <string name="hold">होल्ड</string>
+    <string name="hang_up">कॉल काटें</string>
+    <string name="answer">जवाब दें</string>
+    <string name="decline">अस्वीकार करें</string>
+    <string name="warning">सामान्य कॉल: ऑपरेटर इसे सुन सकता है।</string>
+</resources>

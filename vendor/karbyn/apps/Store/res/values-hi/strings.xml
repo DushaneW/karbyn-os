@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ऐप्लिकेशन</string>
+    <string name="intro">सीधे डेवलपर से। गलत हस्ताक्षर वाली फ़ाइलें इंस्टॉल नहीं होतीं।</string>
+    <string name="messengers">मैसेंजर</string>
+    <string name="mail_web">मेल और वेब</string>
+    <string name="more_apps">और ऐप्लिकेशन</string>
+    <string name="about_signal">एन्क्रिप्टेड संदेश और कॉल। फ़ोन नंबर चाहिए।</string>
+    <string name="about_session">बिना फ़ोन नंबर के एन्क्रिप्टेड संदेश।</string>
+    <string name="about_telegram">केवल सीक्रेट चैट एंड-टू-एंड एन्क्रिप्टेड हैं।</string>
+    <string name="about_proton">स्विट्ज़रलैंड का एन्क्रिप्टेड मेलबॉक्स।</string>
+    <string name="about_tor">छिपाता है कि वेबसाइट पर कौन आया।</string>
+    <string name="about_fdroid">मुफ़्त और ओपन सोर्स ऐप्लिकेशन का स्टोर।</string>
+    <string name="about_accrescent">छोटा स्टोर जो हर ऐप्लिकेशन जाँचता है।</string>
+    <string name="about_play">GrapheneOS के स्टोर से, सैंडबॉक्स में।</string>
+    <string name="install">इंस्टॉल करें</string>
+    <string name="update">अपडेट करें</string>
+    <string name="open">खोलें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="waiting">Wi-Fi का इंतज़ार</string>
+    <string name="downloading">डाउनलोड हो रहा है: %1$d%%</string>
+    <string name="installing">इंस्टॉल हो रहा है…</string>
+    <string name="installing_apps">ऐप्लिकेशन इंस्टॉल हो रहे हैं</string>
+    <string name="automatic">अपने आप अपडेट करें</string>
+    <string name="automatic_text">दिन में एक बार Wi-Fi पर।</string>
+    <string name="no_connection">कनेक्शन नहीं है। फिर कोशिश होगी।</string>
+    <string name="no_space">जगह कम है</string>
+    <string name="not_genuine">हस्ताक्षर गलत है। कुछ इंस्टॉल नहीं हुआ।</string>
+    <string name="not_installed">सिस्टम ने इंस्टॉल करने से मना किया</string>
+</resources>

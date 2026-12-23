@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">新しいメッセージ</string>
+    <string name="empty">メッセージはまだありません</string>
+    <string name="message">メッセージ</string>
+    <string name="send">送信</string>
+    <string name="sending">送信中…</string>
+    <string name="failed">送信できませんでした。タップして操作を選択してください。</string>
+    <string name="warning">通常の SMS: 通信事業者が読める状態です。Karbyn SMS で暗号化して書くにはここをタップします。</string>
+    <string name="delete_chat">会話を削除</string>
+    <string name="delete_chat_question">この会話を削除しますか？この操作は取り消せません。</string>
+    <string name="delete_message">メッセージを削除</string>
+    <string name="copy">コピー</string>
+    <string name="delete">削除</string>
+    <string name="try_again">再試行</string>
+    <string name="to">名前または番号</string>
+    <string name="send_to">%1$s に送信</string>
+    <string name="set_default">SMS アプリに設定</string>
+    <string name="default_text">メッセージを送受信するには、これを SMS アプリに設定する必要があります。</string>
+    <string name="new_sms">新着 SMS</string>
+    <string name="picture">画像付きメッセージ</string>
+    <string name="picture_text">MMS が届きましたが、このアプリでは表示できません。</string>
+    <string name="call">発信</string>
+    <string name="more">その他のオプション</string>
+</resources>

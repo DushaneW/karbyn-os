@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">アプリ</string>
+    <string name="intro">開発者から直接取得します。署名が違うファイルはインストールされません。</string>
+    <string name="messengers">メッセンジャー</string>
+    <string name="mail_web">メールとウェブ</string>
+    <string name="more_apps">その他のアプリ</string>
+    <string name="about_signal">暗号化されたメッセージと通話。電話番号が必要です。</string>
+    <string name="about_session">電話番号なしで使える暗号化メッセージ。</string>
+    <string name="about_telegram">エンドツーエンド暗号化はシークレットチャットのみです。</string>
+    <string name="about_proton">スイスの暗号化メールボックス。</string>
+    <string name="about_tor">サイトを訪れる人を隠します。</string>
+    <string name="about_fdroid">自由なオープンソースアプリのストア。</string>
+    <string name="about_accrescent">すべてのアプリを確認する小さなストア。</string>
+    <string name="about_play">GrapheneOS のストアからサンドボックス内で使えます。</string>
+    <string name="install">インストール</string>
+    <string name="update">更新</string>
+    <string name="open">開く</string>
+    <string name="cancel">キャンセル</string>
+    <string name="waiting">Wi-Fi を待っています</string>
+    <string name="downloading">ダウンロード中 %1$d%%</string>
+    <string name="installing">インストール中…</string>
+    <string name="installing_apps">アプリをインストール中</string>
+    <string name="automatic">自動的に更新</string>
+    <string name="automatic_text">1 日 1 回、Wi-Fi で。</string>
+    <string name="no_connection">接続がありません。後で再試行します。</string>
+    <string name="no_space">空き容量が足りません</string>
+    <string name="not_genuine">署名が違います。何もインストールされていません。</string>
+    <string name="not_installed">システムがインストールを拒否しました</string>
+</resources>

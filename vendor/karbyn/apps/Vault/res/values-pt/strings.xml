@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cofre</string>
+    <string name="intro">Proteja um arquivo com senha. Não é possível abri-lo sem ela.</string>
+    <string name="encrypt_file">Criptografar um arquivo</string>
+    <string name="decrypt_file">Descriptografar um arquivo</string>
+    <string name="details">AES-256. Sem acesso à Internet.</string>
+    <string name="new_password">Definir senha</string>
+    <string name="new_password_hint">Não é possível recuperar uma senha esquecida.</string>
+    <string name="enter_password">Digite a senha</string>
+    <string name="password">Senha</string>
+    <string name="repeat_password">Repetir senha</string>
+    <string name="next">Avançar</string>
+    <string name="password_too_short">Tamanho mínimo: %1$d</string>
+    <string name="passwords_differ">As senhas não coincidem</string>
+    <string name="checking_password">Verificando a senha…</string>
+    <string name="encrypting">Criptografando…</string>
+    <string name="decrypting">Descriptografando…</string>
+    <string name="encrypted">Cópia criptografada salva. O arquivo original não foi excluído.</string>
+    <string name="decrypted">Salvo como %1$s</string>
+    <string name="error_not_a_vault">Este arquivo não foi criptografado com o Cofre</string>
+    <string name="error_unsupported">Este arquivo requer uma versão mais recente do Cofre</string>
+    <string name="error_wrong_password">Senha incorreta ou arquivo danificado</string>
+    <string name="error_damaged">O arquivo está danificado ou incompleto</string>
+    <string name="error_io">Não foi possível ler ou salvar o arquivo</string>
+    <string name="error_memory">Memória insuficiente</string>
+    <string name="error_interrupted">Operação interrompida. Tente novamente.</string>
+    <string name="error_same_file">Escolha outro nome de arquivo</string>
+</resources>

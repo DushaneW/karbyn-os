@@ -1,0 +1,25 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynNotes",
+    srcs: ["src/**/*.java"],
+    static_libs: [
+        "KarbynCommon",
+        "KarbynLock",
+        "KarbynUi",
+    ],
+    product_specific: true,
+    sdk_version: "current",
+    min_sdk_version: "33",
+    required: ["preinstalled-packages-karbyn-notes.xml"],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-notes.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-notes.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Secure SMS</string>
+    <string name="empty">No one here yet. Meet in person and scan each other\'s codes.</string>
+    <string name="add_person">Add person</string>
+    <string name="own_number">Your phone number</string>
+    <string name="own_number_hint">The other person\'s phone will send messages to it.</string>
+    <string name="invalid_number">This is not a phone number</string>
+    <string name="pair_intro">One of you shows a code and the other scans it. Then you swap.</string>
+    <string name="show_code">Show code</string>
+    <string name="scan_code">Scan code</string>
+    <string name="show_invite">Let the other person scan this code. Then scan the code on their phone.</string>
+    <string name="scan_their_code">Scan their code</string>
+    <string name="scan_other">Scan the code on the other phone.</string>
+    <string name="show_answer">Let the other person scan this code.</string>
+    <string name="done">Done</string>
+    <string name="person_name">Name</string>
+    <string name="who_is_this">Who is this?</string>
+    <string name="invalid_code">This code does not work. Start again.</string>
+    <string name="camera_error">The camera is not available</string>
+    <string name="permission_camera">Allow camera access to scan codes</string>
+    <string name="permission_sms">Allow SMS access to send and receive messages</string>
+    <string name="message">Message</string>
+    <string name="send">Send</string>
+    <string name="more">More options</string>
+    <string name="sms_count">Up to %1$d SMS</string>
+    <string name="too_long">Message too long</string>
+    <string name="waiting">Waiting for the confirmation SMS from %1$s</string>
+    <string name="sending">Sending…</string>
+    <string name="failed">Not sent. Tap to try again.</string>
+    <string name="unreadable">Message could not be decrypted</string>
+    <string name="new_message">New message</string>
+    <string name="confirm_again">Send confirmation again</string>
+    <string name="delete_person">Delete person</string>
+    <string name="delete_question">Delete %1$s and all messages? This cannot be undone.</string>
+    <string name="call">Call</string>
+    <string name="call_sent">Outgoing call</string>
+    <string name="call_received">Incoming call</string>
+    <string name="call_setup">Add a relay server in the Calls app first</string>
+    <string name="password_hint">Encrypts the history of messages and calls. A forgotten password cannot be recovered.</string>
+    <string name="delete_history">Without the password nobody can read the history. Delete all messages and start again? The people stay. This cannot be undone.</string>
+    <string name="code_parts">The code consists of %1$d parts and changes by itself. Hold the other phone still in front of it.</string>
+    <!-- Short enough for the name below an icon. -->
+    <string name="launcher_name" translatable="false">Karbyn SMS</string>
+</resources>

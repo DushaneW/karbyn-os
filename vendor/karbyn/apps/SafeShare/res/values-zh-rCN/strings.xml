@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">在发送前移除照片、视频和 PDF 文件中的位置、手机型号、日期及其他隐藏数据。原文件保持不变。</string>
+    <string name="choose">选择文件</string>
+    <string name="cleaning">正在清理…</string>
+    <string name="removed">已移除</string>
+    <string name="left_out">已跳过</string>
+    <string name="location">位置：%1$s</string>
+    <string name="device">手机或相机：%1$s</string>
+    <string name="date">日期：%1$s</string>
+    <string name="author">作者：%1$s</string>
+    <string name="other">其他隐藏数据：%1$s</string>
+    <string name="name">文件名：%1$s</string>
+    <string name="pages">隐藏文字和批注：页面现已变为图片</string>
+    <string name="unsupported">无法清理此类文件</string>
+    <string name="damaged">文件已损坏或受保护</string>
+    <string name="visible">看得见和听得见的内容会保留：人脸、标牌、声音。</string>
+    <string name="share">分享</string>
+</resources>

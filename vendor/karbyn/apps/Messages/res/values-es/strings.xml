@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS seguros</string>
+    <string name="empty">Aún no hay nadie. Reuníos en persona y escanead vuestros códigos.</string>
+    <string name="add_person">Añadir persona</string>
+    <string name="own_number">Tu número de teléfono</string>
+    <string name="own_number_hint">El teléfono de la otra persona enviará los mensajes a este número.</string>
+    <string name="invalid_number">Esto no es un número de teléfono</string>
+    <string name="pair_intro">Una persona muestra un código y la otra lo escanea. Después, al revés.</string>
+    <string name="show_code">Mostrar código</string>
+    <string name="scan_code">Escanear código</string>
+    <string name="show_invite">Deja que la otra persona escanee este código. Después escanea el código de su teléfono.</string>
+    <string name="scan_their_code">Escanear su código</string>
+    <string name="scan_other">Escanea el código del otro teléfono.</string>
+    <string name="show_answer">Deja que la otra persona escanee este código.</string>
+    <string name="done">Listo</string>
+    <string name="person_name">Nombre</string>
+    <string name="who_is_this">¿Quién es?</string>
+    <string name="invalid_code">Este código no funciona. Empieza de nuevo.</string>
+    <string name="camera_error">La cámara no está disponible</string>
+    <string name="permission_camera">Permite el acceso a la cámara para escanear códigos</string>
+    <string name="permission_sms">Permite el acceso a los SMS para enviar y recibir mensajes</string>
+    <string name="message">Mensaje</string>
+    <string name="send">Enviar</string>
+    <string name="more">Más opciones</string>
+    <string name="sms_count">Hasta %1$d SMS</string>
+    <string name="too_long">Mensaje demasiado largo</string>
+    <string name="waiting">Esperando el SMS de confirmación de %1$s</string>
+    <string name="sending">Enviando…</string>
+    <string name="failed">No enviado. Toca para reintentar.</string>
+    <string name="unreadable">No se pudo descifrar el mensaje</string>
+    <string name="new_message">Mensaje nuevo</string>
+    <string name="confirm_again">Enviar de nuevo la confirmación</string>
+    <string name="delete_person">Eliminar persona</string>
+    <string name="delete_question">¿Eliminar a %1$s y todos los mensajes? No se puede deshacer.</string>
+    <string name="call">Llamar</string>
+    <string name="call_sent">Llamada saliente</string>
+    <string name="call_received">Llamada entrante</string>
+    <string name="call_setup">Añade primero un servidor de retransmisión en la aplicación Llamadas</string>
+    <string name="password_hint">Cifra el historial de mensajes y llamadas. Una contraseña olvidada no se puede recuperar.</string>
+    <string name="delete_history">Sin la contraseña nadie puede leer el historial. ¿Eliminar todos los mensajes y empezar de nuevo? Las personas se conservan. No se puede deshacer.</string>
+    <string name="code_parts">El código tiene %1$d partes y cambia solo. Mantén quieto el otro teléfono delante.</string>
+</resources>

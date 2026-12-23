@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">Usuwa lokalizację, model telefonu, datę i inne ukryte dane ze zdjęć, filmów i plików PDF, zanim je wyślesz. Oryginały zostają bez zmian.</string>
+    <string name="choose">Wybierz pliki</string>
+    <string name="cleaning">Czyszczenie…</string>
+    <string name="removed">Usunięto</string>
+    <string name="left_out">Pominięto</string>
+    <string name="location">Lokalizacja: %1$s</string>
+    <string name="device">Telefon lub aparat: %1$s</string>
+    <string name="date">Data: %1$s</string>
+    <string name="author">Autor: %1$s</string>
+    <string name="other">Inne ukryte dane: %1$s</string>
+    <string name="name">Nazwa pliku: %1$s</string>
+    <string name="pages">Ukryty tekst i komentarze: strony są teraz obrazami</string>
+    <string name="unsupported">Tego rodzaju pliku nie da się wyczyścić</string>
+    <string name="damaged">Plik jest uszkodzony lub zabezpieczony</string>
+    <string name="visible">To, co widać i słychać, zostaje: twarze, napisy, głosy.</string>
+    <string name="share">Udostępnij</string>
+</resources>

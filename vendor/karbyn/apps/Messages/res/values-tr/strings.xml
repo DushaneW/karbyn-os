@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Güvenli SMS</string>
+    <string name="empty">Henüz kimse yok. Yüz yüze buluşup birbirinizin kodunu tarayın.</string>
+    <string name="add_person">Kişi ekle</string>
+    <string name="own_number">Telefon numaranız</string>
+    <string name="own_number_hint">Karşınızdaki kişinin telefonu mesajları bu numaraya gönderecek.</string>
+    <string name="invalid_number">Bu bir telefon numarası değil</string>
+    <string name="pair_intro">Biriniz kod gösterir, diğeri tarar. Sonra yer değiştirirsiniz.</string>
+    <string name="show_code">Kodu göster</string>
+    <string name="scan_code">Kodu tara</string>
+    <string name="show_invite">Karşınızdaki kişi bu kodu tarasın. Ardından onun telefonundaki kodu tarayın.</string>
+    <string name="scan_their_code">Onun kodunu tara</string>
+    <string name="scan_other">Diğer telefondaki kodu tarayın.</string>
+    <string name="show_answer">Karşınızdaki kişi bu kodu tarasın.</string>
+    <string name="done">Bitti</string>
+    <string name="person_name">Ad</string>
+    <string name="who_is_this">Bu kim?</string>
+    <string name="invalid_code">Bu kod çalışmıyor. Baştan başlayın.</string>
+    <string name="camera_error">Kamera kullanılamıyor</string>
+    <string name="permission_camera">Kodları taramak için kamera erişimine izin verin</string>
+    <string name="permission_sms">Mesaj gönderip almak için SMS erişimine izin verin</string>
+    <string name="message">Mesaj</string>
+    <string name="send">Gönder</string>
+    <string name="more">Diğer seçenekler</string>
+    <string name="sms_count">En fazla %1$d SMS</string>
+    <string name="too_long">Mesaj çok uzun</string>
+    <string name="waiting">Onay SMS’i bekleniyor: %1$s</string>
+    <string name="sending">Gönderiliyor…</string>
+    <string name="failed">Gönderilmedi. Yeniden denemek için dokunun.</string>
+    <string name="unreadable">Mesajın şifresi çözülemedi</string>
+    <string name="new_message">Yeni mesaj</string>
+    <string name="confirm_again">Onayı yeniden gönder</string>
+    <string name="delete_person">Kişiyi sil</string>
+    <string name="delete_question">%1$s ve tüm mesajlar silinsin mi? Bu işlem geri alınamaz.</string>
+    <string name="call">Ara</string>
+    <string name="call_sent">Giden arama</string>
+    <string name="call_received">Gelen arama</string>
+    <string name="call_setup">Önce Aramalar uygulamasında bir aktarma sunucusu ekleyin</string>
+    <string name="password_hint">Mesaj ve arama geçmişini şifreler. Unutulan parola kurtarılamaz.</string>
+    <string name="delete_history">Parola olmadan geçmişi kimse okuyamaz. Tüm mesajlar silinip baştan başlansın mı? Kişiler kalır. Bu işlem geri alınamaz.</string>
+    <string name="code_parts">Kod %1$d parçadan oluşur ve kendiliğinden değişir. Diğer telefonu önünde sabit tutun.</string>
+</resources>

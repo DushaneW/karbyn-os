@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Güvenlik duvarı</string>
+    <string name="more">Diğer seçenekler</string>
+    <string name="search">Uygulama ara</string>
+    <string name="show_system">Sistem parçalarını göster</string>
+    <string name="intro">İnternete ihtiyacı olmayan uygulamaların internetini kapatın.</string>
+    <string name="blocked_count">Engellenen: %1$d</string>
+    <string name="sent">%1$d günde gönderilen: %2$s</string>
+    <string name="nothing_sent">%1$d günde hiçbir şey gönderilmedi</string>
+    <string name="blocked">İnternet yok</string>
+    <string name="block">Engelle</string>
+    <string name="system_warning">Bu, sistemin bir parçasıdır. İnternet olmadan telefonun bazı işlevleri, örneğin güncellemeler, çalışmayabilir.</string>
+    <string name="failed">Sistem bu değişikliğe izin vermedi</string>
+    <string name="unavailable">Yalnızca Karbyn OS\'ta çalışır</string>
+    <string name="block_new">Yeni uygulamaları engelle</string>
+    <string name="minutes">%1$d dakika için</string>
+    <string name="always">Kalıcı olarak</string>
+    <string name="until">İnternet şu saate kadar: %1$s</string>
+    <string name="new_app_blocked">%1$s: internet yok</string>
+    <string name="new_app_text">Güvenlik duvarı yeni uygulamaları engelliyor</string>
+    <string name="allow">İzin ver</string>
+</resources>

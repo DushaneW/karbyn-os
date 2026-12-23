@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">नोट्स</string>
+    <string name="more">ज़्यादा विकल्प</string>
+    <string name="new_note">नया नोट</string>
+    <string name="empty">अभी कोई नोट नहीं है। यहाँ जोड़े गए टेक्स्ट और फ़ोटो एन्क्रिप्ट होते हैं।</string>
+    <string name="write">कुछ लिखें…</string>
+    <string name="add_photo">फ़ोटो जोड़ें</string>
+    <string name="take_photo">फ़ोटो लें</string>
+    <string name="delete_note">नोट मिटाएँ</string>
+    <string name="delete_question">यह नोट और इसकी फ़ोटो मिटाएँ? इसे वापस नहीं किया जा सकता।</string>
+    <string name="delete_photo_question">यह फ़ोटो मिटाएँ? इसे वापस नहीं किया जा सकता।</string>
+    <string name="save_copy">फ़ोन में सेव करें</string>
+    <string name="saved">सेव हो गया, अब एन्क्रिप्टेड नहीं है</string>
+    <string name="failed">यह नहीं हो पाया</string>
+    <string name="original_stays">मूल फ़ोटो अब भी गैलरी में है। अगर उसे कोई न देखे तो वहाँ से मिटाएँ।</string>
+    <string name="photo">फ़ोटो</string>
+    <string name="password_hint">सभी नोट्स और फ़ोटो को एन्क्रिप्ट करता है। भूला हुआ पासवर्ड वापस नहीं पाया जा सकता।</string>
+    <string name="erase_question">पासवर्ड के बिना कोई भी नोट्स नहीं पढ़ सकता। सभी नोट्स और फ़ोटो मिटाकर फिर से शुरू करें? इसे वापस नहीं किया जा सकता।</string>
+</resources>

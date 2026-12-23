@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="more">More options</string>
+    <string name="new_note">New note</string>
+    <string name="empty">No notes yet. Texts and photos you add here are encrypted.</string>
+    <string name="write">Write something…</string>
+    <string name="add_photo">Add photo</string>
+    <string name="take_photo">Take photo</string>
+    <string name="delete_note">Delete note</string>
+    <string name="delete_question">Delete this note and its photos? This cannot be undone.</string>
+    <string name="delete_photo_question">Delete this photo? This cannot be undone.</string>
+    <string name="save_copy">Save to phone</string>
+    <string name="saved">Saved, no longer encrypted</string>
+    <string name="failed">That did not work</string>
+    <string name="original_stays">The original is still in your photos. Delete it there if nobody should see it.</string>
+    <string name="photo">Photo</string>
+    <string name="password_hint">Encrypts all notes and photos. A forgotten password cannot be recovered.</string>
+    <string name="erase_question">Without the password nobody can read the notes. Delete all notes and photos and start again? This cannot be undone.</string>
+</resources>

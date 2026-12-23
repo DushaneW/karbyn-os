@@ -1,0 +1,16 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+// The address book of the phone and how people are shown, for Phone and SMS.
+android_library {
+    name: "KarbynPeople",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: [
+        "KarbynIcons",
+        "KarbynUi",
+    ],
+    sdk_version: "current",
+    min_sdk_version: "33",
+}

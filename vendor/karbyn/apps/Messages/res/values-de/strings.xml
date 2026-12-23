@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sichere SMS</string>
+    <string name="empty">Noch niemand hier. Trefft euch und scannt gegenseitig eure Codes.</string>
+    <string name="add_person">Person hinzufügen</string>
+    <string name="own_number">Deine Telefonnummer</string>
+    <string name="own_number_hint">Das Telefon der anderen Person sendet Nachrichten an diese Nummer.</string>
+    <string name="invalid_number">Das ist keine Telefonnummer</string>
+    <string name="pair_intro">Eine Person zeigt einen Code, die andere scannt ihn. Danach wird getauscht.</string>
+    <string name="show_code">Code anzeigen</string>
+    <string name="scan_code">Code scannen</string>
+    <string name="show_invite">Lass die andere Person diesen Code scannen. Scanne danach den Code auf ihrem Telefon.</string>
+    <string name="scan_their_code">Anderen Code scannen</string>
+    <string name="scan_other">Scanne den Code auf dem anderen Telefon.</string>
+    <string name="show_answer">Lass die andere Person diesen Code scannen.</string>
+    <string name="done">Fertig</string>
+    <string name="person_name">Name</string>
+    <string name="who_is_this">Wer ist das?</string>
+    <string name="invalid_code">Dieser Code funktioniert nicht. Fang noch einmal an.</string>
+    <string name="camera_error">Die Kamera ist nicht verfügbar</string>
+    <string name="permission_camera">Erlaube den Kamerazugriff, um Codes zu scannen</string>
+    <string name="permission_sms">Erlaube den SMS-Zugriff, um Nachrichten zu senden und zu empfangen</string>
+    <string name="message">Nachricht</string>
+    <string name="send">Senden</string>
+    <string name="more">Weitere Optionen</string>
+    <string name="sms_count">Bis zu %1$d SMS</string>
+    <string name="too_long">Nachricht zu lang</string>
+    <string name="waiting">Warten auf die Bestätigungs-SMS von %1$s</string>
+    <string name="sending">Wird gesendet…</string>
+    <string name="failed">Nicht gesendet. Zum Wiederholen tippen.</string>
+    <string name="unreadable">Nachricht konnte nicht entschlüsselt werden</string>
+    <string name="new_message">Neue Nachricht</string>
+    <string name="confirm_again">Bestätigung erneut senden</string>
+    <string name="delete_person">Person löschen</string>
+    <string name="delete_question">%1$s und alle Nachrichten löschen? Das kann nicht rückgängig gemacht werden.</string>
+    <string name="call">Anrufen</string>
+    <string name="call_sent">Ausgehender Anruf</string>
+    <string name="call_received">Eingehender Anruf</string>
+    <string name="call_setup">Füge zuerst in der App Anrufe einen Relay-Server hinzu</string>
+    <string name="password_hint">Verschlüsselt den Verlauf von Nachrichten und Anrufen. Ein vergessenes Passwort kann nicht wiederhergestellt werden.</string>
+    <string name="delete_history">Ohne das Passwort kann niemand den Verlauf lesen. Alle Nachrichten löschen und neu anfangen? Die Personen bleiben. Das kann nicht rückgängig gemacht werden.</string>
+    <string name="code_parts">Der Code besteht aus %1$d Teilen und wechselt von selbst. Halte das andere Telefon ruhig davor.</string>
+</resources>

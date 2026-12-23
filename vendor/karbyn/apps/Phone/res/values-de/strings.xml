@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Telefon</string>
+    <string name="keypad">Tastatur</string>
+    <string name="recent">Letzte</string>
+    <string name="people">Kontakte</string>
+    <string name="search">Kontakte suchen</string>
+    <string name="no_calls">Noch keine Anrufe</string>
+    <string name="no_people">Noch keine Kontakte</string>
+    <string name="add_person">Kontakt hinzufügen</string>
+    <string name="name">Name</string>
+    <string name="number">Nummer</string>
+    <string name="save">Speichern</string>
+    <string name="call">Anrufen</string>
+    <string name="send_sms">SMS senden</string>
+    <string name="copy">Nummer kopieren</string>
+    <string name="delete_call">Aus der Liste entfernen</string>
+    <string name="delete_person">Kontakt löschen</string>
+    <string name="delete_person_question">%1$s löschen? Das kann nicht rückgängig gemacht werden.</string>
+    <string name="delete">Löschen</string>
+    <string name="delete_digit">Ziffer löschen</string>
+    <string name="missed">Verpasst</string>
+    <string name="incoming">Eingehend</string>
+    <string name="outgoing">Ausgehend</string>
+    <string name="declined">Abgelehnt</string>
+    <string name="unknown">Unbekannte Nummer</string>
+    <string name="set_default">Als Telefon-App festlegen</string>
+    <string name="default_text">Um Anrufe und den Verlauf zu zeigen, muss dies deine Telefon-App sein.</string>
+    <string name="not_default">Das kann nur die Telefon-App</string>
+    <string name="incoming_call">Eingehender Anruf</string>
+    <string name="calling">Wird angerufen…</string>
+    <string name="on_hold">Gehalten</string>
+    <string name="waiting">Wartet: %1$s</string>
+    <string name="ended">Anruf beendet</string>
+    <string name="mute">Stumm</string>
+    <string name="speaker">Lautsprecher</string>
+    <string name="hold">Halten</string>
+    <string name="hang_up">Auflegen</string>
+    <string name="answer">Annehmen</string>
+    <string name="decline">Ablehnen</string>
+    <string name="warning">Normaler Anruf: Der Netzbetreiber kann mithören.</string>
+</resources>

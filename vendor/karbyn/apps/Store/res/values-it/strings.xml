@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App</string>
+    <string name="intro">Direttamente dagli sviluppatori. I file con firma errata non vengono installati.</string>
+    <string name="messengers">Messaggistica</string>
+    <string name="mail_web">Posta e web</string>
+    <string name="more_apps">Altre app</string>
+    <string name="about_signal">Messaggi e chiamate crittografati. Richiede un numero di telefono.</string>
+    <string name="about_session">Messaggi crittografati senza numero di telefono.</string>
+    <string name="about_telegram">Solo le chat segrete sono crittografate end-to-end.</string>
+    <string name="about_proton">Casella di posta crittografata dalla Svizzera.</string>
+    <string name="about_tor">Nasconde chi visita un sito.</string>
+    <string name="about_fdroid">Uno store di app libere.</string>
+    <string name="about_accrescent">Un piccolo store che controlla ogni app.</string>
+    <string name="about_play">Tramite lo store di GrapheneOS, in una sandbox.</string>
+    <string name="install">Installa</string>
+    <string name="update">Aggiorna</string>
+    <string name="open">Apri</string>
+    <string name="cancel">Annulla</string>
+    <string name="waiting">In attesa del Wi-Fi</string>
+    <string name="downloading">Download: %1$d%%</string>
+    <string name="installing">Installazione…</string>
+    <string name="installing_apps">Installazione delle app</string>
+    <string name="automatic">Aggiorna automaticamente</string>
+    <string name="automatic_text">Una volta al giorno tramite Wi-Fi.</string>
+    <string name="no_connection">Nessuna connessione. Si riproverà.</string>
+    <string name="no_space">Spazio insufficiente</string>
+    <string name="not_genuine">La firma è sbagliata. Non è stato installato nulla.</string>
+    <string name="not_installed">Il sistema ha rifiutato l\'installazione</string>
+</resources>

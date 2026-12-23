@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">Definir senha do app</string>
+    <string name="change_password">Alterar senha</string>
+    <string name="remove_password">Remover senha</string>
+    <string name="password_set">Senha definida. O app é bloqueado quando você sai.</string>
+    <string name="wrong_password">Senha incorreta</string>
+    <string name="wait">Muitas tentativas. Aguarde %1$s</string>
+    <string name="open">Abrir</string>
+    <string name="forgotten">Esqueci a senha</string>
+    <string name="password">Senha</string>
+    <string name="repeat_password">Repetir senha</string>
+    <string name="enter_password">Digite a senha</string>
+    <string name="password_too_short">Tamanho mínimo: %1$d</string>
+    <string name="passwords_differ">As senhas não coincidem</string>
+    <string name="checking">Verificando a senha…</string>
+    <string name="next">Avançar</string>
+    <string name="delete">Excluir</string>
+</resources>

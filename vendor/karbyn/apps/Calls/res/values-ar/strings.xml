@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">خوادم الترحيل</string>
+    <string name="relays_text">تمر كل مكالمة عبر أحد هذه الخوادم، ويُختار عشوائيًا. لا يستطيع الخادم التنصت، لكنه يرى عناوين IP للطرفين. عنوان واحد في كل سطر.</string>
+    <string name="relay_invalid">هذا ليس عنوان خادم: %1$s</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="voice">الصوت</string>
+    <string name="voice_text">يغيّر نبرة صوتك. لا يخفي هويتك عمّن يحلل تسجيلًا.</string>
+    <string name="voice_normal">عادي</string>
+    <string name="voice_low">منخفض</string>
+    <string name="voice_high">مرتفع</string>
+    <string name="voice_robot">روبوت</string>
+    <string name="mute">كتم</string>
+    <string name="speaker">مكبر الصوت</string>
+    <string name="hang_up">إنهاء المكالمة</string>
+    <string name="answer">رد</string>
+    <string name="decline">رفض</string>
+    <string name="on">مفعّل</string>
+    <string name="off">معطّل</string>
+    <string name="incoming">مكالمة واردة</string>
+    <string name="missed">مكالمة فائتة</string>
+    <string name="connecting">جارٍ الاتصال…</string>
+    <string name="ringing">يرن…</string>
+    <string name="ended">انتهت المكالمة</string>
+    <string name="no_answer">لا يوجد رد</string>
+    <string name="declined">تم رفض المكالمة</string>
+    <string name="failed">تعذر الاتصال بالخادم</string>
+    <string name="over">انتهت المكالمة بالفعل</string>
+    <string name="no_microphone">الميكروفون غير متاح</string>
+    <string name="permission_microphone">اسمح بالوصول إلى الميكروفون لإجراء المكالمات</string>
+    <string name="app_name">مكالمات آمنة</string>
+    <string name="tap_to_call">مشفّرة من طرف إلى طرف. انقر على شخص للاتصال به.</string>
+    <string name="add_relay">إضافة خادم ترحيل</string>
+    <string name="nobody">يمكنك الاتصال بمن اقترنت بهم في Karbyn SMS.</string>
+    <string name="open_messages">فتح Karbyn SMS</string>
+    <string name="voice_changer">مغيّر الصوت</string>
+    <string name="try_voice">تجربة</string>
+    <string name="stop">إيقاف</string>
+    <string name="speak_now">قل شيئًا…</string>
+    <string name="how_you_sound">هكذا سيُسمع صوتك</string>
+    <string name="no_invite">تعذّر على Karbyn SMS إرسال الدعوة. افتحه واسمح بالوصول إلى الرسائل القصيرة.</string>
+    <string name="people_locked">Karbyn SMS محمي بكلمة مرور. افتحه واتصل من المحادثة.</string>
+</resources>

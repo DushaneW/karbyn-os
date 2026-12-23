@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karbyn-Startbildschirm</string>
+    <string name="search">Apps suchen</string>
+    <string name="nothing_found">Nichts gefunden</string>
+    <string name="add_home">Zum Startbildschirm hinzufügen</string>
+    <string name="remove_home">Vom Startbildschirm entfernen</string>
+    <string name="add_dock">Zum Dock hinzufügen</string>
+    <string name="remove_dock">Aus dem Dock entfernen</string>
+    <string name="no_room">Kein Platz mehr</string>
+    <string name="app_info">App-Info</string>
+    <string name="uninstall">Deinstallieren</string>
+    <string name="look">Aussehen</string>
+    <string name="names">App-Namen</string>
+    <string name="original_icons">Originalsymbole</string>
+    <string name="karbyn_wallpaper">Karbyn-Hintergrund</string>
+    <string name="choose_wallpaper">Hintergrund auswählen</string>
+    <string name="color_number">Farbe %1$d</string>
+    <string name="notification_dots">Benachrichtigungspunkte</string>
+    <string name="new_notification">Neue Benachrichtigung</string>
+    <string name="remove">Entfernen</string>
+</resources>

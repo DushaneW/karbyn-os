@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS sécurisés</string>
+    <string name="empty">Personne pour le moment. Rencontrez-vous et scannez vos codes respectifs.</string>
+    <string name="add_person">Ajouter une personne</string>
+    <string name="own_number">Votre numéro de téléphone</string>
+    <string name="own_number_hint">Le téléphone de l\'autre personne enverra ses messages à ce numéro.</string>
+    <string name="invalid_number">Ce n\'est pas un numéro de téléphone</string>
+    <string name="pair_intro">L\'un de vous affiche un code et l\'autre le scanne. Ensuite, inversez.</string>
+    <string name="show_code">Afficher le code</string>
+    <string name="scan_code">Scanner le code</string>
+    <string name="show_invite">Faites scanner ce code à l\'autre personne. Scannez ensuite le code sur son téléphone.</string>
+    <string name="scan_their_code">Scanner son code</string>
+    <string name="scan_other">Scannez le code sur l\'autre téléphone.</string>
+    <string name="show_answer">Faites scanner ce code à l\'autre personne.</string>
+    <string name="done">Terminé</string>
+    <string name="person_name">Nom</string>
+    <string name="who_is_this">Qui est-ce ?</string>
+    <string name="invalid_code">Ce code ne fonctionne pas. Recommencez.</string>
+    <string name="camera_error">L\'appareil photo n\'est pas disponible</string>
+    <string name="permission_camera">Autorisez l\'accès à l\'appareil photo pour scanner les codes</string>
+    <string name="permission_sms">Autorisez l\'accès aux SMS pour envoyer et recevoir des messages</string>
+    <string name="message">Message</string>
+    <string name="send">Envoyer</string>
+    <string name="more">Plus d\'options</string>
+    <string name="sms_count">Jusqu\'à %1$d SMS</string>
+    <string name="too_long">Message trop long</string>
+    <string name="waiting">En attente du SMS de confirmation de %1$s</string>
+    <string name="sending">Envoi…</string>
+    <string name="failed">Non envoyé. Appuyez pour réessayer.</string>
+    <string name="unreadable">Impossible de déchiffrer le message</string>
+    <string name="new_message">Nouveau message</string>
+    <string name="confirm_again">Renvoyer la confirmation</string>
+    <string name="delete_person">Supprimer la personne</string>
+    <string name="delete_question">Supprimer %1$s et tous les messages ? Cette action est irréversible.</string>
+    <string name="call">Appeler</string>
+    <string name="call_sent">Appel sortant</string>
+    <string name="call_received">Appel entrant</string>
+    <string name="call_setup">Ajoutez d\'abord un serveur relais dans l\'application Appels</string>
+    <string name="password_hint">Chiffre l\'historique des messages et des appels. Un mot de passe oublié ne peut pas être récupéré.</string>
+    <string name="delete_history">Sans le mot de passe, personne ne peut lire l\'historique. Supprimer tous les messages et recommencer ? Les personnes restent. Cette action est irréversible.</string>
+    <string name="code_parts">Le code comporte %1$d parties et change tout seul. Tenez l\'autre téléphone immobile devant.</string>
+</resources>

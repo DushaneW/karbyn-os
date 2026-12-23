@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apps</string>
+    <string name="intro">Straight from the developers. Files with a wrong signature are not installed.</string>
+    <string name="messengers">Messengers</string>
+    <string name="mail_web">Mail and web</string>
+    <string name="more_apps">More apps</string>
+    <string name="about_signal">Encrypted messages and calls. Needs a phone number.</string>
+    <string name="about_session">Encrypted messages without a phone number.</string>
+    <string name="about_telegram">Only secret chats are end-to-end encrypted.</string>
+    <string name="about_proton">Encrypted mailbox from Switzerland.</string>
+    <string name="about_tor">Hides who is visiting a website.</string>
+    <string name="about_fdroid">A store with free and open source apps.</string>
+    <string name="about_accrescent">A small store that checks every app.</string>
+    <string name="about_play">Through the store of GrapheneOS, in a sandbox.</string>
+    <string name="install">Install</string>
+    <string name="update">Update</string>
+    <string name="open">Open</string>
+    <string name="cancel">Cancel</string>
+    <string name="waiting">Waiting for Wi-Fi</string>
+    <string name="downloading">Downloading %1$d%%</string>
+    <string name="installing">Installing…</string>
+    <string name="installing_apps">Installing apps</string>
+    <string name="automatic">Update automatically</string>
+    <string name="automatic_text">Once a day over Wi-Fi.</string>
+    <string name="no_connection">No connection. It will be tried again.</string>
+    <string name="no_space">Not enough space</string>
+    <string name="not_genuine">The signature is wrong. Nothing was installed.</string>
+    <string name="not_installed">The system refused the installation</string>
+    <!-- Short enough for the name below an icon. -->
+    <string name="launcher_name" translatable="false">Karbyn Store</string>
+</resources>

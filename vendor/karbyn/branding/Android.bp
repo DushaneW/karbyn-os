@@ -1,0 +1,19 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+// Same module name as the GrapheneOS branding project, which the local manifest removes.
+prebuilt_media {
+    name: "bootanimation_zip",
+    product_specific: true,
+    filename: "bootanimation.zip",
+    symlinks: ["bootanimation-dark.zip"],
+    src: select(soong_config_variable("bootanimation_zip", "canvas_size"), {
+        "1080": "bootanimation/1080.zip",
+        "1280": "bootanimation/1280.zip",
+        "1344": "bootanimation/1344.zip",
+        "1440": "bootanimation/1440.zip",
+        "1600": "bootanimation/1600.zip",
+        default: "bootanimation/1080.zip",
+    }),
+}

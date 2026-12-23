@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الملاحظات</string>
+    <string name="more">خيارات أخرى</string>
+    <string name="new_note">ملاحظة جديدة</string>
+    <string name="empty">لا توجد ملاحظات بعد. النصوص والصور التي تضيفها هنا تُشفَّر.</string>
+    <string name="write">اكتب شيئًا…</string>
+    <string name="add_photo">إضافة صورة</string>
+    <string name="take_photo">التقاط صورة</string>
+    <string name="delete_note">حذف الملاحظة</string>
+    <string name="delete_question">هل تريد حذف هذه الملاحظة وصورها؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="delete_photo_question">هل تريد حذف هذه الصورة؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="save_copy">حفظ على الهاتف</string>
+    <string name="saved">تم الحفظ بدون تشفير</string>
+    <string name="failed">لم ينجح ذلك</string>
+    <string name="original_stays">الصورة الأصلية ما زالت في معرض الصور. احذفها من هناك إذا كان يجب ألا يراها أحد.</string>
+    <string name="photo">صورة</string>
+    <string name="password_hint">تشفّر كل الملاحظات والصور. لا يمكن استرداد كلمة المرور المنسية.</string>
+    <string name="erase_question">بدون كلمة المرور لا يمكن لأحد قراءة الملاحظات. هل تريد حذف كل الملاحظات والصور والبدء من جديد؟ لا يمكن التراجع عن ذلك.</string>
+</resources>

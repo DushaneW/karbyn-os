@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="os.karbyn.preview.clock">
+
+    <overlay android:targetPackage="com.android.deskclock" />
+    <application android:hasCode="false" />
+</manifest>

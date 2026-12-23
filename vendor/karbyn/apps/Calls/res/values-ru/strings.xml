@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">Промежуточные серверы</string>
+    <string name="relays_text">Каждый звонок идёт через случайно выбранный из этих серверов. Сервер не может подслушивать, но видит IP-адреса обеих сторон. По одному адресу в строке.</string>
+    <string name="relay_invalid">Это не адрес сервера: %1$s</string>
+    <string name="save">Сохранить</string>
+    <string name="saved">Сохранено</string>
+    <string name="voice">Голос</string>
+    <string name="voice_text">Меняет звучание голоса. Не скрывает личность от того, кто анализирует запись.</string>
+    <string name="voice_normal">Обычный</string>
+    <string name="voice_low">Низкий</string>
+    <string name="voice_high">Высокий</string>
+    <string name="voice_robot">Робот</string>
+    <string name="mute">Без звука</string>
+    <string name="speaker">Динамик</string>
+    <string name="hang_up">Завершить</string>
+    <string name="answer">Ответить</string>
+    <string name="decline">Отклонить</string>
+    <string name="on">Включено</string>
+    <string name="off">Выключено</string>
+    <string name="incoming">Входящий звонок</string>
+    <string name="missed">Пропущенный звонок</string>
+    <string name="connecting">Соединение…</string>
+    <string name="ringing">Вызов…</string>
+    <string name="ended">Звонок завершён</string>
+    <string name="no_answer">Нет ответа</string>
+    <string name="declined">Звонок отклонён</string>
+    <string name="failed">Не удалось подключиться к серверу</string>
+    <string name="over">Звонок уже завершён</string>
+    <string name="no_microphone">Микрофон недоступен</string>
+    <string name="permission_microphone">Разрешите доступ к микрофону, чтобы звонить</string>
+    <string name="app_name">Защищённые звонки</string>
+    <string name="tap_to_call">Сквозное шифрование. Нажмите на человека, чтобы позвонить.</string>
+    <string name="add_relay">Добавить сервер-ретранслятор</string>
+    <string name="nobody">Звонить можно людям, с которыми вы связаны в Karbyn SMS.</string>
+    <string name="open_messages">Открыть Karbyn SMS</string>
+    <string name="voice_changer">Изменение голоса</string>
+    <string name="try_voice">Попробовать</string>
+    <string name="stop">Остановить</string>
+    <string name="speak_now">Скажите что-нибудь…</string>
+    <string name="how_you_sound">Так вас будет слышно</string>
+    <string name="no_invite">Karbyn SMS не удалось отправить приглашение. Откройте его и разрешите доступ к SMS.</string>
+    <string name="people_locked">Karbyn SMS защищён паролем. Откройте его и звоните из чата.</string>
+</resources>

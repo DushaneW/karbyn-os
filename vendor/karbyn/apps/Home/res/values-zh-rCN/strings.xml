@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karbyn 主屏幕</string>
+    <string name="search">搜索应用</string>
+    <string name="nothing_found">未找到结果</string>
+    <string name="add_home">添加到主屏幕</string>
+    <string name="remove_home">从主屏幕移除</string>
+    <string name="add_dock">添加到底栏</string>
+    <string name="remove_dock">从底栏移除</string>
+    <string name="no_room">没有空位了</string>
+    <string name="app_info">应用信息</string>
+    <string name="uninstall">卸载</string>
+    <string name="look">外观</string>
+    <string name="names">应用名称</string>
+    <string name="original_icons">原始图标</string>
+    <string name="karbyn_wallpaper">Karbyn 壁纸</string>
+    <string name="choose_wallpaper">选择壁纸</string>
+    <string name="color_number">颜色 %1$d</string>
+    <string name="notification_dots">通知圆点</string>
+    <string name="new_notification">新通知</string>
+    <string name="remove">移除</string>
+</resources>

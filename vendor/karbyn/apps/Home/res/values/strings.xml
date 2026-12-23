@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karbyn Home</string>
+    <string name="search">Search apps</string>
+    <string name="nothing_found">Nothing found</string>
+    <string name="add_home">Add to home screen</string>
+    <string name="remove_home">Remove from home screen</string>
+    <string name="add_dock">Add to dock</string>
+    <string name="remove_dock">Remove from dock</string>
+    <string name="no_room">No room left</string>
+    <string name="app_info">App info</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="look">Look</string>
+    <string name="names">App names</string>
+    <string name="original_icons">Original icons</string>
+    <string name="karbyn_wallpaper">Karbyn wallpaper</string>
+    <string name="choose_wallpaper">Choose wallpaper</string>
+    <string name="color_number">Color %1$d</string>
+    <string name="notification_dots">Notification dots</string>
+    <string name="new_notification">New notification</string>
+    <string name="remove">Remove</string>
+</resources>

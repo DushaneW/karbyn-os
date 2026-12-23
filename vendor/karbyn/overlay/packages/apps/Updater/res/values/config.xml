@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Our builds must never poll releases.grapheneos.org: updates signed with their key fail to
+         install and get downloaded again in a loop. Replace once an update server exists. -->
+    <string name="url" translatable="false">https://updates.karbyn.invalid/</string>
+</resources>

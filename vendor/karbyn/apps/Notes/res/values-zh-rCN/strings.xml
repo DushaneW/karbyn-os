@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">笔记</string>
+    <string name="more">更多选项</string>
+    <string name="new_note">新建笔记</string>
+    <string name="empty">还没有笔记。在此添加的文字和照片都会加密。</string>
+    <string name="write">写点什么…</string>
+    <string name="add_photo">添加照片</string>
+    <string name="take_photo">拍照</string>
+    <string name="delete_note">删除笔记</string>
+    <string name="delete_question">要删除此笔记及其照片吗？此操作无法撤消。</string>
+    <string name="delete_photo_question">要删除此照片吗？此操作无法撤消。</string>
+    <string name="save_copy">保存到手机</string>
+    <string name="saved">已保存，不再加密</string>
+    <string name="failed">操作失败</string>
+    <string name="original_stays">原图仍在您的相册中。如果不想让人看到，请在相册中删除。</string>
+    <string name="photo">照片</string>
+    <string name="password_hint">加密所有笔记和照片。忘记的密码无法找回。</string>
+    <string name="erase_question">没有密码，任何人都无法阅读笔记。要删除所有笔记和照片并重新开始吗？此操作无法撤消。</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ファイアウォール</string>
+    <string name="more">その他のオプション</string>
+    <string name="search">アプリを検索</string>
+    <string name="show_system">システムの部品を表示</string>
+    <string name="intro">必要のないアプリのインターネットをオフにします。</string>
+    <string name="blocked_count">ブロック中: %1$d</string>
+    <string name="sent">%1$d 日間の送信量: %2$s</string>
+    <string name="nothing_sent">%1$d 日間の送信なし</string>
+    <string name="blocked">インターネットなし</string>
+    <string name="block">ブロック</string>
+    <string name="system_warning">これはシステムの一部です。インターネットがないと、アップデートなど、スマートフォンの一部の機能が動作しなくなることがあります。</string>
+    <string name="failed">システムがこの変更を許可しませんでした</string>
+    <string name="unavailable">Karbyn OS でのみ動作します</string>
+    <string name="block_new">新しいアプリをブロック</string>
+    <string name="minutes">%1$d 分間</string>
+    <string name="always">常に許可</string>
+    <string name="until">%1$s までインターネット可</string>
+    <string name="new_app_blocked">%1$s はインターネットに接続できません</string>
+    <string name="new_app_text">ファイアウォールが新しいアプリをブロックしています</string>
+    <string name="allow">許可</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">वॉल्ट</string>
+    <string name="intro">फ़ाइल को पासवर्ड से सुरक्षित करें। पासवर्ड के बिना यह नहीं खुलेगी।</string>
+    <string name="encrypt_file">फ़ाइल एन्क्रिप्ट करें</string>
+    <string name="decrypt_file">फ़ाइल डिक्रिप्ट करें</string>
+    <string name="details">AES-256. इंटरनेट का ऐक्सेस नहीं।</string>
+    <string name="new_password">पासवर्ड सेट करें</string>
+    <string name="new_password_hint">भूला हुआ पासवर्ड वापस नहीं पाया जा सकता।</string>
+    <string name="enter_password">पासवर्ड डालें</string>
+    <string name="password">पासवर्ड</string>
+    <string name="repeat_password">पासवर्ड दोबारा डालें</string>
+    <string name="next">आगे बढ़ें</string>
+    <string name="password_too_short">कम से कम लंबाई: %1$d</string>
+    <string name="passwords_differ">पासवर्ड मेल नहीं खाते</string>
+    <string name="checking_password">पासवर्ड की जाँच हो रही है…</string>
+    <string name="encrypting">एन्क्रिप्ट हो रहा है…</string>
+    <string name="decrypting">डिक्रिप्ट हो रहा है…</string>
+    <string name="encrypted">एन्क्रिप्ट की गई कॉपी सेव हो गई। मूल फ़ाइल नहीं मिटाई गई।</string>
+    <string name="decrypted">%1$s नाम से सेव किया गया</string>
+    <string name="error_not_a_vault">यह फ़ाइल वॉल्ट से एन्क्रिप्ट नहीं की गई थी</string>
+    <string name="error_unsupported">इस फ़ाइल के लिए वॉल्ट का नया वर्शन चाहिए</string>
+    <string name="error_wrong_password">गलत पासवर्ड या खराब फ़ाइल</string>
+    <string name="error_damaged">फ़ाइल खराब या अधूरी है</string>
+    <string name="error_io">फ़ाइल पढ़ी या सेव नहीं की जा सकी</string>
+    <string name="error_memory">मेमोरी कम है</string>
+    <string name="error_interrupted">रुकावट आ गई। फिर से कोशिश करें।</string>
+    <string name="error_same_file">कोई दूसरा फ़ाइल नाम चुनें</string>
+</resources>

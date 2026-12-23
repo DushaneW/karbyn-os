@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">Servidores de retransmisión</string>
+    <string name="relays_text">Cada llamada pasa por uno de estos servidores, elegido al azar. El servidor no puede escuchar, pero ve las direcciones IP de ambos lados. Una dirección por línea.</string>
+    <string name="relay_invalid">No es una dirección de servidor: %1$s</string>
+    <string name="save">Guardar</string>
+    <string name="saved">Guardado</string>
+    <string name="voice">Voz</string>
+    <string name="voice_text">Cambia cómo suena tu voz. No oculta tu identidad a quien analice una grabación.</string>
+    <string name="voice_normal">Normal</string>
+    <string name="voice_low">Grave</string>
+    <string name="voice_high">Aguda</string>
+    <string name="voice_robot">Robot</string>
+    <string name="mute">Silenciar</string>
+    <string name="speaker">Altavoz</string>
+    <string name="hang_up">Colgar</string>
+    <string name="answer">Responder</string>
+    <string name="decline">Rechazar</string>
+    <string name="on">Activado</string>
+    <string name="off">Desactivado</string>
+    <string name="incoming">Llamada entrante</string>
+    <string name="missed">Llamada perdida</string>
+    <string name="connecting">Conectando…</string>
+    <string name="ringing">Sonando…</string>
+    <string name="ended">Llamada finalizada</string>
+    <string name="no_answer">Sin respuesta</string>
+    <string name="declined">Llamada rechazada</string>
+    <string name="failed">No se pudo conectar con el servidor</string>
+    <string name="over">La llamada ya ha terminado</string>
+    <string name="no_microphone">El micrófono no está disponible</string>
+    <string name="permission_microphone">Permite el acceso al micrófono para hacer llamadas</string>
+    <string name="app_name">Llamadas seguras</string>
+    <string name="tap_to_call">Cifradas de extremo a extremo. Toca a una persona para llamar.</string>
+    <string name="add_relay">Añadir servidor de retransmisión</string>
+    <string name="nobody">Puedes llamar a las personas emparejadas en Karbyn SMS.</string>
+    <string name="open_messages">Abrir Karbyn SMS</string>
+    <string name="voice_changer">Modulador de voz</string>
+    <string name="try_voice">Probar</string>
+    <string name="stop">Detener</string>
+    <string name="speak_now">Di algo…</string>
+    <string name="how_you_sound">Así se te oirá</string>
+    <string name="no_invite">Karbyn SMS no ha podido enviar la invitación. Ábrelo y permite el acceso a los SMS.</string>
+    <string name="people_locked">Karbyn SMS está protegido con una contraseña. Ábrelo y llama desde el chat.</string>
+</resources>

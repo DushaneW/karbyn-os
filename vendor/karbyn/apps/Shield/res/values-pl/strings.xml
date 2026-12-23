@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tarcza</string>
+    <string name="emergency">Restart awaryjny</string>
+    <string name="hold">Przytrzymaj, aby zrestartować</string>
+    <string name="emergency_text">Klucze szyfrujące znikają z pamięci. Potem telefon otworzy tylko Twoje hasło.</string>
+    <string name="unavailable">Działa tylko w Karbyn OS</string>
+    <string name="power_off">Wyłącz zamiast restartować</string>
+    <string name="tripwires">Samoczynny restart, gdy telefon jest zablokowany</string>
+    <string name="cable">Po podłączeniu kabla</string>
+    <string name="cable_text">Masz 30 sekund na odblokowanie telefonu.</string>
+    <string name="sim">Po wyjęciu karty SIM</string>
+    <string name="cable_connected">Podłączono kabel</string>
+    <string name="unlock_now">Odblokuj telefon w ciągu %1$d s, inaczej się zrestartuje</string>
+    <string name="state">Stan ochrony</string>
+    <string name="strong_lock">Silne hasło</string>
+    <string name="encryption">Zaszyfrowana pamięć</string>
+    <string name="developer_off">Opcje programisty wyłączone</string>
+    <string name="good">W porządku</string>
+    <string name="repair">Napraw</string>
+    <string name="power_button">5 naciśnięć przycisku zasilania</string>
+    <string name="power_button_text">Szybko, jedno po drugim. Działa też na zablokowanym telefonie. Zastępuje połączenie alarmowe SOS.</string>
+    <string name="wrong_password">Po 5 błędnych hasłach</string>
+    <string name="wrong_password_reason">Dzięki temu Tarcza zauważy błędne hasła. Nie widzi żadnego hasła i nie może go zmienić.</string>
+    <string name="gesture_on">Gest przycisku zasilania dozwolony</string>
+    <string name="verified">System niezmieniony, bootloader zablokowany</string>
+    <string name="patched">Aktualne poprawki bezpieczeństwa</string>
+    <string name="emulator">Emulator: bootloader, aktualizacje i debugowanie USB można sprawdzić tylko na prawdziwym telefonie.</string>
+    <string name="bootloader_unlocked">Bootloader można zablokować tylko z komputera i kasuje to telefon. Jeśli odblokował go ktoś inny, nie ufaj temu telefonowi.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شاشة Karbyn الرئيسية</string>
+    <string name="search">البحث في التطبيقات</string>
+    <string name="nothing_found">لم يتم العثور على شيء</string>
+    <string name="add_home">إضافة إلى الشاشة الرئيسية</string>
+    <string name="remove_home">إزالة من الشاشة الرئيسية</string>
+    <string name="add_dock">إضافة إلى الشريط السفلي</string>
+    <string name="remove_dock">إزالة من الشريط السفلي</string>
+    <string name="no_room">لا توجد مساحة</string>
+    <string name="app_info">معلومات التطبيق</string>
+    <string name="uninstall">إلغاء التثبيت</string>
+    <string name="look">المظهر</string>
+    <string name="names">أسماء التطبيقات</string>
+    <string name="original_icons">الأيقونات الأصلية</string>
+    <string name="karbyn_wallpaper">خلفية Karbyn</string>
+    <string name="choose_wallpaper">اختيار خلفية</string>
+    <string name="color_number">اللون %1$d</string>
+    <string name="notification_dots">نقاط الإشعارات</string>
+    <string name="new_notification">إشعار جديد</string>
+    <string name="remove">إزالة</string>
+</resources>

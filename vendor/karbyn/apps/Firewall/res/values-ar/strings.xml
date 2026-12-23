@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جدار الحماية</string>
+    <string name="more">خيارات أخرى</string>
+    <string name="search">البحث في التطبيقات</string>
+    <string name="show_system">عرض أجزاء النظام</string>
+    <string name="intro">أوقف الإنترنت عن التطبيقات التي لا تحتاج إليه.</string>
+    <string name="blocked_count">المحظورة: %1$d</string>
+    <string name="sent">المُرسَل خلال %1$d أيام: %2$s</string>
+    <string name="nothing_sent">لم يُرسَل شيء خلال %1$d أيام</string>
+    <string name="blocked">بدون إنترنت</string>
+    <string name="block">حظر</string>
+    <string name="system_warning">هذا جزء من النظام. بدون الإنترنت قد تتوقف بعض وظائف الهاتف عن العمل، مثل التحديثات.</string>
+    <string name="failed">لم يسمح النظام بهذا التغيير</string>
+    <string name="unavailable">يعمل فقط في Karbyn OS</string>
+    <string name="block_new">حظر التطبيقات الجديدة</string>
+    <string name="minutes">لمدة %1$d دقيقة</string>
+    <string name="always">بشكل دائم</string>
+    <string name="until">الإنترنت حتى %1$s</string>
+    <string name="new_app_blocked">%1$s بدون إنترنت</string>
+    <string name="new_app_text">يحظر جدار الحماية التطبيقات الجديدة</string>
+    <string name="allow">سماح</string>
+</resources>

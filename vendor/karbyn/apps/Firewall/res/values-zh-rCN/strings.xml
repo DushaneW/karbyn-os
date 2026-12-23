@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">防火墙</string>
+    <string name="more">更多选项</string>
+    <string name="search">搜索应用</string>
+    <string name="show_system">显示系统组件</string>
+    <string name="intro">为不需要联网的应用关闭网络。</string>
+    <string name="blocked_count">已阻止：%1$d</string>
+    <string name="sent">%1$d 天内已发送：%2$s</string>
+    <string name="nothing_sent">%1$d 天内未发送任何数据</string>
+    <string name="blocked">无网络</string>
+    <string name="block">阻止</string>
+    <string name="system_warning">这是系统的一部分。没有网络时，手机的某些功能可能无法使用，例如更新。</string>
+    <string name="failed">系统不允许此更改</string>
+    <string name="unavailable">仅适用于 Karbyn OS</string>
+    <string name="block_new">阻止新应用联网</string>
+    <string name="minutes">%1$d 分钟</string>
+    <string name="always">永久</string>
+    <string name="until">可联网至 %1$s</string>
+    <string name="new_app_blocked">%1$s 无法联网</string>
+    <string name="new_app_text">防火墙会阻止新应用联网</string>
+    <string name="allow">允许</string>
+</resources>

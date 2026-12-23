@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Telefon</string>
+    <string name="keypad">Tuş takımı</string>
+    <string name="recent">Son aramalar</string>
+    <string name="people">Kişiler</string>
+    <string name="search">Kişi ara</string>
+    <string name="no_calls">Henüz arama yok</string>
+    <string name="no_people">Henüz kişi yok</string>
+    <string name="add_person">Kişi ekle</string>
+    <string name="name">Ad</string>
+    <string name="number">Numara</string>
+    <string name="save">Kaydet</string>
+    <string name="call">Ara</string>
+    <string name="send_sms">SMS gönder</string>
+    <string name="copy">Numarayı kopyala</string>
+    <string name="delete_call">Listeden kaldır</string>
+    <string name="delete_person">Kişiyi sil</string>
+    <string name="delete_person_question">%1$s silinsin mi? Bu işlem geri alınamaz.</string>
+    <string name="delete">Sil</string>
+    <string name="delete_digit">Rakamı sil</string>
+    <string name="missed">Cevapsız</string>
+    <string name="incoming">Gelen</string>
+    <string name="outgoing">Giden</string>
+    <string name="declined">Reddedilen</string>
+    <string name="unknown">Bilinmeyen numara</string>
+    <string name="set_default">Telefon uygulaması yap</string>
+    <string name="default_text">Aramaları ve geçmişi göstermek için bu, telefon uygulamanız olmalıdır.</string>
+    <string name="not_default">Bunu yalnızca telefon uygulaması yapabilir</string>
+    <string name="incoming_call">Gelen arama</string>
+    <string name="calling">Aranıyor…</string>
+    <string name="on_hold">Beklemede</string>
+    <string name="waiting">Bekliyor: %1$s</string>
+    <string name="ended">Arama sona erdi</string>
+    <string name="mute">Sessiz</string>
+    <string name="speaker">Hoparlör</string>
+    <string name="hold">Beklet</string>
+    <string name="hang_up">Kapat</string>
+    <string name="answer">Yanıtla</string>
+    <string name="decline">Reddet</string>
+    <string name="warning">Normal arama: operatör dinleyebilir.</string>
+</resources>

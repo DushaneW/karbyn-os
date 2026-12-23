@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الدرع</string>
+    <string name="emergency">إعادة تشغيل طارئة</string>
+    <string name="hold">اضغط باستمرار لإعادة التشغيل</string>
+    <string name="emergency_text">تُمحى مفاتيح التشفير من الذاكرة، وبعدها لا يفتح الهاتف إلا بكلمة مرورك.</string>
+    <string name="unavailable">يعمل فقط في Karbyn OS</string>
+    <string name="power_off">إيقاف التشغيل بدلًا من إعادة التشغيل</string>
+    <string name="tripwires">إعادة تشغيل تلقائية والهاتف مقفل</string>
+    <string name="cable">عند توصيل كابل</string>
+    <string name="cable_text">لديك 30 ثانية لفتح قفل الهاتف.</string>
+    <string name="sim">عند إزالة شريحة SIM</string>
+    <string name="cable_connected">تم توصيل كابل</string>
+    <string name="unlock_now">افتح قفل الهاتف خلال %1$d ثانية وإلا سيُعاد تشغيله</string>
+    <string name="state">الحماية</string>
+    <string name="strong_lock">كلمة مرور قوية</string>
+    <string name="encryption">تخزين مشفّر</string>
+    <string name="developer_off">خيارات المطوّرين متوقفة</string>
+    <string name="good">حسنًا</string>
+    <string name="repair">إصلاح</string>
+    <string name="power_button">الضغط على زر التشغيل 5 مرات</string>
+    <string name="power_button_text">بسرعة وبشكل متتالٍ. يعمل أيضًا والهاتف مقفل. يحل محل مكالمة الطوارئ SOS.</string>
+    <string name="wrong_password">بعد 5 كلمات مرور خاطئة</string>
+    <string name="wrong_password_reason">يتيح للدرع ملاحظة كلمات المرور الخاطئة. لا يمكنه رؤية أي كلمة مرور أو تغييرها.</string>
+    <string name="gesture_on">إيماءة زر التشغيل مسموح بها</string>
+    <string name="verified">النظام سليم ومحمّل الإقلاع مقفل</string>
+    <string name="patched">تحديثات الأمان حديثة</string>
+    <string name="emulator">محاكي: لا يمكن فحص محمّل الإقلاع والتحديثات وتصحيح أخطاء USB إلا على هاتف حقيقي.</string>
+    <string name="bootloader_unlocked">لا يمكن قفل محمّل الإقلاع إلا بحاسوب، وهذا يمسح الهاتف. إن لم تفتح قفله بنفسك فلا تثق بهذا الهاتف.</string>
+</resources>

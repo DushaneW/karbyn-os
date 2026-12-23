@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.apk binary
+*.gif binary
+*.jpg binary
+*.mp4 binary
+*.png binary
+*.webp binary
+*.zip binary

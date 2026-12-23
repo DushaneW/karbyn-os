@@ -1,0 +1,24 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynVault",
+    srcs: ["src/**/*.java"],
+    static_libs: [
+        "KarbynCommon",
+        "KarbynUi",
+    ],
+    product_specific: true,
+    sdk_version: "current",
+    min_sdk_version: "26",
+    required: ["preinstalled-packages-karbyn-vault.xml"],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-vault.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-vault.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}

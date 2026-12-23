@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">Serwery pośrednie</string>
+    <string name="relays_text">Każda rozmowa idzie przez losowo wybrany z tych serwerów. Serwer nie może podsłuchiwać, ale widzi adresy IP obu stron. Jeden adres w wierszu.</string>
+    <string name="relay_invalid">To nie jest adres serwera: %1$s</string>
+    <string name="save">Zapisz</string>
+    <string name="saved">Zapisano</string>
+    <string name="voice">Głos</string>
+    <string name="voice_text">Zmienia brzmienie głosu. Nie ukryje tożsamości przed kimś, kto analizuje nagranie.</string>
+    <string name="voice_normal">Zwykły</string>
+    <string name="voice_low">Niski</string>
+    <string name="voice_high">Wysoki</string>
+    <string name="voice_robot">Robot</string>
+    <string name="mute">Wycisz</string>
+    <string name="speaker">Głośnik</string>
+    <string name="hang_up">Rozłącz</string>
+    <string name="answer">Odbierz</string>
+    <string name="decline">Odrzuć</string>
+    <string name="on">Włączone</string>
+    <string name="off">Wyłączone</string>
+    <string name="incoming">Połączenie przychodzące</string>
+    <string name="missed">Nieodebrane połączenie</string>
+    <string name="connecting">Łączenie…</string>
+    <string name="ringing">Dzwoni…</string>
+    <string name="ended">Rozmowa zakończona</string>
+    <string name="no_answer">Brak odpowiedzi</string>
+    <string name="declined">Rozmowa odrzucona</string>
+    <string name="failed">Nie udało się połączyć z serwerem</string>
+    <string name="over">Rozmowa już się skończyła</string>
+    <string name="no_microphone">Mikrofon jest niedostępny</string>
+    <string name="permission_microphone">Zezwól na dostęp do mikrofonu, aby rozmawiać</string>
+    <string name="app_name">Szyfrowane rozmowy</string>
+    <string name="tap_to_call">Szyfrowane od telefonu do telefonu. Dotknij osoby, aby zadzwonić.</string>
+    <string name="add_relay">Dodaj serwer pośredni</string>
+    <string name="nobody">Zadzwonić można do osób sparowanych w Karbyn SMS.</string>
+    <string name="open_messages">Otwórz Karbyn SMS</string>
+    <string name="voice_changer">Modulator głosu</string>
+    <string name="try_voice">Wypróbuj</string>
+    <string name="stop">Zatrzymaj</string>
+    <string name="speak_now">Powiedz coś…</string>
+    <string name="how_you_sound">Tak będzie Cię słychać</string>
+    <string name="no_invite">Karbyn SMS nie mógł wysłać zaproszenia. Otwórz go i zezwól na dostęp do SMS-ów.</string>
+    <string name="people_locked">Karbyn SMS jest chroniony hasłem. Otwórz go i zadzwoń z czatu.</string>
+</resources>

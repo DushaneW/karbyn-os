@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stricter defaults for exploit protection. Each can be relaxed per app in the Settings app. -->
+<resources>
+    <bool name="setting_default_allow_clipboard_read">false</bool>
+    <bool name="setting_default_allow_native_debugging">false</bool>
+    <bool name="setting_default_force_app_memtag">true</bool>
+    <bool name="setting_default_restrict_webview_dyn_code_loading">true</bool>
+</resources>

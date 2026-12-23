@@ -1,0 +1,49 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Karbyn OS <build@karbyn.invalid>
+Date: Wed, 23 Dec 2026 04:41:08 +0100
+Subject: [PATCH] include Karbyn OS product packages
+
+---
+ target/product/base_product.mk    |  2 ++
+ target/product/generic/Android.bp | 18 ++++++++++++++++++
+ 2 files changed, 20 insertions(+)
+
+diff --git a/target/product/base_product.mk b/target/product/base_product.mk
+index 33ecb30..b74861d 100644
+--- a/target/product/base_product.mk
++++ b/target/product/base_product.mk
+@@ -41,3 +41,5 @@ PRODUCT_PACKAGES_DEBUG += \
+     adb_keys \
+ 
+ # LINT.ThenChange(/target/product/generic/Android.bp)
++
++$(call inherit-product, vendor/karbyn/karbyn.mk)
+diff --git a/target/product/generic/Android.bp b/target/product/generic/Android.bp
+index 3b5af8d..73aaa6b 100644
+--- a/target/product/generic/Android.bp
++++ b/target/product/generic/Android.bp
+@@ -446,6 +446,24 @@ android_filesystem_defaults {
+         "com.android.hardware.biometrics.fingerprint.virtual",
+         "preinstalled-packages-base-product.xml",
+ 
++        ///////////////////////////////////////////
++        // vendor/karbyn/karbyn.mk
++        ///////////////////////////////////////////
++        "KarbynCalls",
++        "KarbynFirewall",
++        "KarbynHome",
++        "KarbynMessages",
++        "KarbynNotes",
++        "KarbynPhone",
++        "KarbynSafeShare",
++        "KarbynSetup",
++        "KarbynShield",
++        "KarbynSms",
++        "KarbynStore",
++        "KarbynVault",
++        "default-permissions-karbyn.xml",
++        "initial-package-state-karbyn.xml",
++
+         ///////////////////////////////////////////
+         // media_product
+         ///////////////////////////////////////////

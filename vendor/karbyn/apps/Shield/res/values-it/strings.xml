@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scudo</string>
+    <string name="emergency">Riavvio di emergenza</string>
+    <string name="hold">Tieni premuto per riavviare</string>
+    <string name="emergency_text">Le chiavi di crittografia lasciano la memoria. Dopo, solo la tua password apre il telefono.</string>
+    <string name="unavailable">Funziona solo in Karbyn OS</string>
+    <string name="power_off">Spegni invece di riavviare</string>
+    <string name="tripwires">Riavvio automatico con il telefono bloccato</string>
+    <string name="cable">Quando si collega un cavo</string>
+    <string name="cable_text">Hai 30 secondi per sbloccare il telefono.</string>
+    <string name="sim">Quando si rimuove la scheda SIM</string>
+    <string name="cable_connected">Cavo collegato</string>
+    <string name="unlock_now">Sblocca il telefono entro %1$d secondi, altrimenti si riavvierà</string>
+    <string name="state">Protezione</string>
+    <string name="strong_lock">Password sicura</string>
+    <string name="encryption">Memoria criptata</string>
+    <string name="developer_off">Opzioni sviluppatore disattivate</string>
+    <string name="good">OK</string>
+    <string name="repair">Correggi</string>
+    <string name="power_button">Premi 5 volte il tasto di accensione</string>
+    <string name="power_button_text">Rapidamente, di seguito. Funziona anche con il telefono bloccato. Sostituisce la chiamata di emergenza SOS.</string>
+    <string name="wrong_password">Dopo 5 password errate</string>
+    <string name="wrong_password_reason">Permette a Scudo di notare le password errate. Non può vedere né cambiare alcuna password.</string>
+    <string name="gesture_on">Gesto del tasto di accensione consentito</string>
+    <string name="verified">Sistema integro, bootloader bloccato</string>
+    <string name="patched">Aggiornamenti di sicurezza recenti</string>
+    <string name="emulator">Emulatore: bootloader, aggiornamenti e debug USB si possono controllare solo su un telefono vero.</string>
+    <string name="bootloader_unlocked">Il bootloader si può bloccare solo con un computer e questo cancella il telefono. Se non l\'hai sbloccato tu, non fidarti di questo telefono.</string>
+</resources>

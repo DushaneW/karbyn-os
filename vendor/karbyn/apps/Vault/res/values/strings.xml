@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vault</string>
+    <string name="intro">Lock a file with a password. It cannot be opened without it.</string>
+    <string name="encrypt_file">Encrypt a file</string>
+    <string name="decrypt_file">Decrypt a file</string>
+    <string name="details">AES-256. No internet access.</string>
+    <string name="new_password">Set password</string>
+    <string name="new_password_hint">A forgotten password cannot be recovered.</string>
+    <string name="enter_password">Enter password</string>
+    <string name="password">Password</string>
+    <string name="repeat_password">Repeat password</string>
+    <string name="next">Next</string>
+    <string name="password_too_short">Minimum length: %1$d</string>
+    <string name="passwords_differ">Passwords do not match</string>
+    <string name="checking_password">Checking password…</string>
+    <string name="encrypting">Encrypting…</string>
+    <string name="decrypting">Decrypting…</string>
+    <string name="encrypted">Encrypted copy saved. The original file was not deleted.</string>
+    <string name="decrypted">Saved as %1$s</string>
+    <string name="error_not_a_vault">This file was not encrypted with Vault</string>
+    <string name="error_unsupported">This file needs a newer version of Vault</string>
+    <string name="error_wrong_password">Wrong password or damaged file</string>
+    <string name="error_damaged">The file is damaged or incomplete</string>
+    <string name="error_io">Could not read or save the file</string>
+    <string name="error_memory">Not enough memory</string>
+    <string name="error_interrupted">Interrupted. Try again.</string>
+    <string name="error_same_file">Choose a different file name</string>
+</resources>

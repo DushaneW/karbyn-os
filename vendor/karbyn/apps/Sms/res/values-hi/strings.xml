@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">नया संदेश</string>
+    <string name="empty">अभी कोई संदेश नहीं है</string>
+    <string name="message">संदेश</string>
+    <string name="send">भेजें</string>
+    <string name="sending">भेजा जा रहा है…</string>
+    <string name="failed">नहीं भेजा गया। विकल्पों के लिए टैप करें।</string>
+    <string name="warning">सामान्य SMS: ऑपरेटर इसे पढ़ सकता है। Karbyn SMS से एन्क्रिप्ट करके लिखने के लिए यहाँ टैप करें।</string>
+    <string name="delete_chat">बातचीत मिटाएँ</string>
+    <string name="delete_chat_question">यह बातचीत मिटाएँ? इसे वापस नहीं किया जा सकता।</string>
+    <string name="delete_message">संदेश मिटाएँ</string>
+    <string name="copy">कॉपी करें</string>
+    <string name="delete">मिटाएँ</string>
+    <string name="try_again">फिर कोशिश करें</string>
+    <string name="to">नाम या नंबर</string>
+    <string name="send_to">%1$s को भेजें</string>
+    <string name="set_default">SMS ऐप बनाएँ</string>
+    <string name="default_text">संदेश भेजने और पाने के लिए इसे आपका SMS ऐप होना चाहिए।</string>
+    <string name="new_sms">नया SMS</string>
+    <string name="picture">तस्वीर वाला संदेश</string>
+    <string name="picture_text">किसी ने आपको MMS भेजा है। यह ऐप उसे नहीं दिखा सकता।</string>
+    <string name="call">कॉल करें</string>
+    <string name="more">ज़्यादा विकल्प</string>
+</resources>

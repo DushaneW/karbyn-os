@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Home Karbyn</string>
+    <string name="search">Cerca app</string>
+    <string name="nothing_found">Nessun risultato</string>
+    <string name="add_home">Aggiungi alla schermata Home</string>
+    <string name="remove_home">Rimuovi dalla schermata Home</string>
+    <string name="add_dock">Aggiungi al dock</string>
+    <string name="remove_dock">Rimuovi dal dock</string>
+    <string name="no_room">Spazio esaurito</string>
+    <string name="app_info">Informazioni app</string>
+    <string name="uninstall">Disinstalla</string>
+    <string name="look">Aspetto</string>
+    <string name="names">Nomi delle app</string>
+    <string name="original_icons">Icone originali</string>
+    <string name="karbyn_wallpaper">Sfondo Karbyn</string>
+    <string name="choose_wallpaper">Scegli sfondo</string>
+    <string name="color_number">Colore %1$d</string>
+    <string name="notification_dots">Indicatori di notifica</string>
+    <string name="new_notification">Nuova notifica</string>
+    <string name="remove">Rimuovi</string>
+</resources>

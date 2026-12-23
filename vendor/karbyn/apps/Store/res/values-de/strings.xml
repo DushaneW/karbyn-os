@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apps</string>
+    <string name="intro">Direkt von den Entwicklern. Dateien mit falscher Signatur werden nicht installiert.</string>
+    <string name="messengers">Messenger</string>
+    <string name="mail_web">Mail und Web</string>
+    <string name="more_apps">Weitere Apps</string>
+    <string name="about_signal">Verschlüsselte Nachrichten und Anrufe. Braucht eine Telefonnummer.</string>
+    <string name="about_session">Verschlüsselte Nachrichten ohne Telefonnummer.</string>
+    <string name="about_telegram">Nur geheime Chats sind Ende-zu-Ende-verschlüsselt.</string>
+    <string name="about_proton">Verschlüsseltes Postfach aus der Schweiz.</string>
+    <string name="about_tor">Verbirgt, wer eine Website besucht.</string>
+    <string name="about_fdroid">Ein Store mit freien, quelloffenen Apps.</string>
+    <string name="about_accrescent">Ein kleiner Store, der jede App prüft.</string>
+    <string name="about_play">Über den Store von GrapheneOS, in einer Sandbox.</string>
+    <string name="install">Installieren</string>
+    <string name="update">Aktualisieren</string>
+    <string name="open">Öffnen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="waiting">Wartet auf WLAN</string>
+    <string name="downloading">Wird geladen: %1$d %%</string>
+    <string name="installing">Wird installiert…</string>
+    <string name="installing_apps">Apps werden installiert</string>
+    <string name="automatic">Automatisch aktualisieren</string>
+    <string name="automatic_text">Einmal täglich über WLAN.</string>
+    <string name="no_connection">Keine Verbindung. Es wird erneut versucht.</string>
+    <string name="no_space">Nicht genug Speicherplatz</string>
+    <string name="not_genuine">Die Signatur ist falsch. Nichts wurde installiert.</string>
+    <string name="not_installed">Das System hat die Installation abgelehnt</string>
+</resources>

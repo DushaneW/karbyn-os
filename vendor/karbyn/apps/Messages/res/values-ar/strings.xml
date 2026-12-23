@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">رسائل SMS آمنة</string>
+    <string name="empty">لا يوجد أحد هنا بعد. التقيا وجهًا لوجه وليمسح كل منكما رمز الآخر.</string>
+    <string name="add_person">إضافة شخص</string>
+    <string name="own_number">رقم هاتفك</string>
+    <string name="own_number_hint">سيرسل هاتف الشخص الآخر الرسائل إلى هذا الرقم.</string>
+    <string name="invalid_number">هذا ليس رقم هاتف</string>
+    <string name="pair_intro">يعرض أحدكما الرمز ويمسحه الآخر، ثم تتبادلان الأدوار.</string>
+    <string name="show_code">عرض الرمز</string>
+    <string name="scan_code">مسح الرمز</string>
+    <string name="show_invite">دع الشخص الآخر يمسح هذا الرمز، ثم امسح الرمز الظاهر على هاتفه.</string>
+    <string name="scan_their_code">مسح رمز الشخص الآخر</string>
+    <string name="scan_other">امسح الرمز الظاهر على الهاتف الآخر.</string>
+    <string name="show_answer">دع الشخص الآخر يمسح هذا الرمز.</string>
+    <string name="done">تم</string>
+    <string name="person_name">الاسم</string>
+    <string name="who_is_this">من هذا؟</string>
+    <string name="invalid_code">هذا الرمز لا يعمل. ابدأ من جديد.</string>
+    <string name="camera_error">الكاميرا غير متاحة</string>
+    <string name="permission_camera">اسمح بالوصول إلى الكاميرا لمسح الرموز</string>
+    <string name="permission_sms">اسمح بالوصول إلى الرسائل القصيرة لإرسال الرسائل واستلامها</string>
+    <string name="message">رسالة</string>
+    <string name="send">إرسال</string>
+    <string name="more">خيارات أخرى</string>
+    <string name="sms_count">‏%1$d SMS كحد أقصى</string>
+    <string name="too_long">الرسالة طويلة جدًا</string>
+    <string name="waiting">في انتظار رسالة التأكيد من %1$s</string>
+    <string name="sending">جارٍ الإرسال…</string>
+    <string name="failed">لم يتم الإرسال. انقر لإعادة المحاولة.</string>
+    <string name="unreadable">تعذر فك تشفير الرسالة</string>
+    <string name="new_message">رسالة جديدة</string>
+    <string name="confirm_again">إرسال التأكيد مرة أخرى</string>
+    <string name="delete_person">حذف الشخص</string>
+    <string name="delete_question">هل تريد حذف %1$s وكل الرسائل؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="call">اتصال</string>
+    <string name="call_sent">مكالمة صادرة</string>
+    <string name="call_received">مكالمة واردة</string>
+    <string name="call_setup">أضف أولًا خادم ترحيل في تطبيق المكالمات</string>
+    <string name="password_hint">تشفّر سجل الرسائل والمكالمات. لا يمكن استرداد كلمة المرور المنسية.</string>
+    <string name="delete_history">بدون كلمة المرور لا يمكن لأحد قراءة السجل. هل تريد حذف كل الرسائل والبدء من جديد؟ سيبقى الأشخاص. لا يمكن التراجع عن ذلك.</string>
+    <string name="code_parts">يتكون الرمز من %1$d أجزاء ويتغير تلقائيًا. ثبّت الهاتف الآخر أمامه.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notlar</string>
+    <string name="more">Diğer seçenekler</string>
+    <string name="new_note">Yeni not</string>
+    <string name="empty">Henüz not yok. Buraya eklediğiniz metinler ve fotoğraflar şifrelenir.</string>
+    <string name="write">Bir şeyler yazın…</string>
+    <string name="add_photo">Fotoğraf ekle</string>
+    <string name="take_photo">Fotoğraf çek</string>
+    <string name="delete_note">Notu sil</string>
+    <string name="delete_question">Bu not ve fotoğrafları silinsin mi? Bu işlem geri alınamaz.</string>
+    <string name="delete_photo_question">Bu fotoğraf silinsin mi? Bu işlem geri alınamaz.</string>
+    <string name="save_copy">Telefona kaydet</string>
+    <string name="saved">Kaydedildi, artık şifreli değil</string>
+    <string name="failed">Olmadı</string>
+    <string name="original_stays">Asıl fotoğraf hâlâ galerinizde. Kimsenin görmemesi gerekiyorsa oradan silin.</string>
+    <string name="photo">Fotoğraf</string>
+    <string name="password_hint">Tüm notları ve fotoğrafları şifreler. Unutulan parola kurtarılamaz.</string>
+    <string name="erase_question">Parola olmadan notları kimse okuyamaz. Tüm notlar ve fotoğraflar silinip baştan başlansın mı? Bu işlem geri alınamaz.</string>
+</resources>

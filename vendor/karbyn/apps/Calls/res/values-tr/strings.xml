@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">Aktarma sunucuları</string>
+    <string name="relays_text">Her arama bu sunuculardan rastgele seçilen biri üzerinden geçer. Sunucu dinleyemez ama iki tarafın IP adresini görür. Her satıra bir adres.</string>
+    <string name="relay_invalid">Sunucu adresi değil: %1$s</string>
+    <string name="save">Kaydet</string>
+    <string name="saved">Kaydedildi</string>
+    <string name="voice">Ses</string>
+    <string name="voice_text">Sesinizin tınısını değiştirir. Kaydı analiz eden birinden kimliğinizi gizlemez.</string>
+    <string name="voice_normal">Normal</string>
+    <string name="voice_low">Kalın</string>
+    <string name="voice_high">İnce</string>
+    <string name="voice_robot">Robot</string>
+    <string name="mute">Sessiz</string>
+    <string name="speaker">Hoparlör</string>
+    <string name="hang_up">Kapat</string>
+    <string name="answer">Yanıtla</string>
+    <string name="decline">Reddet</string>
+    <string name="on">Açık</string>
+    <string name="off">Kapalı</string>
+    <string name="incoming">Gelen arama</string>
+    <string name="missed">Cevapsız arama</string>
+    <string name="connecting">Bağlanıyor…</string>
+    <string name="ringing">Çalıyor…</string>
+    <string name="ended">Arama sona erdi</string>
+    <string name="no_answer">Yanıt yok</string>
+    <string name="declined">Arama reddedildi</string>
+    <string name="failed">Sunucuya bağlanılamadı</string>
+    <string name="over">Arama zaten sona erdi</string>
+    <string name="no_microphone">Mikrofon kullanılamıyor</string>
+    <string name="permission_microphone">Arama yapmak için mikrofon erişimine izin verin</string>
+    <string name="app_name">Güvenli aramalar</string>
+    <string name="tap_to_call">Uçtan uca şifreli. Aramak için bir kişiye dokunun.</string>
+    <string name="add_relay">Aktarma sunucusu ekle</string>
+    <string name="nobody">Karbyn SMS\'te eşleştiğiniz kişileri arayabilirsiniz.</string>
+    <string name="open_messages">Karbyn SMS\'i aç</string>
+    <string name="voice_changer">Ses değiştirici</string>
+    <string name="try_voice">Dene</string>
+    <string name="stop">Durdur</string>
+    <string name="speak_now">Bir şey söyleyin…</string>
+    <string name="how_you_sound">Sesiniz böyle duyulacak</string>
+    <string name="no_invite">Karbyn SMS daveti gönderemedi. Uygulamayı açıp SMS erişimine izin verin.</string>
+    <string name="people_locked">Karbyn SMS parolayla korunuyor. Uygulamayı açıp sohbetten arayın.</string>
+</resources>

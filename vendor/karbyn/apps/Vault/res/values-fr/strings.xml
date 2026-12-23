@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coffre-fort</string>
+    <string name="intro">Protégez un fichier par mot de passe. Il est impossible de l\'ouvrir sans ce mot de passe.</string>
+    <string name="encrypt_file">Chiffrer un fichier</string>
+    <string name="decrypt_file">Déchiffrer un fichier</string>
+    <string name="details">AES-256. Aucun accès à Internet.</string>
+    <string name="new_password">Définir un mot de passe</string>
+    <string name="new_password_hint">Un mot de passe oublié ne peut pas être récupéré.</string>
+    <string name="enter_password">Saisir le mot de passe</string>
+    <string name="password">Mot de passe</string>
+    <string name="repeat_password">Répéter le mot de passe</string>
+    <string name="next">Suivant</string>
+    <string name="password_too_short">Longueur minimale : %1$d</string>
+    <string name="passwords_differ">Les mots de passe ne correspondent pas</string>
+    <string name="checking_password">Vérification du mot de passe…</string>
+    <string name="encrypting">Chiffrement…</string>
+    <string name="decrypting">Déchiffrement…</string>
+    <string name="encrypted">Copie chiffrée enregistrée. Le fichier d\'origine n\'a pas été supprimé.</string>
+    <string name="decrypted">Enregistré sous %1$s</string>
+    <string name="error_not_a_vault">Ce fichier n\'a pas été chiffré avec Coffre-fort</string>
+    <string name="error_unsupported">Ce fichier nécessite une version plus récente de Coffre-fort</string>
+    <string name="error_wrong_password">Mot de passe incorrect ou fichier endommagé</string>
+    <string name="error_damaged">Le fichier est endommagé ou incomplet</string>
+    <string name="error_io">Impossible de lire ou d\'enregistrer le fichier</string>
+    <string name="error_memory">Mémoire insuffisante</string>
+    <string name="error_interrupted">Opération interrompue. Réessayez.</string>
+    <string name="error_same_file">Choisissez un autre nom de fichier</string>
+</resources>

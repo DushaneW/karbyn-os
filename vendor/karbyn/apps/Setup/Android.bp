@@ -1,0 +1,22 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynSetup",
+    srcs: ["src/**/*.java"],
+    resource_dirs: [],
+    product_specific: true,
+    certificate: "platform",
+    sdk_version: "current",
+    min_sdk_version: "33",
+    required: ["preinstalled-packages-karbyn-setup.xml"],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-setup.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-setup.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}

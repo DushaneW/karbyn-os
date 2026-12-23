@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aplicaciones</string>
+    <string name="intro">Directamente de los desarrolladores. Los archivos con firma incorrecta no se instalan.</string>
+    <string name="messengers">Mensajería</string>
+    <string name="mail_web">Correo y web</string>
+    <string name="more_apps">Más aplicaciones</string>
+    <string name="about_signal">Mensajes y llamadas cifrados. Necesita un número de teléfono.</string>
+    <string name="about_session">Mensajes cifrados sin número de teléfono.</string>
+    <string name="about_telegram">Solo los chats secretos están cifrados de extremo a extremo.</string>
+    <string name="about_proton">Buzón de correo cifrado de Suiza.</string>
+    <string name="about_tor">Oculta quién visita una web.</string>
+    <string name="about_fdroid">Una tienda de aplicaciones libres.</string>
+    <string name="about_accrescent">Una tienda pequeña que revisa cada aplicación.</string>
+    <string name="about_play">A través de la tienda de GrapheneOS, aislado.</string>
+    <string name="install">Instalar</string>
+    <string name="update">Actualizar</string>
+    <string name="open">Abrir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="waiting">Esperando wifi</string>
+    <string name="downloading">Descargando: %1$d %%</string>
+    <string name="installing">Instalando…</string>
+    <string name="installing_apps">Instalando aplicaciones</string>
+    <string name="automatic">Actualizar automáticamente</string>
+    <string name="automatic_text">Una vez al día por wifi.</string>
+    <string name="no_connection">Sin conexión. Se volverá a intentar.</string>
+    <string name="no_space">No hay espacio suficiente</string>
+    <string name="not_genuine">La firma es incorrecta. No se ha instalado nada.</string>
+    <string name="not_installed">El sistema ha rechazado la instalación</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro">Quita la ubicación, el modelo del teléfono, la fecha y otros datos ocultos de fotos, vídeos y archivos PDF antes de enviarlos. Los originales no cambian.</string>
+    <string name="choose">Elegir archivos</string>
+    <string name="cleaning">Limpiando…</string>
+    <string name="removed">Eliminado</string>
+    <string name="left_out">Omitido</string>
+    <string name="location">Ubicación: %1$s</string>
+    <string name="device">Teléfono o cámara: %1$s</string>
+    <string name="date">Fecha: %1$s</string>
+    <string name="author">Autor: %1$s</string>
+    <string name="other">Otros datos ocultos: %1$s</string>
+    <string name="name">Nombre del archivo: %1$s</string>
+    <string name="pages">Texto oculto y comentarios: las páginas ahora son imágenes</string>
+    <string name="unsupported">Este tipo de archivo no se puede limpiar</string>
+    <string name="damaged">El archivo está dañado o protegido</string>
+    <string name="visible">Lo que se ve y se oye permanece: caras, letreros, voces.</string>
+    <string name="share">Compartir</string>
+</resources>

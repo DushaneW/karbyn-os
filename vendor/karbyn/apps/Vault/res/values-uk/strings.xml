@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Сейф</string>
+    <string name="intro">Захистіть файл паролем. Без пароля його не можна відкрити.</string>
+    <string name="encrypt_file">Зашифрувати файл</string>
+    <string name="decrypt_file">Розшифрувати файл</string>
+    <string name="details">AES-256. Без доступу до інтернету.</string>
+    <string name="new_password">Установіть пароль</string>
+    <string name="new_password_hint">Забутий пароль неможливо відновити.</string>
+    <string name="enter_password">Введіть пароль</string>
+    <string name="password">Пароль</string>
+    <string name="repeat_password">Повторіть пароль</string>
+    <string name="next">Далі</string>
+    <string name="password_too_short">Мінімальна довжина: %1$d</string>
+    <string name="passwords_differ">Паролі не збігаються</string>
+    <string name="checking_password">Перевірка пароля…</string>
+    <string name="encrypting">Шифрування…</string>
+    <string name="decrypting">Розшифрування…</string>
+    <string name="encrypted">Зашифровану копію збережено. Оригінальний файл не видалено.</string>
+    <string name="decrypted">Збережено як %1$s</string>
+    <string name="error_not_a_vault">Цей файл зашифровано не в Сейфі</string>
+    <string name="error_unsupported">Для цього файлу потрібна новіша версія Сейфа</string>
+    <string name="error_wrong_password">Неправильний пароль або пошкоджений файл</string>
+    <string name="error_damaged">Файл пошкоджений або неповний</string>
+    <string name="error_io">Не вдалося прочитати або зберегти файл</string>
+    <string name="error_memory">Недостатньо пам\'яті</string>
+    <string name="error_interrupted">Операцію перервано. Спробуйте ще раз.</string>
+    <string name="error_same_file">Виберіть іншу назву файлу</string>
+</resources>

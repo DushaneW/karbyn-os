@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="16dp">
+
+    <EditText
+        android:id="@+id/new_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="0dp"
+        android:background="@drawable/field"
+        android:hint="@string/name"
+        android:imeOptions="flagNoPersonalizedLearning"
+        android:importantForAutofill="no"
+        android:inputType="textPersonName|textCapWords"
+        android:minHeight="52dp"
+        android:paddingEnd="18dp"
+        android:paddingStart="18dp"
+        android:textAlignment="viewStart"
+        android:textColor="@color/text"
+        android:textColorHint="@color/text_secondary"
+        android:textSize="17sp" />
+
+    <EditText
+        android:id="@+id/new_number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="0dp"
+        android:background="@drawable/field"
+        android:hint="@string/number"
+        android:imeOptions="flagNoPersonalizedLearning"
+        android:importantForAutofill="no"
+        android:inputType="phone"
+        android:minHeight="52dp"
+        android:paddingEnd="18dp"
+        android:paddingStart="18dp"
+        android:textAlignment="viewStart"
+        android:textColor="@color/text"
+        android:textColorHint="@color/text_secondary"
+        android:textSize="17sp" />
+</LinearLayout>

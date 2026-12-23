@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الهاتف</string>
+    <string name="keypad">لوحة المفاتيح</string>
+    <string name="recent">الأخيرة</string>
+    <string name="people">جهات الاتصال</string>
+    <string name="search">البحث في جهات الاتصال</string>
+    <string name="no_calls">لا توجد مكالمات بعد</string>
+    <string name="no_people">لا توجد جهات اتصال بعد</string>
+    <string name="add_person">إضافة جهة اتصال</string>
+    <string name="name">الاسم</string>
+    <string name="number">الرقم</string>
+    <string name="save">حفظ</string>
+    <string name="call">اتصال</string>
+    <string name="send_sms">إرسال SMS</string>
+    <string name="copy">نسخ الرقم</string>
+    <string name="delete_call">إزالة من القائمة</string>
+    <string name="delete_person">حذف جهة الاتصال</string>
+    <string name="delete_person_question">هل تريد حذف %1$s؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="delete">حذف</string>
+    <string name="delete_digit">حذف رقم</string>
+    <string name="missed">فائتة</string>
+    <string name="incoming">واردة</string>
+    <string name="outgoing">صادرة</string>
+    <string name="declined">مرفوضة</string>
+    <string name="unknown">رقم غير معروف</string>
+    <string name="set_default">تعيين كتطبيق الهاتف</string>
+    <string name="default_text">لعرض المكالمات وسجلها يجب أن يكون هذا تطبيق الهاتف لديك.</string>
+    <string name="not_default">لا يمكن ذلك إلا لتطبيق الهاتف</string>
+    <string name="incoming_call">مكالمة واردة</string>
+    <string name="calling">جارٍ الاتصال…</string>
+    <string name="on_hold">قيد الانتظار</string>
+    <string name="waiting">في الانتظار: %1$s</string>
+    <string name="ended">انتهت المكالمة</string>
+    <string name="mute">كتم</string>
+    <string name="speaker">مكبر الصوت</string>
+    <string name="hold">تعليق</string>
+    <string name="hang_up">إنهاء</string>
+    <string name="answer">رد</string>
+    <string name="decline">رفض</string>
+    <string name="warning">مكالمة عادية: يمكن لشركة الاتصالات التنصت عليها.</string>
+</resources>

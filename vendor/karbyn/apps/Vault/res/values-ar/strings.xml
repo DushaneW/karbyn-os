@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">الخزنة</string>
+    <string name="intro">احمِ ملفًا بكلمة مرور. لا يمكن فتحه بدونها.</string>
+    <string name="encrypt_file">تشفير ملف</string>
+    <string name="decrypt_file">فك تشفير ملف</string>
+    <string name="details">AES-256. لا يوجد اتصال بالإنترنت.</string>
+    <string name="new_password">تعيين كلمة المرور</string>
+    <string name="new_password_hint">لا يمكن استرداد كلمة المرور المنسية.</string>
+    <string name="enter_password">أدخل كلمة المرور</string>
+    <string name="password">كلمة المرور</string>
+    <string name="repeat_password">كرر كلمة المرور</string>
+    <string name="next">التالي</string>
+    <string name="password_too_short">الحد الأدنى للطول: %1$d</string>
+    <string name="passwords_differ">كلمتا المرور غير متطابقتين</string>
+    <string name="checking_password">جارٍ التحقق من كلمة المرور…</string>
+    <string name="encrypting">جارٍ التشفير…</string>
+    <string name="decrypting">جارٍ فك التشفير…</string>
+    <string name="encrypted">تم حفظ النسخة المشفرة. لم يتم حذف الملف الأصلي.</string>
+    <string name="decrypted">تم الحفظ باسم %1$s</string>
+    <string name="error_not_a_vault">لم يتم تشفير هذا الملف باستخدام الخزنة</string>
+    <string name="error_unsupported">يتطلب هذا الملف إصدارًا أحدث من الخزنة</string>
+    <string name="error_wrong_password">كلمة مرور خاطئة أو ملف تالف</string>
+    <string name="error_damaged">الملف تالف أو غير مكتمل</string>
+    <string name="error_io">تعذرت قراءة الملف أو حفظه</string>
+    <string name="error_memory">الذاكرة غير كافية</string>
+    <string name="error_interrupted">توقفت العملية. حاول مرة أخرى.</string>
+    <string name="error_same_file">اختر اسمًا مختلفًا للملف</string>
+</resources>

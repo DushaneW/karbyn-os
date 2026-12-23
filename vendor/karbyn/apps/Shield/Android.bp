@@ -1,0 +1,33 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynShield",
+    srcs: ["src/**/*.java"],
+    static_libs: ["KarbynUi"],
+    product_specific: true,
+    privileged: true,
+    sdk_version: "current",
+    min_sdk_version: "33",
+    required: [
+        "preinstalled-packages-karbyn-shield.xml",
+        "privapp-permissions-karbyn-shield.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-shield.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-shield.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-karbyn-shield.xml",
+    product_specific: true,
+    src: "permissions/privapp-permissions-karbyn-shield.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">암호화 SMS</string>
+    <string name="empty">아직 아무도 없습니다. 직접 만나서 서로의 코드를 스캔하세요.</string>
+    <string name="add_person">사람 추가</string>
+    <string name="own_number">내 전화번호</string>
+    <string name="own_number_hint">상대방의 휴대전화가 이 번호로 메시지를 보냅니다.</string>
+    <string name="invalid_number">전화번호가 아닙니다</string>
+    <string name="pair_intro">한 사람이 코드를 표시하고 다른 사람이 스캔합니다. 그런 다음 역할을 바꿉니다.</string>
+    <string name="show_code">코드 표시</string>
+    <string name="scan_code">코드 스캔</string>
+    <string name="show_invite">상대방이 이 코드를 스캔하게 한 다음 상대방 휴대전화의 코드를 스캔하세요.</string>
+    <string name="scan_their_code">상대방 코드 스캔</string>
+    <string name="scan_other">다른 휴대전화의 코드를 스캔하세요.</string>
+    <string name="show_answer">상대방이 이 코드를 스캔하게 하세요.</string>
+    <string name="done">완료</string>
+    <string name="person_name">이름</string>
+    <string name="who_is_this">누구인가요?</string>
+    <string name="invalid_code">이 코드는 사용할 수 없습니다. 처음부터 다시 시작하세요.</string>
+    <string name="camera_error">카메라를 사용할 수 없습니다</string>
+    <string name="permission_camera">코드를 스캔하려면 카메라 액세스를 허용하세요</string>
+    <string name="permission_sms">메시지를 주고받으려면 SMS 액세스를 허용하세요</string>
+    <string name="message">메시지</string>
+    <string name="send">보내기</string>
+    <string name="more">옵션 더보기</string>
+    <string name="sms_count">최대 SMS %1$d건</string>
+    <string name="too_long">메시지가 너무 깁니다</string>
+    <string name="waiting">%1$s님의 확인 SMS를 기다리는 중</string>
+    <string name="sending">보내는 중…</string>
+    <string name="failed">전송되지 않았습니다. 다시 시도하려면 탭하세요.</string>
+    <string name="unreadable">메시지를 복호화할 수 없습니다</string>
+    <string name="new_message">새 메시지</string>
+    <string name="confirm_again">확인 다시 보내기</string>
+    <string name="delete_person">사람 삭제</string>
+    <string name="delete_question">%1$s님과 모든 메시지를 삭제할까요? 되돌릴 수 없습니다.</string>
+    <string name="call">전화 걸기</string>
+    <string name="call_sent">발신 전화</string>
+    <string name="call_received">수신 전화</string>
+    <string name="call_setup">먼저 통화 앱에서 중계 서버를 추가하세요</string>
+    <string name="password_hint">메시지와 통화 기록을 암호화합니다. 잊어버린 비밀번호는 복구할 수 없습니다.</string>
+    <string name="delete_history">비밀번호 없이는 아무도 기록을 읽을 수 없습니다. 모든 메시지를 삭제하고 다시 시작할까요? 사람은 유지됩니다. 이 작업은 취소할 수 없습니다.</string>
+    <string name="code_parts">코드는 %1$d개 부분으로 나뉘어 저절로 바뀝니다. 다른 휴대전화를 앞에 가만히 대고 계세요.</string>
+</resources>

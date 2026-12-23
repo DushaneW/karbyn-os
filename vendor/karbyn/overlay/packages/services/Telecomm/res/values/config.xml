@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Without these an emergency call has no screen: Telecom opens the system's phone app by name. -->
+    <string name="dialer_default_class" translatable="false">os.karbyn.phone.PhoneActivity</string>
+    <string name="incall_default_class" translatable="false">os.karbyn.phone.CallService</string>
+</resources>

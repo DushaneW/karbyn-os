@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karbyn 홈</string>
+    <string name="search">앱 검색</string>
+    <string name="nothing_found">검색 결과 없음</string>
+    <string name="add_home">홈 화면에 추가</string>
+    <string name="remove_home">홈 화면에서 삭제</string>
+    <string name="add_dock">독에 추가</string>
+    <string name="remove_dock">독에서 삭제</string>
+    <string name="no_room">남은 공간이 없습니다</string>
+    <string name="app_info">앱 정보</string>
+    <string name="uninstall">제거</string>
+    <string name="look">모양</string>
+    <string name="names">앱 이름</string>
+    <string name="original_icons">원래 아이콘</string>
+    <string name="karbyn_wallpaper">Karbyn 배경화면</string>
+    <string name="choose_wallpaper">배경화면 선택</string>
+    <string name="color_number">색상 %1$d</string>
+    <string name="notification_dots">알림 점</string>
+    <string name="new_notification">새 알림</string>
+    <string name="remove">삭제</string>
+</resources>

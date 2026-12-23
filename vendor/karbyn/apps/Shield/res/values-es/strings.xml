@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Escudo</string>
+    <string name="emergency">Reinicio de emergencia</string>
+    <string name="hold">Mantén pulsado para reiniciar</string>
+    <string name="emergency_text">Las claves de cifrado salen de la memoria. Después, solo tu contraseña abre el teléfono.</string>
+    <string name="unavailable">Solo funciona en Karbyn OS</string>
+    <string name="power_off">Apagar en lugar de reiniciar</string>
+    <string name="tripwires">Reinicio automático con el teléfono bloqueado</string>
+    <string name="cable">Al conectar un cable</string>
+    <string name="cable_text">Tienes 30 segundos para desbloquear el teléfono.</string>
+    <string name="sim">Al retirar la tarjeta SIM</string>
+    <string name="cable_connected">Cable conectado</string>
+    <string name="unlock_now">Desbloquea el teléfono en %1$d segundos o se reiniciará</string>
+    <string name="state">Protección</string>
+    <string name="strong_lock">Contraseña segura</string>
+    <string name="encryption">Almacenamiento cifrado</string>
+    <string name="developer_off">Opciones de desarrollador desactivadas</string>
+    <string name="good">Correcto</string>
+    <string name="repair">Corregir</string>
+    <string name="power_button">Pulsar 5 veces el botón de encendido</string>
+    <string name="power_button_text">Rápido y seguido. También funciona con el teléfono bloqueado. Sustituye la llamada de emergencia SOS.</string>
+    <string name="wrong_password">Tras 5 contraseñas incorrectas</string>
+    <string name="wrong_password_reason">Permite que Escudo detecte contraseñas incorrectas. No puede ver ni cambiar ninguna contraseña.</string>
+    <string name="gesture_on">Gesto del botón de encendido permitido</string>
+    <string name="verified">Sistema intacto, bootloader bloqueado</string>
+    <string name="patched">Parches de seguridad al día</string>
+    <string name="emulator">Emulador: el bootloader, las actualizaciones y la depuración USB solo se pueden comprobar en un teléfono real.</string>
+    <string name="bootloader_unlocked">El bootloader solo se puede bloquear con un ordenador y eso borra el teléfono. Si no lo desbloqueaste tú, no confíes en este teléfono.</string>
+</resources>

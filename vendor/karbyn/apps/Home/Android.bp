@@ -1,0 +1,26 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynHome",
+    srcs: ["src/**/*.java"],
+    static_libs: [
+        "KarbynIcons",
+        "KarbynUi",
+    ],
+    product_specific: true,
+    // Lets the HOME intent filter have a priority. Launcher3 stays for the recent apps screen.
+    privileged: true,
+    sdk_version: "current",
+    min_sdk_version: "33",
+    required: ["preinstalled-packages-karbyn-home.xml"],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-home.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-home.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}

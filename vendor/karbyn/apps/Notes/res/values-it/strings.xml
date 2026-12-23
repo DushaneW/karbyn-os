@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Note</string>
+    <string name="more">Altre opzioni</string>
+    <string name="new_note">Nuova nota</string>
+    <string name="empty">Ancora nessuna nota. I testi e le foto aggiunti qui vengono criptati.</string>
+    <string name="write">Scrivi qualcosa…</string>
+    <string name="add_photo">Aggiungi foto</string>
+    <string name="take_photo">Scatta foto</string>
+    <string name="delete_note">Elimina nota</string>
+    <string name="delete_question">Eliminare questa nota e le sue foto? L\'operazione non può essere annullata.</string>
+    <string name="delete_photo_question">Eliminare questa foto? L\'operazione non può essere annullata.</string>
+    <string name="save_copy">Salva sul telefono</string>
+    <string name="saved">Salvato, non più criptato</string>
+    <string name="failed">Non ha funzionato</string>
+    <string name="original_stays">L\'originale è ancora nelle tue foto. Eliminalo da lì se nessuno deve vederlo.</string>
+    <string name="photo">Foto</string>
+    <string name="password_hint">Cripta tutte le note e le foto. Una password dimenticata non può essere recuperata.</string>
+    <string name="erase_question">Senza la password nessuno può leggere le note. Eliminare tutte le note e le foto e ricominciare? L\'operazione non può essere annullata.</string>
+</resources>

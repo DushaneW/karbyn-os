@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="more">Autres options</string>
+    <string name="new_note">Nouvelle note</string>
+    <string name="empty">Pas encore de notes. Les textes et photos ajoutés ici sont chiffrés.</string>
+    <string name="write">Écrivez quelque chose…</string>
+    <string name="add_photo">Ajouter une photo</string>
+    <string name="take_photo">Prendre une photo</string>
+    <string name="delete_note">Supprimer la note</string>
+    <string name="delete_question">Supprimer cette note et ses photos ? Cette action est irréversible.</string>
+    <string name="delete_photo_question">Supprimer cette photo ? Cette action est irréversible.</string>
+    <string name="save_copy">Enregistrer sur le téléphone</string>
+    <string name="saved">Enregistré, sans chiffrement</string>
+    <string name="failed">Échec de l\'opération</string>
+    <string name="original_stays">L\'original est toujours dans vos photos. Supprimez-le là-bas si personne ne doit le voir.</string>
+    <string name="photo">Photo</string>
+    <string name="password_hint">Chiffre toutes les notes et photos. Un mot de passe oublié ne peut pas être récupéré.</string>
+    <string name="erase_question">Sans le mot de passe, personne ne peut lire les notes. Supprimer toutes les notes et photos et recommencer ? Cette action est irréversible.</string>
+</resources>

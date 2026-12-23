@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android delivers nothing to a preinstalled app until somebody opens it. These have to work
+     before that: they ring, receive SMS, count wrong passwords or block new apps. -->
+<config>
+    <initial-package-state package="os.karbyn.calls" stopped="false" />
+    <initial-package-state package="os.karbyn.firewall" stopped="false" />
+    <initial-package-state package="os.karbyn.messages" stopped="false" />
+    <initial-package-state package="os.karbyn.phone" stopped="false" />
+    <initial-package-state package="os.karbyn.shield" stopped="false" />
+    <initial-package-state package="os.karbyn.sms" stopped="false" />
+    <initial-package-state package="os.karbyn.store" stopped="false" />
+</config>

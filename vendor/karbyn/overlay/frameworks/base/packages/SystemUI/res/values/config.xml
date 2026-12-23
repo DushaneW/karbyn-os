@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- While Shield's power button gesture is off, the system falls back to its SOS call. -->
+    <string name="config_preferredEmergencySosPackage" translatable="false">os.karbyn.shield</string>
+</resources>

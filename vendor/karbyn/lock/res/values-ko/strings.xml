@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_password">앱 비밀번호 설정</string>
+    <string name="change_password">비밀번호 변경</string>
+    <string name="remove_password">비밀번호 삭제</string>
+    <string name="password_set">비밀번호가 설정되었습니다. 앱을 나가면 잠깁니다.</string>
+    <string name="wrong_password">비밀번호가 틀렸습니다</string>
+    <string name="wait">시도 횟수가 너무 많습니다. %1$s 기다리세요</string>
+    <string name="open">열기</string>
+    <string name="forgotten">비밀번호를 잊음</string>
+    <string name="password">비밀번호</string>
+    <string name="repeat_password">비밀번호 다시 입력</string>
+    <string name="enter_password">비밀번호 입력</string>
+    <string name="password_too_short">최소 길이: %1$d</string>
+    <string name="passwords_differ">비밀번호가 일치하지 않습니다</string>
+    <string name="checking">비밀번호 확인 중…</string>
+    <string name="next">다음</string>
+    <string name="delete">삭제</string>
+</resources>

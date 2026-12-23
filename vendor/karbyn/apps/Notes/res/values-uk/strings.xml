@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Нотатки</string>
+    <string name="more">Інші опції</string>
+    <string name="new_note">Нова нотатка</string>
+    <string name="empty">Нотаток поки немає. Тексти й фото, додані сюди, шифруються.</string>
+    <string name="write">Напишіть щось…</string>
+    <string name="add_photo">Додати фото</string>
+    <string name="take_photo">Зробити фото</string>
+    <string name="delete_note">Видалити нотатку</string>
+    <string name="delete_question">Видалити цю нотатку та її фото? Це неможливо скасувати.</string>
+    <string name="delete_photo_question">Видалити це фото? Це неможливо скасувати.</string>
+    <string name="save_copy">Зберегти на телефон</string>
+    <string name="saved">Збережено, уже без шифрування</string>
+    <string name="failed">Не вдалося</string>
+    <string name="original_stays">Оригінал залишився в галереї. Видаліть його там, якщо ніхто не має його бачити.</string>
+    <string name="photo">Фото</string>
+    <string name="password_hint">Шифрує всі нотатки й фото. Забутий пароль неможливо відновити.</string>
+    <string name="erase_question">Без пароля нотатки ніхто не прочитає. Видалити всі нотатки й фото та почати заново? Це неможливо скасувати.</string>
+</resources>

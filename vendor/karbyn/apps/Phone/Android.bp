@@ -1,0 +1,40 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+android_app {
+    name: "KarbynPhone",
+    srcs: ["src/**/*.java"],
+    static_libs: [
+        "KarbynIcons",
+        "KarbynPeople",
+        "KarbynUi",
+    ],
+    product_specific: true,
+    // Emergency calls always use the screens of a privileged phone app.
+    privileged: true,
+    sdk_version: "current",
+    min_sdk_version: "33",
+    // Made the default phone app in overlay/frameworks/base/core.
+    overrides: ["Dialer"],
+    required: [
+        "preinstalled-packages-karbyn-phone.xml",
+        "privapp-permissions-karbyn-phone.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-karbyn-phone.xml",
+    product_specific: true,
+    src: "preinstalled-packages-karbyn-phone.xml",
+    sub_dir: "sysconfig",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-karbyn-phone.xml",
+    product_specific: true,
+    src: "permissions/privapp-permissions-karbyn-phone.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+}

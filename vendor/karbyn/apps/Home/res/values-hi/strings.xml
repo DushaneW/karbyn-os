@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karbyn होम</string>
+    <string name="search">ऐप खोजें</string>
+    <string name="nothing_found">कुछ नहीं मिला</string>
+    <string name="add_home">होम स्क्रीन पर जोड़ें</string>
+    <string name="remove_home">होम स्क्रीन से हटाएँ</string>
+    <string name="add_dock">डॉक में जोड़ें</string>
+    <string name="remove_dock">डॉक से हटाएँ</string>
+    <string name="no_room">जगह नहीं बची</string>
+    <string name="app_info">ऐप की जानकारी</string>
+    <string name="uninstall">अनइंस्टॉल करें</string>
+    <string name="look">रूप</string>
+    <string name="names">ऐप के नाम</string>
+    <string name="original_icons">मूल आइकॉन</string>
+    <string name="karbyn_wallpaper">Karbyn वॉलपेपर</string>
+    <string name="choose_wallpaper">वॉलपेपर चुनें</string>
+    <string name="color_number">रंग %1$d</string>
+    <string name="notification_dots">सूचना बिंदु</string>
+    <string name="new_notification">नई सूचना</string>
+    <string name="remove">हटाएँ</string>
+</resources>

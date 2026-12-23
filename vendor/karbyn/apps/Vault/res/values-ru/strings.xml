@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Сейф</string>
+    <string name="intro">Защитите файл паролем. Без пароля его нельзя открыть.</string>
+    <string name="encrypt_file">Зашифровать файл</string>
+    <string name="decrypt_file">Расшифровать файл</string>
+    <string name="details">AES-256. Без доступа к интернету.</string>
+    <string name="new_password">Задайте пароль</string>
+    <string name="new_password_hint">Забытый пароль нельзя восстановить.</string>
+    <string name="enter_password">Введите пароль</string>
+    <string name="password">Пароль</string>
+    <string name="repeat_password">Повторите пароль</string>
+    <string name="next">Далее</string>
+    <string name="password_too_short">Минимальная длина: %1$d</string>
+    <string name="passwords_differ">Пароли не совпадают</string>
+    <string name="checking_password">Проверка пароля…</string>
+    <string name="encrypting">Шифрование…</string>
+    <string name="decrypting">Расшифровка…</string>
+    <string name="encrypted">Зашифрованная копия сохранена. Исходный файл не удалён.</string>
+    <string name="decrypted">Сохранено как %1$s</string>
+    <string name="error_not_a_vault">Этот файл зашифрован не в Сейфе</string>
+    <string name="error_unsupported">Для этого файла нужна более новая версия Сейфа</string>
+    <string name="error_wrong_password">Неверный пароль или файл повреждён</string>
+    <string name="error_damaged">Файл повреждён или неполон</string>
+    <string name="error_io">Не удалось прочитать или сохранить файл</string>
+    <string name="error_memory">Недостаточно памяти</string>
+    <string name="error_interrupted">Операция прервана. Повторите попытку.</string>
+    <string name="error_same_file">Выберите другое имя файла</string>
+</resources>

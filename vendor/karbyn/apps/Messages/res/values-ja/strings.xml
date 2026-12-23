@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">暗号化 SMS</string>
+    <string name="empty">まだ誰もいません。直接会って、お互いのコードをスキャンしてください。</string>
+    <string name="add_person">相手を追加</string>
+    <string name="own_number">あなたの電話番号</string>
+    <string name="own_number_hint">相手のスマートフォンは、この番号にメッセージを送信します。</string>
+    <string name="invalid_number">電話番号ではありません</string>
+    <string name="pair_intro">1 人がコードを表示し、もう 1 人がスキャンします。その後、交代します。</string>
+    <string name="show_code">コードを表示</string>
+    <string name="scan_code">コードをスキャン</string>
+    <string name="show_invite">相手にこのコードをスキャンしてもらい、次に相手の画面のコードをスキャンしてください。</string>
+    <string name="scan_their_code">相手のコードをスキャン</string>
+    <string name="scan_other">相手のスマートフォンのコードをスキャンしてください。</string>
+    <string name="show_answer">相手にこのコードをスキャンしてもらってください。</string>
+    <string name="done">完了</string>
+    <string name="person_name">名前</string>
+    <string name="who_is_this">相手の名前</string>
+    <string name="invalid_code">このコードは使用できません。最初からやり直してください。</string>
+    <string name="camera_error">カメラを使用できません</string>
+    <string name="permission_camera">コードをスキャンするには、カメラへのアクセスを許可してください</string>
+    <string name="permission_sms">メッセージを送受信するには、SMS へのアクセスを許可してください</string>
+    <string name="message">メッセージ</string>
+    <string name="send">送信</string>
+    <string name="more">その他のオプション</string>
+    <string name="sms_count">最大 %1$d 通の SMS</string>
+    <string name="too_long">メッセージが長すぎます</string>
+    <string name="waiting">%1$s からの確認 SMS を待っています</string>
+    <string name="sending">送信しています…</string>
+    <string name="failed">送信できませんでした。タップして再試行してください。</string>
+    <string name="unreadable">メッセージを復号できませんでした</string>
+    <string name="new_message">新着メッセージ</string>
+    <string name="confirm_again">確認をもう一度送信</string>
+    <string name="delete_person">相手を削除</string>
+    <string name="delete_question">%1$s とすべてのメッセージを削除しますか？この操作は元に戻せません。</string>
+    <string name="call">電話をかける</string>
+    <string name="call_sent">発信</string>
+    <string name="call_received">着信</string>
+    <string name="call_setup">先に「通話」アプリで中継サーバーを追加してください</string>
+    <string name="password_hint">メッセージと通話の履歴を暗号化します。忘れたパスワードは復元できません。</string>
+    <string name="delete_history">パスワードがなければ履歴は誰にも読めません。すべてのメッセージを削除してやり直しますか？相手の登録は残ります。この操作は取り消せません。</string>
+    <string name="code_parts">コードは %1$d 個に分かれており、自動で切り替わります。もう一台のスマートフォンを動かさずにかざしてください。</string>
+</resources>

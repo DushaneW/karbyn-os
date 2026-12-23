@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="new_message">Новое сообщение</string>
+    <string name="empty">Сообщений пока нет</string>
+    <string name="message">Сообщение</string>
+    <string name="send">Отправить</string>
+    <string name="sending">Отправка…</string>
+    <string name="failed">Не отправлено. Нажмите, чтобы выбрать действие.</string>
+    <string name="warning">Обычное SMS: оператор может его прочитать. Нажмите здесь, чтобы писать с шифрованием в Karbyn SMS.</string>
+    <string name="delete_chat">Удалить переписку</string>
+    <string name="delete_chat_question">Удалить эту переписку? Это нельзя отменить.</string>
+    <string name="delete_message">Удалить сообщение</string>
+    <string name="copy">Копировать</string>
+    <string name="delete">Удалить</string>
+    <string name="try_again">Повторить</string>
+    <string name="to">Имя или номер</string>
+    <string name="send_to">Отправить: %1$s</string>
+    <string name="set_default">Сделать приложением для SMS</string>
+    <string name="default_text">Чтобы отправлять и получать сообщения, это должно быть ваше приложение для SMS.</string>
+    <string name="new_sms">Новое SMS</string>
+    <string name="picture">Сообщение с картинкой</string>
+    <string name="picture_text">Вам прислали MMS. Это приложение не может его показать.</string>
+    <string name="call">Позвонить</string>
+    <string name="more">Другие параметры</string>
+</resources>

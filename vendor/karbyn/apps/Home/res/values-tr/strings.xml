@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karbyn Ana Ekran</string>
+    <string name="search">Uygulama ara</string>
+    <string name="nothing_found">Sonuç bulunamadı</string>
+    <string name="add_home">Ana ekrana ekle</string>
+    <string name="remove_home">Ana ekrandan kaldır</string>
+    <string name="add_dock">Dock\'a ekle</string>
+    <string name="remove_dock">Dock\'tan kaldır</string>
+    <string name="no_room">Yer kalmadı</string>
+    <string name="app_info">Uygulama bilgileri</string>
+    <string name="uninstall">Kaldır</string>
+    <string name="look">Görünüm</string>
+    <string name="names">Uygulama adları</string>
+    <string name="original_icons">Özgün simgeler</string>
+    <string name="karbyn_wallpaper">Karbyn duvar kâğıdı</string>
+    <string name="choose_wallpaper">Duvar kâğıdı seç</string>
+    <string name="color_number">Renk %1$d</string>
+    <string name="notification_dots">Bildirim noktaları</string>
+    <string name="new_notification">Yeni bildirim</string>
+    <string name="remove">Kaldır</string>
+</resources>

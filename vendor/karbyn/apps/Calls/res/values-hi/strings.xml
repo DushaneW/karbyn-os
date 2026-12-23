@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">रिले सर्वर</string>
+    <string name="relays_text">हर कॉल इनमें से किसी एक सर्वर से होकर जाती है, जिसे बिना किसी क्रम के चुना जाता है। सर्वर बातचीत नहीं सुन सकता, लेकिन दोनों तरफ़ के IP पते देखता है। हर लाइन में एक पता।</string>
+    <string name="relay_invalid">यह सर्वर का पता नहीं है: %1$s</string>
+    <string name="save">सेव करें</string>
+    <string name="saved">सेव हो गया</string>
+    <string name="voice">आवाज़</string>
+    <string name="voice_text">आपकी आवाज़ का सुर बदलता है। रिकॉर्डिंग का विश्लेषण करने वाले से आपकी पहचान नहीं छिपाता।</string>
+    <string name="voice_normal">सामान्य</string>
+    <string name="voice_low">भारी</string>
+    <string name="voice_high">पतली</string>
+    <string name="voice_robot">रोबोट</string>
+    <string name="mute">म्यूट करें</string>
+    <string name="speaker">स्पीकर</string>
+    <string name="hang_up">कॉल काटें</string>
+    <string name="answer">जवाब दें</string>
+    <string name="decline">अस्वीकार करें</string>
+    <string name="on">चालू</string>
+    <string name="off">बंद</string>
+    <string name="incoming">आने वाली कॉल</string>
+    <string name="missed">छूटी हुई कॉल</string>
+    <string name="connecting">कनेक्ट हो रहा है…</string>
+    <string name="ringing">घंटी बज रही है…</string>
+    <string name="ended">कॉल खत्म हो गई</string>
+    <string name="no_answer">कोई जवाब नहीं</string>
+    <string name="declined">कॉल अस्वीकार कर दी गई</string>
+    <string name="failed">सर्वर से कनेक्ट नहीं हो सका</string>
+    <string name="over">कॉल पहले ही खत्म हो चुकी है</string>
+    <string name="no_microphone">माइक्रोफ़ोन उपलब्ध नहीं है</string>
+    <string name="permission_microphone">कॉल करने के लिए माइक्रोफ़ोन का ऐक्सेस दें</string>
+    <string name="app_name">सुरक्षित कॉल</string>
+    <string name="tap_to_call">एंड-टू-एंड एन्क्रिप्टेड। कॉल करने के लिए किसी व्यक्ति पर टैप करें।</string>
+    <string name="add_relay">रिले सर्वर जोड़ें</string>
+    <string name="nobody">आप Karbyn SMS में जोड़े गए लोगों को कॉल कर सकते हैं।</string>
+    <string name="open_messages">Karbyn SMS खोलें</string>
+    <string name="voice_changer">आवाज़ बदलने वाला</string>
+    <string name="try_voice">आज़माएँ</string>
+    <string name="stop">रोकें</string>
+    <string name="speak_now">कुछ बोलें…</string>
+    <string name="how_you_sound">आपकी आवाज़ ऐसी सुनाई देगी</string>
+    <string name="no_invite">Karbyn SMS न्योता नहीं भेज पाया। उसे खोलें और SMS की अनुमति दें।</string>
+    <string name="people_locked">Karbyn SMS पासवर्ड से सुरक्षित है। उसे खोलें और चैट से कॉल करें।</string>
+</resources>

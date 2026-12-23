@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/mark" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="sans-serif-light"
+            android:text="@string/relays"
+            android:textColor="@color/text"
+            android:textSize="34sp" />
+
+        <TextView
+            style="@style/Explanation"
+            android:text="@string/relays_text" />
+
+        <EditText
+            android:id="@+id/relays"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/field"
+            android:gravity="top"
+            android:hint="@string/relay_example"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine|textUri|textNoSuggestions"
+            android:minLines="2"
+            android:padding="18dp"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_secondary"
+            android:textDirection="ltr"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/save"
+            style="@style/Action"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/button_primary"
+            android:text="@string/save"
+            android:textColor="@color/on_accent" />
+
+        <TextView
+            android:id="@+id/message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:accessibilityLiveRegion="polite"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="default_background">#0b0d0a</color>
+
+    <!-- Only what changes. The build merges it with the theme of the app. -->
+    <style name="Theme.DeskClock" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorAccent">#c6f135</item>
+        <item name="colorBackgroundFloating">#171a15</item>
+    </style>
+</resources>

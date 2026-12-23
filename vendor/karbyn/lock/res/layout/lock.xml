@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/mark" />
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:layout_marginTop="16dp"
+            android:fontFamily="sans-serif-light"
+            android:textAlignment="viewStart"
+            android:textColor="@color/text"
+            android:textSize="34sp" />
+
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/field"
+            android:hint="@string/password"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textPassword"
+            android:minHeight="56dp"
+            android:paddingEnd="18dp"
+            android:paddingStart="18dp"
+            android:textAlignment="viewStart"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="17sp">
+
+            <requestFocus />
+        </EditText>
+
+        <EditText
+            android:id="@+id/repeat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/field"
+            android:hint="@string/repeat_password"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textPassword"
+            android:minHeight="56dp"
+            android:paddingEnd="18dp"
+            android:paddingStart="18dp"
+            android:textAlignment="viewStart"
+            android:textColor="@color/text"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="17sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:minHeight="44dp"
+            android:paddingBottom="16dp"
+            android:paddingEnd="18dp"
+            android:paddingStart="18dp"
+            android:paddingTop="10dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/open"
+            style="@style/Action"
+            android:background="@drawable/button_primary"
+            android:text="@string/open"
+            android:textColor="@color/on_accent" />
+
+        <Button
+            android:id="@+id/forgotten"
+            style="@style/Action"
+            android:layout_marginTop="8dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="@string/forgotten"
+            android:textColor="@color/text_secondary" />
+    </LinearLayout>
+</ScrollView>

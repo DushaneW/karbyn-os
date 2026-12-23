@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="relays">Relay-Server</string>
+    <string name="relays_text">Jeder Anruf läuft über einen zufällig gewählten dieser Server. Der Server kann nicht mithören, sieht aber die IP-Adressen beider Seiten. Eine Adresse pro Zeile.</string>
+    <string name="relay_invalid">Keine Serveradresse: %1$s</string>
+    <string name="save">Speichern</string>
+    <string name="saved">Gespeichert</string>
+    <string name="voice">Stimme</string>
+    <string name="voice_text">Verändert den Klang deiner Stimme. Verbirgt deine Identität nicht vor jemandem, der eine Aufnahme analysiert.</string>
+    <string name="voice_normal">Normal</string>
+    <string name="voice_low">Tief</string>
+    <string name="voice_high">Hoch</string>
+    <string name="voice_robot">Roboter</string>
+    <string name="mute">Stumm</string>
+    <string name="speaker">Lautsprecher</string>
+    <string name="hang_up">Auflegen</string>
+    <string name="answer">Annehmen</string>
+    <string name="decline">Ablehnen</string>
+    <string name="on">Ein</string>
+    <string name="off">Aus</string>
+    <string name="incoming">Eingehender Anruf</string>
+    <string name="missed">Verpasster Anruf</string>
+    <string name="connecting">Verbindung wird hergestellt…</string>
+    <string name="ringing">Es klingelt…</string>
+    <string name="ended">Anruf beendet</string>
+    <string name="no_answer">Keine Antwort</string>
+    <string name="declined">Anruf abgelehnt</string>
+    <string name="failed">Keine Verbindung zum Server</string>
+    <string name="over">Der Anruf ist bereits beendet</string>
+    <string name="no_microphone">Das Mikrofon ist nicht verfügbar</string>
+    <string name="permission_microphone">Erlaube den Mikrofonzugriff, um zu telefonieren</string>
+    <string name="app_name">Sichere Anrufe</string>
+    <string name="tap_to_call">Ende-zu-Ende-verschlüsselt. Tippe auf eine Person, um anzurufen.</string>
+    <string name="add_relay">Relay-Server hinzufügen</string>
+    <string name="nobody">Anrufen kannst du Personen, die du in Karbyn SMS gekoppelt hast.</string>
+    <string name="open_messages">Karbyn SMS öffnen</string>
+    <string name="voice_changer">Stimmverzerrer</string>
+    <string name="try_voice">Ausprobieren</string>
+    <string name="stop">Stopp</string>
+    <string name="speak_now">Sag etwas…</string>
+    <string name="how_you_sound">So wirst du klingen</string>
+    <string name="no_invite">Karbyn SMS konnte die Einladung nicht senden. Öffne die App und erlaube den SMS-Zugriff.</string>
+    <string name="people_locked">Karbyn SMS ist mit einem Passwort geschützt. Öffne die App und rufe aus dem Chat an.</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">应用</string>
+    <string name="intro">直接来自开发者。签名错误的文件不会安装。</string>
+    <string name="messengers">即时通讯</string>
+    <string name="mail_web">邮件与网页</string>
+    <string name="more_apps">更多应用</string>
+    <string name="about_signal">加密消息和通话，需要手机号码。</string>
+    <string name="about_session">无需手机号码的加密消息。</string>
+    <string name="about_telegram">只有私密聊天是端到端加密的。</string>
+    <string name="about_proton">来自瑞士的加密邮箱。</string>
+    <string name="about_tor">隐藏谁在访问网站。</string>
+    <string name="about_fdroid">自由开源应用商店。</string>
+    <string name="about_accrescent">逐个审核应用的小型商店。</string>
+    <string name="about_play">通过 GrapheneOS 的商店，在沙盒中运行。</string>
+    <string name="install">安装</string>
+    <string name="update">更新</string>
+    <string name="open">打开</string>
+    <string name="cancel">取消</string>
+    <string name="waiting">等待 Wi-Fi</string>
+    <string name="downloading">正在下载 %1$d%%</string>
+    <string name="installing">正在安装…</string>
+    <string name="installing_apps">正在安装应用</string>
+    <string name="automatic">自动更新</string>
+    <string name="automatic_text">每天一次，通过 Wi-Fi。</string>
+    <string name="no_connection">没有连接，稍后会重试。</string>
+    <string name="no_space">空间不足</string>
+    <string name="not_genuine">签名错误，未安装任何内容。</string>
+    <string name="not_installed">系统拒绝了安装</string>
+</resources>

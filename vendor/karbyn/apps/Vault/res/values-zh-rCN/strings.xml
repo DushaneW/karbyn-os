@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">保险箱</string>
+    <string name="intro">用密码保护文件。没有密码就无法打开。</string>
+    <string name="encrypt_file">加密文件</string>
+    <string name="decrypt_file">解密文件</string>
+    <string name="details">AES-256。不访问互联网。</string>
+    <string name="new_password">设置密码</string>
+    <string name="new_password_hint">忘记的密码无法找回。</string>
+    <string name="enter_password">输入密码</string>
+    <string name="password">密码</string>
+    <string name="repeat_password">再次输入密码</string>
+    <string name="next">下一步</string>
+    <string name="password_too_short">最小长度：%1$d</string>
+    <string name="passwords_differ">两次输入的密码不一致</string>
+    <string name="checking_password">正在验证密码…</string>
+    <string name="encrypting">正在加密…</string>
+    <string name="decrypting">正在解密…</string>
+    <string name="encrypted">已保存加密副本。原始文件未删除。</string>
+    <string name="decrypted">已保存为 %1$s</string>
+    <string name="error_not_a_vault">此文件不是用保险箱加密的</string>
+    <string name="error_unsupported">此文件需要更新版本的保险箱</string>
+    <string name="error_wrong_password">密码错误或文件已损坏</string>
+    <string name="error_damaged">文件已损坏或不完整</string>
+    <string name="error_io">无法读取或保存文件</string>
+    <string name="error_memory">内存不足</string>
+    <string name="error_interrupted">操作中断，请重试。</string>
+    <string name="error_same_file">请选择其他文件名</string>
+</resources>

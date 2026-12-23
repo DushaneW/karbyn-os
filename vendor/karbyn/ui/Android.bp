@@ -1,0 +1,11 @@
+package {
+    default_applicable_licenses: ["karbyn_license"],
+}
+
+// Colors, theme and buttons shared by the Karbyn OS apps.
+android_library {
+    name: "KarbynUi",
+    resource_dirs: ["res"],
+    sdk_version: "current",
+    min_sdk_version: "26",
+}

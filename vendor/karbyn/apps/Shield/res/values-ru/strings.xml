@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Щит</string>
+    <string name="emergency">Экстренная перезагрузка</string>
+    <string name="hold">Удерживайте для перезагрузки</string>
+    <string name="emergency_text">Ключи шифрования исчезают из памяти. После этого телефон откроет только ваш пароль.</string>
+    <string name="unavailable">Работает только в Karbyn OS</string>
+    <string name="power_off">Выключать вместо перезагрузки</string>
+    <string name="tripwires">Автоматическая перезагрузка заблокированного телефона</string>
+    <string name="cable">При подключении кабеля</string>
+    <string name="cable_text">У вас есть 30 секунд, чтобы разблокировать телефон.</string>
+    <string name="sim">При извлечении SIM-карты</string>
+    <string name="cable_connected">Подключён кабель</string>
+    <string name="unlock_now">Разблокируйте телефон в течение %1$d с, иначе он перезагрузится</string>
+    <string name="state">Защита</string>
+    <string name="strong_lock">Надёжный пароль</string>
+    <string name="encryption">Зашифрованная память</string>
+    <string name="developer_off">Параметры разработчика выключены</string>
+    <string name="good">Всё в порядке</string>
+    <string name="repair">Исправить</string>
+    <string name="power_button">5 нажатий кнопки питания</string>
+    <string name="power_button_text">Быстро, одно за другим. Работает и на заблокированном телефоне. Заменяет экстренный вызов SOS.</string>
+    <string name="wrong_password">После 5 неверных паролей</string>
+    <string name="wrong_password_reason">Позволяет Щиту замечать неверные пароли. Он не видит паролей и не может их менять.</string>
+    <string name="gesture_on">Жест кнопки питания разрешён</string>
+    <string name="verified">Система не изменена, загрузчик заблокирован</string>
+    <string name="patched">Свежие обновления безопасности</string>
+    <string name="emulator">Эмулятор: загрузчик, обновления и отладку по USB можно проверить только на настоящем телефоне.</string>
+    <string name="bootloader_unlocked">Загрузчик можно заблокировать только с компьютера, и это сотрёт телефон. Если его разблокировали не вы, не доверяйте этому телефону.</string>
+</resources>
