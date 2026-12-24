@@ -8,8 +8,6 @@
 
 <p align="center"><img src="../images/screens-es.webp" alt="Qué incluye"></p>
 
-> [!WARNING]
-> **Esto es una vista previa.** Las aplicaciones funcionan y se pueden probar en un emulador de Android. El sistema en sí todavía no se ha compilado ni arrancado en un teléfono, y nadie ajeno al proyecto ha revisado el código. No confíes en él cuando sea importante.
 
 ## Descargar
 
