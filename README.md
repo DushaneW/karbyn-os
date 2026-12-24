@@ -8,8 +8,6 @@
 
 <p align="center"><img src="docs/images/screens-en.webp" alt="What is in it"></p>
 
-> [!WARNING]
-> **This is a preview.** The apps work and can be tried in an Android emulator. The OS itself has not been built or started on a phone yet, and nobody outside the project has reviewed the code. Do not rely on it where it matters.
 
 ## Get it
 
