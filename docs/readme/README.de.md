@@ -8,8 +8,7 @@
 
 <p align="center"><img src="../images/screens-de.webp" alt="Was drin ist"></p>
 
-> [!WARNING]
-> **Dies ist eine Vorschau.** Die Apps funktionieren und lassen sich in einem Android-Emulator ausprobieren. Das System selbst wurde noch nicht gebaut oder auf einem Telefon gestartet, und niemand außerhalb des Projekts hat den Code geprüft. Verlass dich nicht darauf, wenn es darauf ankommt.
+
 
 ## Herunterladen
 
