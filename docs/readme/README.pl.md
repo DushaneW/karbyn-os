@@ -8,8 +8,7 @@
 
 <p align="center"><img src="../images/screens-pl.webp" alt="Co jest w środku"></p>
 
-> [!WARNING]
-> **To wersja pokazowa.** Aplikacje działają i można je wypróbować w emulatorze Androida. Sam system nie był jeszcze zbudowany ani uruchomiony na telefonie, a kodu nie sprawdził nikt spoza projektu. Nie polegaj na nim tam, gdzie to ważne.
+
 
 ## Pobierz
 
